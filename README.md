@@ -26,9 +26,10 @@
 | Аналитика и события | ClickHouse, clickhouse-go, Apache Kafka, kafka-go, Kafka Engine, materialized view, MergeTree |
 | Сбор данных | Chromium, chromedp, SoundCloud HTTP API |
 | Аутентификация | JWT, golang-jwt/jwt, bcrypt, refresh-сессии в PostgreSQL |
-| Интерфейс | React, TypeScript, React Router, Vite, Tailwind CSS, Framer Motion |
 | Логи | Zap |
 | Сборка и проверки | Docker, Docker Compose, Go Task, Jenkins, golangci-lint, GoMock, Playwright |
+
+Frontend сгенерирован с помощью Codex.
 
 ## Сервисы
 
@@ -40,7 +41,9 @@ PostgreSQL и Kafka запускаются вместе с приложение�
 
 ## Проверки в CI
 
-[Jenkinsfile](Jenkinsfile) описывает генерацию кода, модульные тесты, go vet, линтер, сборку frontend и интеграционные тесты. Интеграционные тесты поднимают отдельный стенд с PostgreSQL, Kafka и ClickHouse и проверяют REST API, поиск, отмену заданий и права доступа.
+[GitHub Actions](.github/workflows/ci.yml) запускает генерацию SQLC и GoMock, проверку актуальности сгенерированных файлов, модульные тесты, go vet, линтер, сборки backend/frontend и интеграционные тесты при открытии или обновлении pull request и при пуше в `main`. Изменения только Markdown-файлов пропускаются; workflow также можно запустить вручную. Интеграционные тесты поднимают отдельный стенд с PostgreSQL, Kafka и ClickHouse и проверяют REST API, поиск, отмену заданий и права доступа. Рабочий `.env` и секреты для CI не требуются: тестовый Compose содержит отдельные настройки. После проверки тестовые контейнеры удаляются.
+
+[Jenkinsfile](Jenkinsfile) сохранён как альтернативный pipeline с теми же основными проверками.
 
 Локально доступны `task unit-test`, `task lint`, `task frontend:build` и `task test`. Для остановки тестового стенда и удаления его данных выполни `task test-cleanup`.
 
