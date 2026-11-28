@@ -36,14 +36,15 @@ func (q *Queries) CancelJob(ctx context.Context, jobID int64) error {
 }
 
 const configureGraph = `-- name: ConfigureGraph :exec
-UPDATE soundscout.jobs SET crawl_mode='graph',seed_artist_limit=$2,tracks_per_artist=$3,profile_limit=$4 WHERE job_id=$1
+UPDATE soundscout.jobs SET crawl_mode='graph',seed_artist_limit=$2,tracks_per_artist=$3,profile_limit=$4,require_tagged_track=$5 WHERE job_id=$1
 `
 
 type ConfigureGraphParams struct {
-	JobID           int64
-	SeedArtistLimit int32
-	TracksPerArtist int32
-	ProfileLimit    int32
+	JobID              int64
+	SeedArtistLimit    int32
+	TracksPerArtist    int32
+	ProfileLimit       int32
+	RequireTaggedTrack bool
 }
 
 func (q *Queries) ConfigureGraph(ctx context.Context, arg ConfigureGraphParams) error {
@@ -52,6 +53,7 @@ func (q *Queries) ConfigureGraph(ctx context.Context, arg ConfigureGraphParams) 
 		arg.SeedArtistLimit,
 		arg.TracksPerArtist,
 		arg.ProfileLimit,
+		arg.RequireTaggedTrack,
 	)
 	return err
 }
@@ -69,30 +71,48 @@ func (q *Queries) CountItems(ctx context.Context, jobID int64) (int64, error) {
 
 const countJobs = `-- name: CountJobs :one
 SELECT count(*) FROM soundscout.jobs j
-WHERE ($1::text = '' OR j.status_code = $1)
-  AND ($2::text = '' OR EXISTS (
+WHERE ($1::bigint = 0 OR j.user_id = $1)
+  AND ($2::text = '' OR j.status_code = $2)
+  AND ($3::text = '' OR EXISTS (
       SELECT 1 FROM soundscout.job_tags jt JOIN soundscout.tags t USING(tag_id)
-      WHERE jt.job_id = j.job_id AND lower(t.name) = lower($2)))
+      WHERE jt.job_id = j.job_id AND lower(t.name) = lower($3)))
 `
 
 type CountJobsParams struct {
-	Status string
-	Tag    string
+	OwnerID int64
+	Status  string
+	Tag     string
 }
 
 func (q *Queries) CountJobs(ctx context.Context, arg CountJobsParams) (int64, error) {
-	row := q.db.QueryRow(ctx, countJobs, arg.Status, arg.Tag)
+	row := q.db.QueryRow(ctx, countJobs, arg.OwnerID, arg.Status, arg.Tag)
+	var count int64
+	err := row.Scan(&count)
+	return count, err
+}
+
+const countRunningJobs = `-- name: CountRunningJobs :one
+SELECT count(*) FROM soundscout.jobs WHERE user_id = $1 AND status_code = 'running'
+`
+
+func (q *Queries) CountRunningJobs(ctx context.Context, userID int64) (int64, error) {
+	row := q.db.QueryRow(ctx, countRunningJobs, userID)
 	var count int64
 	err := row.Scan(&count)
 	return count, err
 }
 
 const createJob = `-- name: CreateJob :one
-INSERT INTO soundscout.jobs (track_limit) VALUES ($1) RETURNING job_id
+INSERT INTO soundscout.jobs (track_limit, user_id) VALUES ($1, $2) RETURNING job_id
 `
 
-func (q *Queries) CreateJob(ctx context.Context, trackLimit int32) (int64, error) {
-	row := q.db.QueryRow(ctx, createJob, trackLimit)
+type CreateJobParams struct {
+	TrackLimit int32
+	UserID     int64
+}
+
+func (q *Queries) CreateJob(ctx context.Context, arg CreateJobParams) (int64, error) {
+	row := q.db.QueryRow(ctx, createJob, arg.TrackLimit, arg.UserID)
 	var job_id int64
 	err := row.Scan(&job_id)
 	return job_id, err
@@ -123,19 +143,25 @@ func (q *Queries) FinishJob(ctx context.Context, arg FinishJobParams) error {
 }
 
 const getJob = `-- name: GetJob :one
-SELECT j.job_id, j.status_code, j.track_limit, j.created_at, j.started_at, j.finished_at,
-       j.completion_reason, j.error_message,j.crawl_mode,j.seed_artist_limit,j.tracks_per_artist,j.profile_limit,
+SELECT j.job_id, j.user_id, j.status_code, j.track_limit, j.created_at, j.started_at, j.finished_at,
+       j.completion_reason, j.error_message,j.crawl_mode,j.seed_artist_limit,j.tracks_per_artist,j.profile_limit,j.require_tagged_track,
  s.processed_profiles::bigint,s.failed_profiles::bigint,
        s.processed_tracks::bigint, s.matched_tracks::bigint,
        s.found_artists::bigint, s.found_contacts::bigint,
        ARRAY(SELECT t.name FROM soundscout.tags t JOIN soundscout.job_tags jt USING(tag_id)
              WHERE jt.job_id = j.job_id ORDER BY t.name)::text[] AS tags
 FROM soundscout.jobs j JOIN soundscout.job_statistics s USING(job_id)
-WHERE j.job_id = $1
+WHERE j.job_id = $1 AND ($2::bigint = 0 OR j.user_id = $2)
 `
+
+type GetJobParams struct {
+	JobID   int64
+	OwnerID int64
+}
 
 type GetJobRow struct {
 	JobID              int64
+	UserID             int64
 	StatusCode         string
 	TrackLimit         int32
 	CreatedAt          pgtype.Timestamptz
@@ -147,6 +173,7 @@ type GetJobRow struct {
 	SeedArtistLimit    int32
 	TracksPerArtist    int32
 	ProfileLimit       int32
+	RequireTaggedTrack bool
 	SProcessedProfiles int64
 	SFailedProfiles    int64
 	SProcessedTracks   int64
@@ -156,11 +183,12 @@ type GetJobRow struct {
 	Tags               []string
 }
 
-func (q *Queries) GetJob(ctx context.Context, jobID int64) (GetJobRow, error) {
-	row := q.db.QueryRow(ctx, getJob, jobID)
+func (q *Queries) GetJob(ctx context.Context, arg GetJobParams) (GetJobRow, error) {
+	row := q.db.QueryRow(ctx, getJob, arg.JobID, arg.OwnerID)
 	var i GetJobRow
 	err := row.Scan(
 		&i.JobID,
+		&i.UserID,
 		&i.StatusCode,
 		&i.TrackLimit,
 		&i.CreatedAt,
@@ -172,6 +200,7 @@ func (q *Queries) GetJob(ctx context.Context, jobID int64) (GetJobRow, error) {
 		&i.SeedArtistLimit,
 		&i.TracksPerArtist,
 		&i.ProfileLimit,
+		&i.RequireTaggedTrack,
 		&i.SProcessedProfiles,
 		&i.SFailedProfiles,
 		&i.SProcessedTracks,
@@ -184,11 +213,16 @@ func (q *Queries) GetJob(ctx context.Context, jobID int64) (GetJobRow, error) {
 }
 
 const getJobForUpdate = `-- name: GetJobForUpdate :one
-SELECT job_id, status_code, track_limit, created_at, started_at, finished_at, completion_reason, error_message, crawl_mode, seed_artist_limit, tracks_per_artist, profile_limit FROM soundscout.jobs WHERE job_id = $1 FOR UPDATE
+SELECT job_id, status_code, track_limit, created_at, started_at, finished_at, completion_reason, error_message, crawl_mode, seed_artist_limit, tracks_per_artist, profile_limit, user_id, require_tagged_track FROM soundscout.jobs WHERE job_id = $1 AND ($2::bigint = 0 OR user_id = $2) FOR UPDATE
 `
 
-func (q *Queries) GetJobForUpdate(ctx context.Context, jobID int64) (SoundscoutJob, error) {
-	row := q.db.QueryRow(ctx, getJobForUpdate, jobID)
+type GetJobForUpdateParams struct {
+	JobID   int64
+	OwnerID int64
+}
+
+func (q *Queries) GetJobForUpdate(ctx context.Context, arg GetJobForUpdateParams) (SoundscoutJob, error) {
+	row := q.db.QueryRow(ctx, getJobForUpdate, arg.JobID, arg.OwnerID)
 	var i SoundscoutJob
 	err := row.Scan(
 		&i.JobID,
@@ -203,6 +237,31 @@ func (q *Queries) GetJobForUpdate(ctx context.Context, jobID int64) (SoundscoutJ
 		&i.SeedArtistLimit,
 		&i.TracksPerArtist,
 		&i.ProfileLimit,
+		&i.UserID,
+		&i.RequireTaggedTrack,
+	)
+	return i, err
+}
+
+const getSearchLimits = `-- name: GetSearchLimits :one
+SELECT seed_limit, tracks_per_artist, profile_limit, concurrent_jobs FROM soundscout.search_limits WHERE singleton
+`
+
+type GetSearchLimitsRow struct {
+	SeedLimit       int32
+	TracksPerArtist int32
+	ProfileLimit    int32
+	ConcurrentJobs  int32
+}
+
+func (q *Queries) GetSearchLimits(ctx context.Context) (GetSearchLimitsRow, error) {
+	row := q.db.QueryRow(ctx, getSearchLimits)
+	var i GetSearchLimitsRow
+	err := row.Scan(
+		&i.SeedLimit,
+		&i.TracksPerArtist,
+		&i.ProfileLimit,
+		&i.ConcurrentJobs,
 	)
 	return i, err
 }
@@ -224,23 +283,25 @@ func (q *Queries) ItemExists(ctx context.Context, arg ItemExistsParams) (bool, e
 }
 
 const listJobs = `-- name: ListJobs :many
-SELECT j.job_id, j.status_code, j.track_limit, j.created_at, j.started_at, j.finished_at,
-       j.completion_reason, j.error_message,j.crawl_mode,j.seed_artist_limit,j.tracks_per_artist,j.profile_limit,
+SELECT j.job_id, j.user_id, j.status_code, j.track_limit, j.created_at, j.started_at, j.finished_at,
+       j.completion_reason, j.error_message,j.crawl_mode,j.seed_artist_limit,j.tracks_per_artist,j.profile_limit,j.require_tagged_track,
  s.processed_profiles::bigint,s.failed_profiles::bigint,
        s.processed_tracks::bigint, s.matched_tracks::bigint,
        s.found_artists::bigint, s.found_contacts::bigint,
        ARRAY(SELECT t.name FROM soundscout.tags t JOIN soundscout.job_tags jt USING(tag_id)
              WHERE jt.job_id = j.job_id ORDER BY t.name)::text[] AS tags
 FROM soundscout.jobs j JOIN soundscout.job_statistics s USING(job_id)
-WHERE ($1::text = '' OR j.status_code = $1)
-  AND ($2::text = '' OR EXISTS (
+WHERE ($1::bigint = 0 OR j.user_id = $1)
+  AND ($2::text = '' OR j.status_code = $2)
+  AND ($3::text = '' OR EXISTS (
       SELECT 1 FROM soundscout.job_tags jt JOIN soundscout.tags t USING(tag_id)
-      WHERE jt.job_id = j.job_id AND lower(t.name) = lower($2)))
+      WHERE jt.job_id = j.job_id AND lower(t.name) = lower($3)))
 ORDER BY j.created_at DESC, j.job_id DESC
-LIMIT $4 OFFSET $3
+LIMIT $5 OFFSET $4
 `
 
 type ListJobsParams struct {
+	OwnerID    int64
 	Status     string
 	Tag        string
 	PageOffset int32
@@ -249,6 +310,7 @@ type ListJobsParams struct {
 
 type ListJobsRow struct {
 	JobID              int64
+	UserID             int64
 	StatusCode         string
 	TrackLimit         int32
 	CreatedAt          pgtype.Timestamptz
@@ -260,6 +322,7 @@ type ListJobsRow struct {
 	SeedArtistLimit    int32
 	TracksPerArtist    int32
 	ProfileLimit       int32
+	RequireTaggedTrack bool
 	SProcessedProfiles int64
 	SFailedProfiles    int64
 	SProcessedTracks   int64
@@ -271,6 +334,7 @@ type ListJobsRow struct {
 
 func (q *Queries) ListJobs(ctx context.Context, arg ListJobsParams) ([]ListJobsRow, error) {
 	rows, err := q.db.Query(ctx, listJobs,
+		arg.OwnerID,
 		arg.Status,
 		arg.Tag,
 		arg.PageOffset,
@@ -285,6 +349,7 @@ func (q *Queries) ListJobs(ctx context.Context, arg ListJobsParams) ([]ListJobsR
 		var i ListJobsRow
 		if err := rows.Scan(
 			&i.JobID,
+			&i.UserID,
 			&i.StatusCode,
 			&i.TrackLimit,
 			&i.CreatedAt,
@@ -296,6 +361,7 @@ func (q *Queries) ListJobs(ctx context.Context, arg ListJobsParams) ([]ListJobsR
 			&i.SeedArtistLimit,
 			&i.TracksPerArtist,
 			&i.ProfileLimit,
+			&i.RequireTaggedTrack,
 			&i.SProcessedProfiles,
 			&i.SFailedProfiles,
 			&i.SProcessedTracks,
@@ -312,6 +378,17 @@ func (q *Queries) ListJobs(ctx context.Context, arg ListJobsParams) ([]ListJobsR
 		return nil, err
 	}
 	return items, nil
+}
+
+const lockJobUser = `-- name: LockJobUser :one
+SELECT user_id FROM soundscout.users WHERE user_id = (SELECT user_id FROM soundscout.jobs WHERE job_id = $1) FOR UPDATE
+`
+
+func (q *Queries) LockJobUser(ctx context.Context, jobID int64) (int64, error) {
+	row := q.db.QueryRow(ctx, lockJobUser, jobID)
+	var user_id int64
+	err := row.Scan(&user_id)
+	return user_id, err
 }
 
 const recoverJobs = `-- name: RecoverJobs :exec

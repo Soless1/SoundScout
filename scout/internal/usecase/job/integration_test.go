@@ -109,7 +109,7 @@ func TestPipeline(t *testing.T) {
 			t.Error(err)
 		}
 	}()
-	server := httptest.NewServer(app.NewHTTPHandler(controller.New(jobcontroller.NewJobServer(service, zap.NewNop()), catalogcontroller.NewCatalogServer(catalog.NewCatalogService(collection, jobs), zap.NewNop()), statisticscontroller.NewStatisticsServer(statistics.NewStatisticsService(jobs, unavailableAnalytics{}, zap.NewNop()), zap.NewNop())), pool, "demo", "", 5))
+	server := httptest.NewServer(app.NewHTTPHandler(controller.New(jobcontroller.NewJobServer(service, zap.NewNop()), catalogcontroller.NewCatalogServer(catalog.NewCatalogService(collection, jobs), zap.NewNop()), statisticscontroller.NewStatisticsServer(statistics.NewStatisticsService(jobs, unavailableAnalytics{}, zap.NewNop()), zap.NewNop()), pipelineAuth{}, pipelineAdmin{}), pool, "demo", "", 5))
 	defer server.Close()
 	call := func(method, path, body string, want int) map[string]any {
 		t.Helper()
@@ -314,3 +314,22 @@ func TestPipeline(t *testing.T) {
 		t.Fatalf("processed event count %d differs from saved %d", processed, first.ProcessedTracks)
 	}
 }
+
+// Pipeline tests exercise the crawler as an internal administrator.
+// Authentication and isolation are covered by the dedicated auth integration test.
+type pipelineAuth struct{}
+
+func (pipelineAuth) Register(_ *http.ServeMux) {}
+
+func (pipelineAuth) Middleware(next http.Handler) http.Handler {
+	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		next.ServeHTTP(w, r.WithContext(entity.WithUser(r.Context(), entity.User{
+			ID:   1,
+			Role: entity.RoleAdmin,
+		})))
+	})
+}
+
+type pipelineAdmin struct{}
+
+func (pipelineAdmin) Register(_ *http.ServeMux) {}

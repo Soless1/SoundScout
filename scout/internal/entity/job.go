@@ -20,25 +20,27 @@ const (
 )
 
 type Job struct {
-	ID                int64
-	Status            JobStatus
-	Tags              []string
-	TrackLimit        int
-	CrawlMode         string
-	SeedArtistLimit   int
-	TracksPerArtist   int
-	ProfileLimit      int
-	ProcessedProfiles int64
-	FailedProfiles    int64
-	CreatedAt         time.Time
-	StartedAt         *time.Time
-	FinishedAt        *time.Time
-	CompletionReason  string
-	ErrorMessage      string
-	ProcessedTracks   int64
-	MatchedTracks     int64
-	FoundArtists      int64
-	FoundContacts     int64
+	ID                 int64
+	UserID             int64
+	Status             JobStatus
+	Tags               []string
+	TrackLimit         int
+	CrawlMode          string
+	SeedArtistLimit    int
+	TracksPerArtist    int
+	ProfileLimit       int
+	RequireTaggedTrack bool
+	ProcessedProfiles  int64
+	FailedProfiles     int64
+	CreatedAt          time.Time
+	StartedAt          *time.Time
+	FinishedAt         *time.Time
+	CompletionReason   string
+	ErrorMessage       string
+	ProcessedTracks    int64
+	MatchedTracks      int64
+	FoundArtists       int64
+	FoundContacts      int64
 }
 
 type JobFilter struct {

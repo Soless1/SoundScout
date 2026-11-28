@@ -2,6 +2,26 @@ version: "2"
 sql:
   - engine: postgresql
     schema: migrations
+    queries: internal/repository/user/queries.sql
+    gen:
+      go:
+        package: sqlc
+        out: internal/repository/user/sqlc
+        sql_package: pgx/v5
+        emit_interface: true
+        emit_empty_slices: true
+  - engine: postgresql
+    schema: migrations
+    queries: internal/repository/session/queries.sql
+    gen:
+      go:
+        package: sqlc
+        out: internal/repository/session/sqlc
+        sql_package: pgx/v5
+        emit_interface: true
+        emit_empty_slices: true
+  - engine: postgresql
+    schema: migrations
     queries: internal/repository/job/queries.sql
     gen:
       go:

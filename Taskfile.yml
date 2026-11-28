@@ -129,3 +129,10 @@ tasks:
       vars: [TEST_CHROMIUM_PATH]
     cmds:
       - go test -tags=integration ./scout/internal/adapter/soundcloud/browser -count=1 -v -timeout 4m
+
+  test:auth:
+    desc: "Test authentication and access isolation against a dedicated database"
+    requires:
+      vars: [TEST_AUTH_DATABASE_URL]
+    cmds:
+      - go test -tags=integration ./scout/internal/usecase/auth -count=1 -v -timeout 90s

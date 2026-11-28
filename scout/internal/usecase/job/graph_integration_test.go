@@ -50,14 +50,14 @@ func TestGraphPipeline(t *testing.T) {
 			t.Error(err)
 		}
 	}()
-	server := httptest.NewServer(app.NewHTTPHandler(controller.New(jobcontroller.NewJobServer(svc, zap.NewNop()), catalogcontroller.NewCatalogServer(catalog.NewCatalogService(collection, jobs), zap.NewNop()), statisticscontroller.NewStatisticsServer(statistics.NewStatisticsService(jobs, unavailableAnalytics{}, zap.NewNop()), zap.NewNop())), pool, "demo", "", 5))
+	server := httptest.NewServer(app.NewHTTPHandler(controller.New(jobcontroller.NewJobServer(svc, zap.NewNop()), catalogcontroller.NewCatalogServer(catalog.NewCatalogService(collection, jobs), zap.NewNop()), statisticscontroller.NewStatisticsServer(statistics.NewStatisticsService(jobs, unavailableAnalytics{}, zap.NewNop()), zap.NewNop()), pipelineAuth{}, pipelineAdmin{}), pool, "demo", "", 5))
 	defer server.Close()
 	for _, options := range [][2]int{{0, 1}, {101, 1}, {1, 0}, {1, 21}} {
-		if _, err = svc.CreateGraphJob(ctx, []string{"hyperpop"}, options[0], options[1], 0); err == nil {
+		if _, err = svc.CreateGraphJob(ctx, []string{"hyperpop"}, options[0], options[1], 0, false); err == nil {
 			t.Fatal("invalid N/M accepted")
 		}
 	}
-	item, err := svc.CreateGraphJob(ctx, []string{"hyperpop"}, 2, 2, 0)
+	item, err := svc.CreateGraphJob(ctx, []string{"hyperpop"}, 2, 2, 0, false)
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -120,7 +120,7 @@ func TestGraphPipeline(t *testing.T) {
 		t.Fatal(err)
 	}
 	_ = response.Body.Close()
-	limited, err := svc.CreateGraphJob(ctx, []string{"hyperpop"}, 2, 2, 3)
+	limited, err := svc.CreateGraphJob(ctx, []string{"hyperpop"}, 2, 2, 3, false)
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -144,7 +144,7 @@ func TestGraphPipeline(t *testing.T) {
 	if limited.Status != entity.JobStatusCompleted || limited.ProcessedProfiles != 3 || limited.CompletionReason != "limit_reached" {
 		t.Fatalf("profile limit not respected: %+v", limited)
 	}
-	cancelled, err := svc.CreateGraphJob(ctx, []string{"hyperpop"}, 12, 20, 0)
+	cancelled, err := svc.CreateGraphJob(ctx, []string{"hyperpop"}, 12, 20, 0, false)
 	if err != nil {
 		t.Fatal(err)
 	}

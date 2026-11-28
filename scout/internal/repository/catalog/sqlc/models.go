@@ -18,18 +18,20 @@ type SoundscoutArtist struct {
 }
 
 type SoundscoutJob struct {
-	JobID            int64
-	StatusCode       string
-	TrackLimit       int32
-	CreatedAt        pgtype.Timestamptz
-	StartedAt        pgtype.Timestamptz
-	FinishedAt       pgtype.Timestamptz
-	CompletionReason pgtype.Text
-	ErrorMessage     pgtype.Text
-	CrawlMode        string
-	SeedArtistLimit  int32
-	TracksPerArtist  int32
-	ProfileLimit     int32
+	JobID              int64
+	StatusCode         string
+	TrackLimit         int32
+	CreatedAt          pgtype.Timestamptz
+	StartedAt          pgtype.Timestamptz
+	FinishedAt         pgtype.Timestamptz
+	CompletionReason   pgtype.Text
+	ErrorMessage       pgtype.Text
+	CrawlMode          string
+	SeedArtistLimit    int32
+	TracksPerArtist    int32
+	ProfileLimit       int32
+	UserID             int64
+	RequireTaggedTrack bool
 }
 
 type SoundscoutJobArtist struct {
@@ -93,6 +95,22 @@ type SoundscoutJobTag struct {
 	TagID int64
 }
 
+type SoundscoutSearchLimit struct {
+	Singleton       bool
+	SeedLimit       int32
+	TracksPerArtist int32
+	ProfileLimit    int32
+	ConcurrentJobs  int32
+}
+
+type SoundscoutSession struct {
+	SessionID string
+	UserID    int64
+	TokenHash string
+	ExpiresAt pgtype.Timestamptz
+	CreatedAt pgtype.Timestamptz
+}
+
 type SoundscoutTag struct {
 	TagID int64
 	Name  string
@@ -118,4 +136,13 @@ type SoundscoutTrack struct {
 type SoundscoutTrackTag struct {
 	TrackID int64
 	TagID   int64
+}
+
+type SoundscoutUser struct {
+	UserID       int64
+	Login        string
+	PasswordHash string
+	Role         string
+	Blocked      bool
+	CreatedAt    pgtype.Timestamptz
 }

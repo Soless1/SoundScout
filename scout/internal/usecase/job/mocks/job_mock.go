@@ -71,17 +71,17 @@ func (mr *MockjobRepositoryMockRecorder) CancelJob(ctx, id any) *gomock.Call {
 }
 
 // ConfigureGraph mocks base method.
-func (m_2 *MockjobRepository) ConfigureGraph(ctx context.Context, id int64, n, m, profileLimit int) error {
+func (m_2 *MockjobRepository) ConfigureGraph(ctx context.Context, id int64, n, m, profileLimit int, requireTaggedTrack bool) error {
 	m_2.ctrl.T.Helper()
-	ret := m_2.ctrl.Call(m_2, "ConfigureGraph", ctx, id, n, m, profileLimit)
+	ret := m_2.ctrl.Call(m_2, "ConfigureGraph", ctx, id, n, m, profileLimit, requireTaggedTrack)
 	ret0, _ := ret[0].(error)
 	return ret0
 }
 
 // ConfigureGraph indicates an expected call of ConfigureGraph.
-func (mr *MockjobRepositoryMockRecorder) ConfigureGraph(ctx, id, n, m, profileLimit any) *gomock.Call {
+func (mr *MockjobRepositoryMockRecorder) ConfigureGraph(ctx, id, n, m, profileLimit, requireTaggedTrack any) *gomock.Call {
 	mr.mock.ctrl.T.Helper()
-	return mr.mock.ctrl.RecordCallWithMethodType(mr.mock, "ConfigureGraph", reflect.TypeOf((*MockjobRepository)(nil).ConfigureGraph), ctx, id, n, m, profileLimit)
+	return mr.mock.ctrl.RecordCallWithMethodType(mr.mock, "ConfigureGraph", reflect.TypeOf((*MockjobRepository)(nil).ConfigureGraph), ctx, id, n, m, profileLimit, requireTaggedTrack)
 }
 
 // CountItems mocks base method.

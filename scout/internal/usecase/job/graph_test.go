@@ -20,11 +20,31 @@ func TestGraphProfileLimit(t *testing.T) {
 		limit int
 		want  int
 	}{
-		{name: "below seed count", limit: 1, want: 1},
-		{name: "during expansion", limit: 3, want: 3},
-		{name: "concurrent workers", limit: 5, want: 5},
-		{name: "source exhausted", limit: 100, want: 6},
-		{name: "legacy unlimited", limit: 0, want: 6},
+		{
+			name:  "below seed count",
+			limit: 1,
+			want:  1,
+		},
+		{
+			name:  "during expansion",
+			limit: 3,
+			want:  3,
+		},
+		{
+			name:  "concurrent workers",
+			limit: 5,
+			want:  5,
+		},
+		{
+			name:  "source exhausted",
+			limit: 100,
+			want:  6,
+		},
+		{
+			name:  "legacy unlimited",
+			limit: 0,
+			want:  6,
+		},
 	} {
 		t.Run(test.name, func(t *testing.T) {
 			ctrl := gomock.NewController(t)
@@ -76,7 +96,7 @@ func TestGraphProfileLimit(t *testing.T) {
 func TestGraphProfileLimitValidation(t *testing.T) {
 	service := NewJobService(nil, nil, nil, nil, nil, zap.NewNop(), 5)
 	for _, limit := range []int{-1, entity.MaxProfileLimit + 1} {
-		if _, err := service.CreateGraphJob(context.Background(), []string{"hyperpop"}, 2, 2, limit); !errors.Is(err, entity.ErrInvalidInput) {
+		if _, err := service.CreateGraphJob(context.Background(), []string{"hyperpop"}, 2, 2, limit, false); !errors.Is(err, entity.ErrInvalidInput) {
 			t.Fatalf("profile limit %d: error = %v, want invalid input", limit, err)
 		}
 	}

@@ -6,6 +6,7 @@ Run from the repository root: python integration-tests/browser/e2e.py
 
 import json
 import os
+import urllib.error
 import time
 import urllib.request
 from pathlib import Path
@@ -17,9 +18,31 @@ OUTPUT = Path(__file__).resolve().parents[2] / '.qa'
 OUTPUT.mkdir(exist_ok=True)
 
 
+ACCESS_TOKEN = ''
+
+def auth_credentials():
+    values = {}
+    env_file = Path(__file__).resolve().parents[2] / '.env'
+    if env_file.exists():
+        for line in env_file.read_text(encoding='utf-8').splitlines():
+            if '=' in line and not line.startswith('#'):
+                key, value = line.split('=', 1)
+                values[key] = value
+    login = os.getenv('AUTH_ADMIN_LOGIN', values.get('AUTH_ADMIN_LOGIN', 'admin'))
+    password = os.getenv('AUTH_ADMIN_PASSWORD', values.get('AUTH_ADMIN_PASSWORD', ''))
+    if not password:
+        raise RuntimeError('Set AUTH_ADMIN_PASSWORD for browser checks')
+    return {'login': login, 'password': password}
+
+
 def api(path, body=None):
+    global ACCESS_TOKEN
+    if not ACCESS_TOKEN:
+        request = urllib.request.Request(BASE + '/api/v1/auth/login', data=json.dumps(auth_credentials()).encode(), headers={'Content-Type': 'application/json'})
+        with urllib.request.urlopen(request, timeout=15) as response:
+            ACCESS_TOKEN = json.load(response)['access_token']
     data = json.dumps(body).encode() if body is not None else None
-    req = urllib.request.Request(BASE + '/api/v1' + path, data=data, headers={'Content-Type': 'application/json'})
+    req = urllib.request.Request(BASE + '/api/v1' + path, data=data, headers={'Content-Type': 'application/json', 'Authorization': 'Bearer ' + ACCESS_TOKEN})
     with urllib.request.urlopen(req, timeout=15) as response:
         return json.load(response)
 
@@ -45,6 +68,12 @@ def main():
             page.wait_for_function("getComputedStyle(document.querySelector('.page-content')).opacity === '1'")
             page.screenshot(path=str(OUTPUT / name), full_page=True)
         page.goto(BASE + '/create')
+        page.get_by_role('heading', name='Вход', exact=True).wait_for()
+        credentials = auth_credentials()
+        page.get_by_label('Логин', exact=True).fill(credentials['login'])
+        page.get_by_label('Пароль', exact=True).fill(credentials['password'])
+        page.get_by_role('button', name='Войти', exact=True).click()
+        page.get_by_role('heading', name='Создание задания', exact=True).wait_for()
         page.locator('#crawl-mode').select_option('tracks')
         page.get_by_role('heading', name='Создание задания').wait_for()
         page.get_by_text('Деморежим', exact=True).wait_for()

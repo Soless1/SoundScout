@@ -9,15 +9,23 @@ import (
 	"time"
 
 	adapterkafka "github.com/Soless1/SoundScout/scout/internal/adapter/events/kafka"
+	"github.com/Soless1/SoundScout/scout/internal/adapter/password"
+	"github.com/Soless1/SoundScout/scout/internal/adapter/token"
 	"github.com/Soless1/SoundScout/scout/internal/config"
 	"github.com/Soless1/SoundScout/scout/internal/controller"
+	admincontroller "github.com/Soless1/SoundScout/scout/internal/controller/admin"
+	authcontroller "github.com/Soless1/SoundScout/scout/internal/controller/auth"
 	catalogcontroller "github.com/Soless1/SoundScout/scout/internal/controller/catalog"
 	jobcontroller "github.com/Soless1/SoundScout/scout/internal/controller/job"
 	statisticscontroller "github.com/Soless1/SoundScout/scout/internal/controller/statistics"
 	analyticsrepo "github.com/Soless1/SoundScout/scout/internal/repository/analytics"
 	catalogrepo "github.com/Soless1/SoundScout/scout/internal/repository/catalog"
 	jobrepo "github.com/Soless1/SoundScout/scout/internal/repository/job"
+	sessionrepo "github.com/Soless1/SoundScout/scout/internal/repository/session"
 	"github.com/Soless1/SoundScout/scout/internal/repository/transactor"
+	userrepo "github.com/Soless1/SoundScout/scout/internal/repository/user"
+	adminusecase "github.com/Soless1/SoundScout/scout/internal/usecase/admin"
+	authusecase "github.com/Soless1/SoundScout/scout/internal/usecase/auth"
 	catalogusecase "github.com/Soless1/SoundScout/scout/internal/usecase/catalog"
 	jobusecase "github.com/Soless1/SoundScout/scout/internal/usecase/job"
 	statisticsusecase "github.com/Soless1/SoundScout/scout/internal/usecase/statistics"
@@ -62,6 +70,23 @@ func Run(logger *zap.Logger, cfg *config.Config) {
 		return
 	}
 	jobTransactor := transactor.NewTransactor(pool)
+	tokenManager, err := token.NewManager(cfg.Auth.JWTSecret, cfg.Auth.AccessLifetime)
+	if err != nil {
+		logger.Error("failed to configure JWT", zap.Error(err))
+		return
+	}
+	userRepo := userrepo.NewPostgresRepository(pool)
+	sessionRepo := sessionrepo.NewPostgresRepository(pool)
+	authService, err := authusecase.NewAuthService(userRepo, sessionRepo, tokenManager, password.NewHasher(), cfg.Auth.AccessLifetime, cfg.Auth.RefreshLifetime)
+	if err != nil {
+		logger.Error("failed to initialize authentication", zap.Error(err))
+		return
+	}
+	if err2 := authService.Bootstrap(startupCtx, cfg.Auth.AdminLogin, cfg.Auth.AdminPassword); err2 != nil {
+		logger.Error("failed to initialize administrator", zap.Error(err2))
+		return
+	}
+	adminService := adminusecase.NewAdminService(userRepo)
 
 	publisher := adapterkafka.NewPublisher(cfg.KafkaBrokerAddrs(), cfg.Kafka.Topic, logger)
 	defer func() {
@@ -102,7 +127,9 @@ func Run(logger *zap.Logger, cfg *config.Config) {
 	jobServer := jobcontroller.NewJobServer(jobService, logger)
 	catalogServer := catalogcontroller.NewCatalogServer(catalogService, logger)
 	statisticsServer := statisticscontroller.NewStatisticsServer(statisticsService, logger)
-	api := controller.New(jobServer, catalogServer, statisticsServer)
+	authServer := authcontroller.NewAuthServer(authService, logger, cfg.HTTP.AllowedOrigin, cfg.Auth.CookieSecure)
+	adminServer := admincontroller.NewAdminServer(adminService, logger)
+	api := controller.New(jobServer, catalogServer, statisticsServer, authServer, adminServer)
 
 	publishCtx, stopPublisher := context.WithCancel(context.Background())
 	publisherDone := make(chan struct{})

@@ -264,7 +264,16 @@ func (s *jobService) checkPerson(ctx context.Context, job entity.Job, candidate 
 		return nil
 	}
 	if err == nil {
-		check.Contacts = contact.ExtractTelegram(profile)
+		check.Contacts, err = s.personContacts(ctx, job, profile)
+		if ctx.Err() != nil {
+			return ctx.Err()
+		}
+		if errors.Is(err, entity.ErrSourceAccess) {
+			return err
+		}
+		if err != nil {
+			check.ErrorMessage = err.Error()
+		}
 	}
 	err = s.transactor.WithTx(ctx, func(tx context.Context) error {
 		current, loadErr := s.jobRepository.GetJobForUpdate(tx, job.ID)
@@ -287,6 +296,59 @@ func (s *jobService) checkPerson(ctx context.Context, job entity.Job, candidate 
 		s.emit(ctx, job.ID, worker, "contact_found", "artist", check.Profile.SoundCloudID, nil)
 	}
 	return nil
+}
+
+func (s *jobService) personContacts(ctx context.Context, job entity.Job, profile entity.Artist) ([]entity.Contact, error) {
+	contacts := contact.ExtractTelegram(profile)
+	if !job.RequireTaggedTrack || len(contacts) == 0 {
+		return contacts, nil
+	}
+	source, ok := s.source.(graphSoundCloudClient)
+	if !ok {
+		return nil, errors.New("SoundCloud source does not support track tag verification")
+	}
+	matched, err := hasTaggedTrack(ctx, source, profile, job.Tags)
+	if err != nil || !matched {
+		return nil, err
+	}
+	return contacts, nil
+}
+
+func hasTaggedTrack(ctx context.Context, source graphSoundCloudClient, profile entity.Artist, tags []string) (bool, error) {
+	scanCtx, cancel := context.WithCancel(ctx)
+	defer cancel()
+	cursor := ""
+	seen := make(map[string]struct{})
+	for {
+		if err := scanCtx.Err(); err != nil {
+			return false, err
+		}
+		page, err := source.ArtistTracks(scanCtx, profile, cursor)
+		if err != nil {
+			return false, err
+		}
+		for _, track := range page.Tracks {
+			if sameArtist(profile, track.Artist) && matchesAny(normalizeTags(track.Tags), tags) {
+				closeGraphCursor(source, page.Next)
+				return true, nil
+			}
+		}
+		if page.Next == "" {
+			return false, nil
+		}
+		if err = advanceCursor(page.Next, seen); err != nil {
+			closeGraphCursor(source, page.Next)
+			return false, err
+		}
+		cursor = page.Next
+	}
+}
+
+func sameArtist(profile, owner entity.Artist) bool {
+	if profile.SoundCloudID != "" && owner.SoundCloudID != "" {
+		return profile.SoundCloudID == owner.SoundCloudID
+	}
+	return httpsURL(owner.ProfileURL) && strings.TrimSuffix(profile.ProfileURL, "/") == strings.TrimSuffix(owner.ProfileURL, "/")
 }
 
 func closeGraphCursor(source graphSoundCloudClient, cursor string) {

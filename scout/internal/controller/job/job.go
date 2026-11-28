@@ -10,7 +10,7 @@ import (
 type (
 	jobService interface {
 		CreateJob(ctx context.Context, tags []string, limit int) (entity.Job, error)
-		CreateGraphJob(ctx context.Context, tags []string, n int, m int, profileLimit int) (entity.Job, error)
+		CreateGraphJob(ctx context.Context, tags []string, n int, m int, profileLimit int, requireTaggedTrack bool) (entity.Job, error)
 		GetJob(ctx context.Context, id int64) (entity.Job, error)
 		ListJobs(ctx context.Context, filter entity.JobFilter) ([]entity.Job, int64, error)
 		StartJob(ctx context.Context, id int64) (entity.Job, error)

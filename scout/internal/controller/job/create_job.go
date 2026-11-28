@@ -13,12 +13,13 @@ import (
 
 func (c *jobServer) CreateJob(w http.ResponseWriter, r *http.Request) {
 	var request struct {
-		Tags            []string `json:"tags"`
-		TrackLimit      int      `json:"track_limit"`
-		CrawlMode       string   `json:"crawl_mode"`
-		SeedArtistLimit int      `json:"seed_artist_limit"`
-		TracksPerArtist int      `json:"tracks_per_artist"`
-		ProfileLimit    int      `json:"profile_limit"`
+		Tags               []string `json:"tags"`
+		TrackLimit         int      `json:"track_limit"`
+		CrawlMode          string   `json:"crawl_mode"`
+		SeedArtistLimit    int      `json:"seed_artist_limit"`
+		TracksPerArtist    int      `json:"tracks_per_artist"`
+		ProfileLimit       int      `json:"profile_limit"`
+		RequireTaggedTrack bool     `json:"require_tagged_track"`
 	}
 	r.Body = http.MaxBytesReader(w, r.Body, 64<<10)
 	decoder := json.NewDecoder(r.Body)
@@ -35,9 +36,9 @@ func (c *jobServer) CreateJob(w http.ResponseWriter, r *http.Request) {
 	var err error
 	switch request.CrawlMode {
 	case entity.CrawlGraph:
-		job, err = c.jobService.CreateGraphJob(r.Context(), request.Tags, request.SeedArtistLimit, request.TracksPerArtist, request.ProfileLimit)
+		job, err = c.jobService.CreateGraphJob(r.Context(), request.Tags, request.SeedArtistLimit, request.TracksPerArtist, request.ProfileLimit, request.RequireTaggedTrack)
 	case "", "tracks":
-		if request.SeedArtistLimit != 0 || request.TracksPerArtist != 0 || request.ProfileLimit != 0 {
+		if request.SeedArtistLimit != 0 || request.TracksPerArtist != 0 || request.ProfileLimit != 0 || request.RequireTaggedTrack {
 			err = entity.ErrInvalidInput
 		} else {
 			job, err = c.jobService.CreateJob(r.Context(), request.Tags, request.TrackLimit)

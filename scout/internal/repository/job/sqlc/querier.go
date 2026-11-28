@@ -14,12 +14,15 @@ type Querier interface {
 	ConfigureGraph(ctx context.Context, arg ConfigureGraphParams) error
 	CountItems(ctx context.Context, jobID int64) (int64, error)
 	CountJobs(ctx context.Context, arg CountJobsParams) (int64, error)
-	CreateJob(ctx context.Context, trackLimit int32) (int64, error)
+	CountRunningJobs(ctx context.Context, userID int64) (int64, error)
+	CreateJob(ctx context.Context, arg CreateJobParams) (int64, error)
 	FinishJob(ctx context.Context, arg FinishJobParams) error
-	GetJob(ctx context.Context, jobID int64) (GetJobRow, error)
-	GetJobForUpdate(ctx context.Context, jobID int64) (SoundscoutJob, error)
+	GetJob(ctx context.Context, arg GetJobParams) (GetJobRow, error)
+	GetJobForUpdate(ctx context.Context, arg GetJobForUpdateParams) (SoundscoutJob, error)
+	GetSearchLimits(ctx context.Context) (GetSearchLimitsRow, error)
 	ItemExists(ctx context.Context, arg ItemExistsParams) (bool, error)
 	ListJobs(ctx context.Context, arg ListJobsParams) ([]ListJobsRow, error)
+	LockJobUser(ctx context.Context, jobID int64) (int64, error)
 	RecoverJobs(ctx context.Context) error
 	SaveItem(ctx context.Context, arg SaveItemParams) error
 	StartJob(ctx context.Context, jobID int64) error

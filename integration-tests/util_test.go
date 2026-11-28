@@ -6,6 +6,7 @@ import (
 	"io"
 	"net/http"
 	"os"
+	"sync"
 	"testing"
 	"time"
 )
@@ -52,6 +53,7 @@ func callAPI(t *testing.T, method, path string, body any, expectedStatus int, re
 		t.Fatal(err)
 	}
 	req.Header.Set("Content-Type", "application/json")
+	req.Header.Set("Authorization", "Bearer "+testAccessToken(t))
 	client := http.Client{Timeout: 15 * time.Second}
 	result, err := client.Do(req)
 	if err != nil {
@@ -95,4 +97,42 @@ func awaitJob(t *testing.T, id string, ready func(job) bool) job {
 	}
 	t.Fatal("job did not reach the expected state")
 	return job{}
+}
+
+var authOnce sync.Once
+var accessToken string
+
+func testAccessToken(t *testing.T) string {
+	t.Helper()
+	authOnce.Do(func() {
+		login := os.Getenv("AUTH_ADMIN_LOGIN")
+		if login == "" {
+			login = "admin"
+		}
+		password := os.Getenv("AUTH_ADMIN_PASSWORD")
+		if password == "" {
+			t.Fatal("set AUTH_ADMIN_PASSWORD for integration tests")
+		}
+		body, _ := json.Marshal(map[string]string{"login": login, "password": password})
+		client := http.Client{Timeout: 15 * time.Second}
+		response, err := client.Post(gatewayAddress()+"/api/v1/auth/login", "application/json", bytes.NewReader(body))
+		if err != nil {
+			t.Fatal(err)
+		}
+		defer response.Body.Close()
+		if response.StatusCode != http.StatusOK {
+			t.Fatalf("test login: HTTP %d", response.StatusCode)
+		}
+		var result struct {
+			AccessToken string `json:"access_token"`
+		}
+		if err := json.NewDecoder(response.Body).Decode(&result); err != nil {
+			t.Fatal(err)
+		}
+		accessToken = result.AccessToken
+	})
+	if accessToken == "" {
+		t.Fatal("integration test authentication failed")
+	}
+	return accessToken
 }

@@ -19,6 +19,15 @@ const (
 
 type (
 	Config struct {
+		Auth struct {
+			JWTSecret       string        `env:"AUTH_JWT_SECRET"`
+			AccessLifetime  time.Duration `env:"AUTH_ACCESS_LIFETIME" envDefault:"15m"`
+			RefreshLifetime time.Duration `env:"AUTH_REFRESH_LIFETIME" envDefault:"168h"`
+			CookieSecure    bool          `env:"AUTH_COOKIE_SECURE" envDefault:"false"`
+			AdminLogin      string        `env:"AUTH_ADMIN_LOGIN" envDefault:"admin"`
+			AdminPassword   string        `env:"AUTH_ADMIN_PASSWORD"`
+		}
+
 		HTTP struct {
 			Port            string        `env:"HTTP_PORT" envDefault:"8080"`
 			ShutdownTimeout time.Duration `env:"HTTP_SHUTDOWN_TIMEOUT" envDefault:"10s"`

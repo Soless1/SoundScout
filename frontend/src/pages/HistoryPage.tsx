@@ -1,3 +1,4 @@
+import { useAuth } from '../lib/auth'
 import { useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import { api, query, type Job, type Page } from '../lib/api'
@@ -15,6 +16,7 @@ import {
 } from '../components/UI'
 
 export default function HistoryPage() {
+  const auth = useAuth()
   const [status, setStatus] = useState('')
   const [tagInput, setTagInput] = useState('')
   const [tag, setTag] = useState('')
@@ -137,6 +139,8 @@ export default function HistoryPage() {
                     </td>
                     <td>
                       <Tags tags={job.tags} />
+                      {auth.user?.role === 'admin' && <small>Пользователь №{job.user_id}</small>}
+                      {job.crawl_mode === 'graph' && job.require_tagged_track && <small>Telegram только с треком по тегу</small>}
                       {job.crawl_mode === 'graph' && <small>N={job.seed_artist_limit} · M={job.tracks_per_artist} · Лимит людей: {job.profile_limit || 'без лимита'}</small>}
                     </td>
                     <td>

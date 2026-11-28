@@ -17,7 +17,7 @@ import (
 type (
 	jobRepository interface {
 		CreateJob(ctx context.Context, limit int) (int64, error)
-		ConfigureGraph(ctx context.Context, id int64, n int, m int, profileLimit int) error
+		ConfigureGraph(ctx context.Context, id int64, n int, m int, profileLimit int, requireTaggedTrack bool) error
 		AddJobTag(ctx context.Context, jobID int64, tagID int64) error
 		GetJob(ctx context.Context, id int64) (entity.Job, error)
 		GetJobForUpdate(ctx context.Context, id int64) (entity.Job, error)
@@ -101,20 +101,20 @@ func NewJobService(
 }
 
 func (s *jobService) CreateJob(ctx context.Context, tags []string, limit int) (entity.Job, error) {
-	return s.createJob(ctx, tags, limit, 0, 0, 0)
+	return s.createJob(ctx, tags, limit, 0, 0, 0, false)
 }
 
-func (s *jobService) CreateGraphJob(ctx context.Context, tags []string, n, m, profileLimit int) (entity.Job, error) {
+func (s *jobService) CreateGraphJob(ctx context.Context, tags []string, n, m, profileLimit int, requireTaggedTrack bool) (entity.Job, error) {
 	if n < 1 || n > 100 || m < 1 || m > 20 || profileLimit < 0 || profileLimit > entity.MaxProfileLimit {
 		return entity.Job{}, entity.ErrInvalidInput
 	}
 	if _, ok := s.source.(graphSoundCloudClient); !ok {
 		return entity.Job{}, entity.ErrSourceAccess
 	}
-	return s.createJob(ctx, tags, entity.MaxTrackLimit, n, m, profileLimit)
+	return s.createJob(ctx, tags, entity.MaxTrackLimit, n, m, profileLimit, requireTaggedTrack)
 }
 
-func (s *jobService) createJob(ctx context.Context, tags []string, limit, n, m, profileLimit int) (entity.Job, error) {
+func (s *jobService) createJob(ctx context.Context, tags []string, limit, n, m, profileLimit int, requireTaggedTrack bool) (entity.Job, error) {
 	tags = normalizeTags(tags)
 	if len(tags) == 0 || len(tags) > entity.MaxTags || limit < 1 || limit > entity.MaxTrackLimit {
 		return entity.Job{}, fmt.Errorf("%w: требуется 1–10 тегов и лимит от 1 до 1000", entity.ErrInvalidInput)
@@ -127,7 +127,7 @@ func (s *jobService) createJob(ctx context.Context, tags []string, limit, n, m, 
 			return err
 		}
 		if n > 0 {
-			if err = s.jobRepository.ConfigureGraph(ctx, id, n, m, profileLimit); err != nil {
+			if err = s.jobRepository.ConfigureGraph(ctx, id, n, m, profileLimit, requireTaggedTrack); err != nil {
 				return err
 			}
 		}

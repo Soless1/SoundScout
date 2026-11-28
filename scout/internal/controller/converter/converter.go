@@ -3,6 +3,7 @@ package converter
 import (
 	"encoding/json"
 	"errors"
+	"io"
 	"net/http"
 	"strconv"
 	"strings"
@@ -13,25 +14,27 @@ import (
 )
 
 type JobResponse struct {
-	ID                string           `json:"id"`
-	Status            entity.JobStatus `json:"status"`
-	Tags              []string         `json:"tags"`
-	TrackLimit        int              `json:"track_limit"`
-	CrawlMode         string           `json:"crawl_mode"`
-	SeedArtistLimit   int              `json:"seed_artist_limit"`
-	TracksPerArtist   int              `json:"tracks_per_artist"`
-	ProfileLimit      int              `json:"profile_limit"`
-	ProcessedProfiles int64            `json:"processed_profiles"`
-	FailedProfiles    int64            `json:"failed_profiles"`
-	CreatedAt         time.Time        `json:"created_at"`
-	StartedAt         *time.Time       `json:"started_at"`
-	FinishedAt        *time.Time       `json:"finished_at"`
-	CompletionReason  string           `json:"completion_reason"`
-	ErrorMessage      string           `json:"error_message"`
-	ProcessedTracks   int64            `json:"processed_tracks"`
-	MatchedTracks     int64            `json:"matched_tracks"`
-	FoundArtists      int64            `json:"found_artists"`
-	FoundContacts     int64            `json:"found_contacts"`
+	ID                 string           `json:"id"`
+	UserID             string           `json:"user_id"`
+	Status             entity.JobStatus `json:"status"`
+	Tags               []string         `json:"tags"`
+	TrackLimit         int              `json:"track_limit"`
+	CrawlMode          string           `json:"crawl_mode"`
+	SeedArtistLimit    int              `json:"seed_artist_limit"`
+	TracksPerArtist    int              `json:"tracks_per_artist"`
+	ProfileLimit       int              `json:"profile_limit"`
+	RequireTaggedTrack bool             `json:"require_tagged_track"`
+	ProcessedProfiles  int64            `json:"processed_profiles"`
+	FailedProfiles     int64            `json:"failed_profiles"`
+	CreatedAt          time.Time        `json:"created_at"`
+	StartedAt          *time.Time       `json:"started_at"`
+	FinishedAt         *time.Time       `json:"finished_at"`
+	CompletionReason   string           `json:"completion_reason"`
+	ErrorMessage       string           `json:"error_message"`
+	ProcessedTracks    int64            `json:"processed_tracks"`
+	MatchedTracks      int64            `json:"matched_tracks"`
+	FoundArtists       int64            `json:"found_artists"`
+	FoundContacts      int64            `json:"found_contacts"`
 }
 
 type PageResponse[T any] struct {
@@ -83,37 +86,50 @@ type AnalyticsResponse struct {
 
 func FromJob(job entity.Job) JobResponse {
 	return JobResponse{
-		ID:                IDString(job.ID),
-		CrawlMode:         job.CrawlMode,
-		SeedArtistLimit:   job.SeedArtistLimit,
-		TracksPerArtist:   job.TracksPerArtist,
-		ProfileLimit:      job.ProfileLimit,
-		ProcessedProfiles: job.ProcessedProfiles,
-		FailedProfiles:    job.FailedProfiles,
-		Status:            job.Status,
-		Tags:              job.Tags,
-		TrackLimit:        job.TrackLimit,
-		CreatedAt:         job.CreatedAt,
-		StartedAt:         job.StartedAt,
-		FinishedAt:        job.FinishedAt,
-		CompletionReason:  job.CompletionReason,
-		ErrorMessage:      job.ErrorMessage,
-		ProcessedTracks:   job.ProcessedTracks,
-		MatchedTracks:     job.MatchedTracks,
-		FoundArtists:      job.FoundArtists,
-		FoundContacts:     job.FoundContacts,
+		ID:                 IDString(job.ID),
+		UserID:             IDString(job.UserID),
+		CrawlMode:          job.CrawlMode,
+		SeedArtistLimit:    job.SeedArtistLimit,
+		TracksPerArtist:    job.TracksPerArtist,
+		ProfileLimit:       job.ProfileLimit,
+		RequireTaggedTrack: job.RequireTaggedTrack,
+		ProcessedProfiles:  job.ProcessedProfiles,
+		FailedProfiles:     job.FailedProfiles,
+		Status:             job.Status,
+		Tags:               job.Tags,
+		TrackLimit:         job.TrackLimit,
+		CreatedAt:          job.CreatedAt,
+		StartedAt:          job.StartedAt,
+		FinishedAt:         job.FinishedAt,
+		CompletionReason:   job.CompletionReason,
+		ErrorMessage:       job.ErrorMessage,
+		ProcessedTracks:    job.ProcessedTracks,
+		MatchedTracks:      job.MatchedTracks,
+		FoundArtists:       job.FoundArtists,
+		FoundContacts:      job.FoundContacts,
 	}
 }
 
 func WriteError(w http.ResponseWriter, err error, logger *zap.Logger) {
 	status, code, message := http.StatusInternalServerError, "internal_error", "Не удалось выполнить запрос. Попробуйте ещё раз."
 	switch {
+	case errors.Is(err, entity.ErrUnauthorized):
+		w.Header().Set("WWW-Authenticate", "Bearer")
+		status, code, message = http.StatusUnauthorized, "unauthorized", "Требуется вход. Проверьте логин и пароль."
+	case errors.Is(err, entity.ErrForbidden):
+		status, code, message = http.StatusForbidden, "forbidden", "Недостаточно прав"
+	case errors.Is(err, entity.ErrLoginTaken):
+		status, code, message = http.StatusConflict, "login_taken", "Логин уже занят"
+	case errors.Is(err, entity.ErrLastAdmin):
+		status, code, message = http.StatusConflict, "last_admin", "Нельзя отключить последнего администратора"
+	case errors.Is(err, entity.ErrSearchLimit):
+		status, code, message = http.StatusConflict, "search_limit", "Превышены ограничения поиска или число запущенных заданий"
 	case errors.Is(err, entity.ErrJobNotFound):
 		status, code, message = http.StatusNotFound, "job_not_found", "Задание не найдено"
 	case errors.Is(err, entity.ErrArtistNotFound):
 		status, code, message = http.StatusNotFound, "artist_not_found", "Исполнитель не найден в этом задании"
 	case errors.Is(err, entity.ErrInvalidInput):
-		status, code, message = http.StatusBadRequest, "invalid_input", "Проверьте параметры: 1–10 тегов, лимит 1–1000, корректный номер страницы"
+		status, code, message = http.StatusBadRequest, "invalid_input", "Проверьте введённые данные и допустимые значения полей"
 	case errors.Is(err, entity.ErrInvalidStatus):
 		status, code, message = http.StatusConflict, "invalid_status", "Действие недоступно в текущем статусе задания"
 	default:
@@ -127,6 +143,19 @@ func WriteJSON(w http.ResponseWriter, status int, value any) {
 	w.Header().Set("Cache-Control", "no-store")
 	w.WriteHeader(status)
 	_ = json.NewEncoder(w).Encode(value)
+}
+
+func ReadJSON(w http.ResponseWriter, r *http.Request, value any) error {
+	r.Body = http.MaxBytesReader(w, r.Body, 64<<10)
+	decoder := json.NewDecoder(r.Body)
+	decoder.DisallowUnknownFields()
+	if err := decoder.Decode(value); err != nil {
+		return entity.ErrInvalidInput
+	}
+	if err := decoder.Decode(new(any)); !errors.Is(err, io.EOF) {
+		return entity.ErrInvalidInput
+	}
+	return nil
 }
 
 func Paging(r *http.Request) (int, int, error) {

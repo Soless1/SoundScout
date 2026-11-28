@@ -31,7 +31,15 @@ func (r *postgresRepository) getQueries(ctx context.Context) *sqlc.Queries {
 }
 
 func (r *postgresRepository) CreateJob(ctx context.Context, limit int) (int64, error) {
-	return r.getQueries(ctx).CreateJob(ctx, int32(limit))
+	user, ok := entity.CurrentUser(ctx)
+	if !ok {
+		// Internal callers own legacy jobs through the bootstrap administrator.
+		user.ID = 1
+	}
+	return r.getQueries(ctx).CreateJob(ctx, sqlc.CreateJobParams{
+		TrackLimit: int32(limit),
+		UserID:     user.ID,
+	})
 }
 
 func (r *postgresRepository) AddJobTag(ctx context.Context, jobID, tagID int64) error {
@@ -42,7 +50,10 @@ func (r *postgresRepository) AddJobTag(ctx context.Context, jobID, tagID int64) 
 }
 
 func (r *postgresRepository) GetJob(ctx context.Context, id int64) (entity.Job, error) {
-	row, err := r.getQueries(ctx).GetJob(ctx, id)
+	row, err := r.getQueries(ctx).GetJob(ctx, sqlc.GetJobParams{
+		JobID:   id,
+		OwnerID: entity.UserScope(ctx),
+	})
 	if errors.Is(err, pgx.ErrNoRows) {
 		return entity.Job{}, entity.ErrJobNotFound
 	}
@@ -53,7 +64,10 @@ func (r *postgresRepository) GetJob(ctx context.Context, id int64) (entity.Job, 
 }
 
 func (r *postgresRepository) GetJobForUpdate(ctx context.Context, id int64) (entity.Job, error) {
-	row, err := r.getQueries(ctx).GetJobForUpdate(ctx, id)
+	row, err := r.getQueries(ctx).GetJobForUpdate(ctx, sqlc.GetJobForUpdateParams{
+		JobID:   id,
+		OwnerID: entity.UserScope(ctx),
+	})
 	if errors.Is(err, pgx.ErrNoRows) {
 		return entity.Job{}, entity.ErrJobNotFound
 	}
@@ -61,19 +75,22 @@ func (r *postgresRepository) GetJobForUpdate(ctx context.Context, id int64) (ent
 		return entity.Job{}, err
 	}
 	return entity.Job{
-		ID:              row.JobID,
-		Status:          entity.JobStatus(row.StatusCode),
-		TrackLimit:      int(row.TrackLimit),
-		CrawlMode:       row.CrawlMode,
-		SeedArtistLimit: int(row.SeedArtistLimit),
-		TracksPerArtist: int(row.TracksPerArtist),
-		ProfileLimit:    int(row.ProfileLimit),
+		ID:                 row.JobID,
+		UserID:             row.UserID,
+		Status:             entity.JobStatus(row.StatusCode),
+		TrackLimit:         int(row.TrackLimit),
+		CrawlMode:          row.CrawlMode,
+		SeedArtistLimit:    int(row.SeedArtistLimit),
+		TracksPerArtist:    int(row.TracksPerArtist),
+		ProfileLimit:       int(row.ProfileLimit),
+		RequireTaggedTrack: row.RequireTaggedTrack,
 	}, nil
 }
 
 func (r *postgresRepository) ListJobs(ctx context.Context, f entity.JobFilter) ([]entity.Job, int64, error) {
 	queries := r.getQueries(ctx)
 	rows, err := queries.ListJobs(ctx, sqlc.ListJobsParams{
+		OwnerID:    entity.UserScope(ctx),
 		Status:     string(f.Status),
 		Tag:        f.Tag,
 		PageSize:   int32(f.Size),
@@ -83,8 +100,9 @@ func (r *postgresRepository) ListJobs(ctx context.Context, f entity.JobFilter) (
 		return nil, 0, err
 	}
 	total, err := queries.CountJobs(ctx, sqlc.CountJobsParams{
-		Status: string(f.Status),
-		Tag:    f.Tag,
+		OwnerID: entity.UserScope(ctx),
+		Status:  string(f.Status),
+		Tag:     f.Tag,
 	})
 	if err != nil {
 		return nil, 0, err
@@ -97,6 +115,28 @@ func (r *postgresRepository) ListJobs(ctx context.Context, f entity.JobFilter) (
 }
 
 func (r *postgresRepository) StartJob(ctx context.Context, id int64) error {
+	if entity.UserScope(ctx) != 0 {
+		queries := r.getQueries(ctx)
+		owner, err := queries.LockJobUser(ctx, id)
+		if err != nil {
+			return err
+		}
+		limits, err := queries.GetSearchLimits(ctx)
+		if err != nil {
+			return err
+		}
+		count, err := queries.CountRunningJobs(ctx, owner)
+		if err != nil {
+			return err
+		}
+		job, err := r.GetJobForUpdate(ctx, id)
+		if err != nil {
+			return err
+		}
+		if count >= int64(limits.ConcurrentJobs) || (job.CrawlMode == entity.CrawlGraph && (job.SeedArtistLimit > int(limits.SeedLimit) || job.TracksPerArtist > int(limits.TracksPerArtist) || job.ProfileLimit == 0 || job.ProfileLimit > int(limits.ProfileLimit))) {
+			return entity.ErrSearchLimit
+		}
+	}
 	return r.getQueries(ctx).StartJob(ctx, id)
 }
 
@@ -146,25 +186,27 @@ func (r *postgresRepository) SaveItem(ctx context.Context, id, trackID int64, it
 
 func toJob(row sqlc.GetJobRow) entity.Job {
 	return entity.Job{
-		CrawlMode:         row.CrawlMode,
-		SeedArtistLimit:   int(row.SeedArtistLimit),
-		TracksPerArtist:   int(row.TracksPerArtist),
-		ProfileLimit:      int(row.ProfileLimit),
-		ProcessedProfiles: row.SProcessedProfiles,
-		FailedProfiles:    row.SFailedProfiles,
-		ID:                row.JobID,
-		Status:            entity.JobStatus(row.StatusCode),
-		Tags:              row.Tags,
-		TrackLimit:        int(row.TrackLimit),
-		CreatedAt:         row.CreatedAt.Time,
-		StartedAt:         optionalTime(row.StartedAt),
-		FinishedAt:        optionalTime(row.FinishedAt),
-		CompletionReason:  row.CompletionReason.String,
-		ErrorMessage:      row.ErrorMessage.String,
-		ProcessedTracks:   row.SProcessedTracks,
-		MatchedTracks:     row.SMatchedTracks,
-		FoundArtists:      row.SFoundArtists,
-		FoundContacts:     row.SFoundContacts,
+		CrawlMode:          row.CrawlMode,
+		SeedArtistLimit:    int(row.SeedArtistLimit),
+		TracksPerArtist:    int(row.TracksPerArtist),
+		ProfileLimit:       int(row.ProfileLimit),
+		RequireTaggedTrack: row.RequireTaggedTrack,
+		ProcessedProfiles:  row.SProcessedProfiles,
+		FailedProfiles:     row.SFailedProfiles,
+		ID:                 row.JobID,
+		UserID:             row.UserID,
+		Status:             entity.JobStatus(row.StatusCode),
+		Tags:               row.Tags,
+		TrackLimit:         int(row.TrackLimit),
+		CreatedAt:          row.CreatedAt.Time,
+		StartedAt:          optionalTime(row.StartedAt),
+		FinishedAt:         optionalTime(row.FinishedAt),
+		CompletionReason:   row.CompletionReason.String,
+		ErrorMessage:       row.ErrorMessage.String,
+		ProcessedTracks:    row.SProcessedTracks,
+		MatchedTracks:      row.SMatchedTracks,
+		FoundArtists:       row.SFoundArtists,
+		FoundContacts:      row.SFoundContacts,
 	}
 }
 
@@ -175,11 +217,21 @@ func optionalTime(value pgtype.Timestamptz) *time.Time {
 	return &value.Time
 }
 
-func (r *postgresRepository) ConfigureGraph(ctx context.Context, id int64, n, m, profileLimit int) error {
+func (r *postgresRepository) ConfigureGraph(ctx context.Context, id int64, n, m, profileLimit int, requireTaggedTrack bool) error {
+	if entity.UserScope(ctx) != 0 {
+		limits, err := r.getQueries(ctx).GetSearchLimits(ctx)
+		if err != nil {
+			return err
+		}
+		if n > int(limits.SeedLimit) || m > int(limits.TracksPerArtist) || profileLimit == 0 || profileLimit > int(limits.ProfileLimit) {
+			return entity.ErrSearchLimit
+		}
+	}
 	return r.getQueries(ctx).ConfigureGraph(ctx, sqlc.ConfigureGraphParams{
-		JobID:           id,
-		SeedArtistLimit: int32(n),
-		TracksPerArtist: int32(m),
-		ProfileLimit:    int32(profileLimit),
+		JobID:              id,
+		SeedArtistLimit:    int32(n),
+		TracksPerArtist:    int32(m),
+		ProfileLimit:       int32(profileLimit),
+		RequireTaggedTrack: requireTaggedTrack,
 	})
 }
