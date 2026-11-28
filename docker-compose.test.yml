@@ -1,0 +1,13 @@
+services:
+  integration-tests:
+    build:
+      context: .
+      dockerfile: ./integration-tests/Dockerfile
+    depends_on:
+      scout:
+        condition: service_healthy
+      clickhouse:
+        condition: service_healthy
+    environment:
+      SCOUT_GATEWAY_ADDR: http://scout:8080
+    command: ["go", "test", "-v", "./..."]

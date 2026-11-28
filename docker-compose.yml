@@ -1,0 +1,133 @@
+name: soundscout
+services:
+  postgres:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-soundscout}
+      POSTGRES_USER: ${POSTGRES_USER:-soundscout}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-soundscout}
+    ports:
+      - "127.0.0.1:5433:5432"
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $$POSTGRES_USER -d $$POSTGRES_DB"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  kafka:
+    image: apache/kafka:3.9.1
+    environment:
+      KAFKA_NODE_ID: 1
+      KAFKA_PROCESS_ROLES: broker,controller
+      KAFKA_LISTENERS: PLAINTEXT://:9092,CONTROLLER://:9093,HOST://:29092
+      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://kafka:9092,HOST://localhost:29092
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: CONTROLLER:PLAINTEXT,PLAINTEXT:PLAINTEXT,HOST:PLAINTEXT
+      KAFKA_CONTROLLER_LISTENER_NAMES: CONTROLLER
+      KAFKA_INTER_BROKER_LISTENER_NAME: PLAINTEXT
+      KAFKA_CONTROLLER_QUORUM_VOTERS: 1@kafka:9093
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_MIN_ISR: 1
+      KAFKA_GROUP_INITIAL_REBALANCE_DELAY_MS: 0
+      KAFKA_AUTO_CREATE_TOPICS_ENABLE: "false"
+      KAFKA_LOG_DIRS: /var/lib/kafka/data
+      CLUSTER_ID: MkU3OEVBNTcwNTJENDM2Qk
+    ports:
+      - "127.0.0.1:29092:29092"
+    volumes:
+      - kafka-data:/var/lib/kafka/data
+    healthcheck:
+      test: ["CMD-SHELL", "/opt/kafka/bin/kafka-topics.sh --bootstrap-server localhost:9092 --list >/dev/null 2>&1"]
+      interval: 5s
+      timeout: 10s
+      retries: 30
+      start_period: 15s
+
+  kafka-init:
+    image: apache/kafka:3.9.1
+    depends_on:
+      kafka:
+        condition: service_healthy
+    entrypoint: ["/opt/kafka/bin/kafka-topics.sh"]
+    command: ["--bootstrap-server", "kafka:9092", "--create", "--if-not-exists", "--topic", "soundscout.events", "--partitions", "1", "--replication-factor", "1"]
+
+  clickhouse:
+    image: clickhouse/clickhouse-server:25.3-alpine
+    depends_on:
+      kafka-init:
+        condition: service_completed_successfully
+    environment:
+      CLICKHOUSE_USER: ${CLICKHOUSE_USER:-soundscout}
+      CLICKHOUSE_PASSWORD: ${CLICKHOUSE_PASSWORD:-soundscout}
+      CLICKHOUSE_DEFAULT_ACCESS_MANAGEMENT: 1
+    ports:
+      - "127.0.0.1:8123:8123"
+    volumes:
+      - clickhouse-data:/var/lib/clickhouse
+      - ./resources/clickhouse/init:/docker-entrypoint-initdb.d:ro
+      - ./resources/clickhouse/config/kafka.xml:/etc/clickhouse-server/config.d/kafka.xml:ro
+    healthcheck:
+      test: ["CMD-SHELL", "clickhouse-client --user $$CLICKHOUSE_USER --password $$CLICKHOUSE_PASSWORD --query 'EXISTS TABLE soundscout.crawl_events_mv' | grep -q 1"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+      start_period: 15s
+
+  scout:
+    build:
+      context: .
+      dockerfile: scout/Dockerfile
+    depends_on:
+      postgres:
+        condition: service_healthy
+      kafka-init:
+        condition: service_completed_successfully
+    environment:
+      POSTGRES_HOST: postgres
+      POSTGRES_PORT: 5432
+      POSTGRES_DB: ${POSTGRES_DB:-soundscout}
+      POSTGRES_USER: ${POSTGRES_USER:-soundscout}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-soundscout}
+      HTTP_PORT: 8080
+      HTTP_ALLOWED_ORIGIN: http://localhost:5173
+      SOUNDCLOUD_MODE: ${SOUNDCLOUD_MODE:-demo}
+      SOUNDCLOUD_ACCESS_TOKEN: ${SOUNDCLOUD_ACCESS_TOKEN:-}
+      SOUNDCLOUD_CLIENT_ID: ${SOUNDCLOUD_CLIENT_ID:-}
+      SOUNDCLOUD_CLIENT_SECRET: ${SOUNDCLOUD_CLIENT_SECRET:-}
+      SOUNDCLOUD_RPS: ${SOUNDCLOUD_RPS:-2}
+      SOUNDCLOUD_TIMEOUT: ${SOUNDCLOUD_TIMEOUT:-10s}
+      SOUNDCLOUD_RETRIES: ${SOUNDCLOUD_RETRIES:-3}
+      SOUNDCLOUD_DEMO_DELAY: ${SOUNDCLOUD_DEMO_DELAY:-120ms}
+      SOUNDCLOUD_BROWSER_PATH: /usr/bin/chromium-browser
+      SOUNDCLOUD_BROWSER_TIMEOUT: ${SOUNDCLOUD_BROWSER_TIMEOUT:-30s}
+      SOUNDCLOUD_BROWSER_NO_SANDBOX: "true"
+      KAFKA_BROKERS: kafka:9092
+      KAFKA_EVENTS_TOPIC: soundscout.events
+      CLICKHOUSE_URL: http://clickhouse:8123
+      CLICKHOUSE_USER: ${CLICKHOUSE_USER:-soundscout}
+      CLICKHOUSE_PASSWORD: ${CLICKHOUSE_PASSWORD:-soundscout}
+    shm_size: 512mb
+    stop_grace_period: 25s
+    ports:
+      - "127.0.0.1:8080:8080"
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://localhost:8080/health"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  frontend:
+    build:
+      context: ./frontend
+    depends_on:
+      scout:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:5173:80"
+
+volumes:
+  postgres-data:
+  kafka-data:
+  clickhouse-data:

@@ -1,0 +1,7 @@
+.git
+.idea
+.env
+bin
+.qa
+frontend/node_modules
+frontend/dist

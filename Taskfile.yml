@@ -1,0 +1,131 @@
+version: "3"
+
+dotenv: [".env"]
+
+vars:
+  LOCAL_BIN: "{{.ROOT_DIR}}/bin"
+  GOLANGCI_LINT_VERSION: "v2.12.0"
+  SQLC_VERSION: "v1.29.0"
+  MOCKGEN_VERSION: "v0.6.0"
+
+tasks:
+  up:
+    desc: "Build and start the backend"
+    cmds:
+      - docker compose up --build -d {{.CLI_ARGS}}
+
+  down:
+    desc: "Stop the application and preserve its data"
+    cmds:
+      - docker compose down
+
+  test:
+    desc: "Run integration tests in an isolated stack"
+    cmds:
+      - docker compose -p soundscout-ci -f docker-compose.ci.yml -f docker-compose.test.yml up --build --abort-on-container-exit --exit-code-from integration-tests
+
+  test-cleanup:
+    desc: "Remove the integration test containers"
+    cmds:
+      - docker compose -p soundscout-ci -f docker-compose.ci.yml -f docker-compose.test.yml down -v --remove-orphans
+
+  unit-test:
+    desc: "Run service unit tests"
+    cmds:
+      - go test ./scout/...
+      - go vet ./scout/...
+
+  lint:
+    desc: "Run golangci-lint"
+    deps: [bin-deps]
+    dir: scout
+    cmds:
+      - '"{{.LOCAL_BIN}}/golangci-lint" run --config=../.golangci.yaml ./...'
+
+  build:
+    desc: "Build the application"
+    dir: scout
+    cmds:
+      - go build -o ../bin/scout ./cmd/app/
+
+  bin-deps:
+    desc: "Install local Go tools into ./bin"
+    env:
+      GOBIN: "{{.LOCAL_BIN}}"
+    cmds:
+      - go install github.com/sqlc-dev/sqlc/cmd/sqlc@{{.SQLC_VERSION}}
+      - go install github.com/golangci/golangci-lint/v2/cmd/golangci-lint@{{.GOLANGCI_LINT_VERSION}}
+      - go install go.uber.org/mock/mockgen@{{.MOCKGEN_VERSION}}
+
+  generate:
+    desc: "Install dependencies and generate code"
+    deps: [bin-deps]
+    cmds:
+      - task: _generate
+
+  fast-generate:
+    desc: "Generate code using installed tools"
+    cmds:
+      - task: _generate
+
+  _generate:
+    internal: true
+    desc: "Generate SQLC repositories and mocks"
+    dir: scout
+    cmds:
+      - '"{{.LOCAL_BIN}}/sqlc" generate'
+      - |
+        export PATH="{{.LOCAL_BIN}}{{if eq OS "windows"}};{{else}}:{{end}}${PATH}"
+        go generate ./...
+
+  format:
+    desc: "Format Go code"
+    deps: [bin-deps]
+    dir: scout
+    cmds:
+      - '"{{.LOCAL_BIN}}/golangci-lint" fmt --config=../.golangci.yaml ./...'
+
+  frontend:
+    desc: "Run frontend"
+    dir: frontend
+    cmds:
+      - npm ci
+      - npm run dev
+
+  frontend:build:
+    desc: "Build frontend"
+    dir: frontend
+    cmds:
+      - npm ci
+      - npm run build
+
+  backend:
+    desc: "Run backend"
+    cmds:
+      - docker compose up --build -d postgres kafka kafka-init clickhouse scout
+
+  infra:up:
+    desc: "Start development infrastructure"
+    cmds:
+      - docker compose up -d postgres kafka kafka-init clickhouse
+
+  run:
+    desc: "Run backend without Docker"
+    dir: scout
+    cmds:
+      - go run ./cmd/app
+
+  test:integration:
+    desc: "Run repository and usecase checks against a test database"
+    dir: scout
+    requires:
+      vars: [TEST_DATABASE_URL]
+    cmds:
+      - go test -tags=integration ./internal/usecase/job -count=1 -v
+
+  test:browser:
+    desc: "Test the SoundCloud browser adapter with installed Chromium"
+    requires:
+      vars: [TEST_CHROMIUM_PATH]
+    cmds:
+      - go test -tags=integration ./scout/internal/adapter/soundcloud/browser -count=1 -v -timeout 4m

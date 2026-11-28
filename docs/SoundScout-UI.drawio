@@ -1,0 +1,1942 @@
+<mxfile host="app.diagrams.net" agent="SoundScout UI" compressed="false" pages="5">
+  <diagram id="create" name="Создание задания">
+    <mxGraphModel dx="1440" dy="1000" grid="0" gridSize="8" guides="1" tooltips="1" connect="0" arrows="0" fold="1" page="1" pageScale="1" pageWidth="1440" pageHeight="1000" math="0" shadow="0" background="#F6F7F9">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <UserObject id="create-2" label="">
+          <mxCell style="rounded=0;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#F6F7F9;strokeColor=#F6F7F9;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="0" y="0" width="1440" height="1000" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="create-3" label="">
+          <mxCell style="rounded=0;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#FFFFFF;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="0" y="0" width="232" height="1000" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="create-4" label="">
+          <mxCell style="rounded=0;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#E4E7EC;strokeColor=#E4E7EC;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="231" y="0" width="1" height="1000" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="create-5" label="">
+          <mxCell style="rounded=1;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#E65100;strokeColor=#E65100;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="24" y="31" width="34" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="create-6" label="">
+          <mxCell style="rounded=0;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#FFFFFF;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="32" y="43.5" width="3" height="9" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="create-7" label="">
+          <mxCell style="rounded=0;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#FFFFFF;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="37" y="38.5" width="3" height="19" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="create-8" label="">
+          <mxCell style="rounded=0;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#FFFFFF;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="42" y="35.5" width="3" height="25" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="create-9" label="">
+          <mxCell style="rounded=0;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#FFFFFF;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="47" y="40.5" width="3" height="15" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="create-10" label="SoundScout">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=22;fontColor=#20242D;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="70" y="29" width="150" height="30" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="create-11" label="Поиск музыки и контактов">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="24" y="84" width="190" height="24" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="create-12" label="Создание задания" link="data:page/id,create">
+          <mxCell style="rounded=1;arcSize=16;html=0;whiteSpace=wrap;fillColor=#FFF0E5;strokeColor=#FFF0E5;fontFamily=Arial;fontSize=13;fontColor=#AF3E00;fontStyle=1;align=left;spacingLeft=16;" vertex="1" parent="1">
+            <mxGeometry x="16" y="150" width="200" height="44" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="create-13" label="История заданий" link="data:page/id,history">
+          <mxCell style="rounded=1;arcSize=16;html=0;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#FFFFFF;fontFamily=Arial;fontSize=13;fontColor=#20242D;fontStyle=0;align=left;spacingLeft=16;" vertex="1" parent="1">
+            <mxGeometry x="16" y="206" width="200" height="44" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="create-14" label="Исполнители и треки" link="data:page/id,catalog">
+          <mxCell style="rounded=1;arcSize=16;html=0;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#FFFFFF;fontFamily=Arial;fontSize=13;fontColor=#20242D;fontStyle=0;align=left;spacingLeft=16;" vertex="1" parent="1">
+            <mxGeometry x="16" y="262" width="200" height="44" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="create-15" label="Контакты Telegram" link="data:page/id,contacts">
+          <mxCell style="rounded=1;arcSize=16;html=0;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#FFFFFF;fontFamily=Arial;fontSize=13;fontColor=#20242D;fontStyle=0;align=left;spacingLeft=16;" vertex="1" parent="1">
+            <mxGeometry x="16" y="318" width="200" height="44" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="create-16" label="Статистика и аналитика" link="data:page/id,analytics">
+          <mxCell style="rounded=1;arcSize=16;html=0;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#FFFFFF;fontFamily=Arial;fontSize=13;fontColor=#20242D;fontStyle=0;align=left;spacingLeft=16;" vertex="1" parent="1">
+            <mxGeometry x="16" y="374" width="200" height="44" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="create-17" label="Локальное приложение">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="24" y="850" width="180" height="22" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="create-18" label="Демонстрационные данные">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="24" y="879" width="180" height="22" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="create-19" label="">
+          <mxCell style="rounded=0;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#FFFFFF;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="232" y="0" width="1208" height="80" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="create-20" label="Рабочее пространство / Создание задания">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="280" y="25" width="650" height="30" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="create-21" label="Лабораторная работа №2">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=right;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="1180" y="25" width="212" height="30" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="create-22" label="Создание задания">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=30;fontColor=#20242D;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="280" y="113" width="1050" height="44" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="create-23" label="Найдите исполнителей SoundCloud по музыкальным тегам.">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=14;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="280" y="165" width="1112" height="30" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="create-24" label="SoundScout • Учебный прототип • Все исполнители, треки и ссылки вымышлены">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="280" y="958" width="1112" height="22" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="create-25" label="">
+          <mxCell style="rounded=1;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#E4E7EC;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="280" y="232" width="712" height="570" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="create-26" label="Параметры поиска">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=20;fontColor=#20242D;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="312" y="259" width="640" height="32" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="create-27" label="Музыкальные теги *">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=14;fontColor=#20242D;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="312" y="311" width="640" height="24" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="create-28" label="">
+          <mxCell style="rounded=1;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#E4E7EC;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="312" y="347" width="648" height="58" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="create-29" label="madk1d ×">
+          <mxCell style="rounded=1;arcSize=40;html=0;fillColor=#FFF0E5;strokeColor=none;fontFamily=Arial;fontSize=12;fontColor=#AF3E00;fontStyle=1;" vertex="1" parent="1">
+            <mxGeometry x="328" y="362" width="94" height="28" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="create-30" label="hyperpop ×">
+          <mxCell style="rounded=1;arcSize=40;html=0;fillColor=#FFF0E5;strokeColor=none;fontFamily=Arial;fontSize=12;fontColor=#AF3E00;fontStyle=1;" vertex="1" parent="1">
+            <mxGeometry x="434" y="362" width="106" height="28" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="create-31" label="Добавить тег…">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=14;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="555" y="356" width="380" height="36" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="create-32" label="Введите тег и нажмите Enter. Поиск по любому из тегов,&#xa;без учёта регистра." Требования_ТЗ="3.1.1, 3.2.2">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="312" y="416" width="648" height="42" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="create-33" label="Максимум обрабатываемых треков *">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontColor=#20242D;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="312" y="488" width="300" height="24" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="create-34" label="">
+          <mxCell style="rounded=1;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#E4E7EC;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="312" y="522" width="300" height="44" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="create-35" label="100">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=14;fontColor=#20242D;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="328" y="522" width="268" height="44" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="create-36" label="Целое число от 1 до 1000." Требования_ТЗ="3.1.1, 4.1.2">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="312" y="575" width="648" height="24" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="create-37" label="">
+          <mxCell style="rounded=0;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#E4E7EC;strokeColor=#E4E7EC;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="312" y="630" width="648" height="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="create-38" label="Поиск остановится при достижении лимита&#xa;или исчерпании доступных результатов." Требования_ТЗ="3.2.6">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="312" y="650" width="648" height="48" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="create-39" label="Запустить поиск" link="data:page/id,history" tooltip="Сценарий запуска → история заданий. Макет перехода.">
+          <mxCell style="rounded=1;arcSize=16;html=0;whiteSpace=wrap;fillColor=#E65100;strokeColor=#E65100;fontFamily=Arial;fontSize=14;fontColor=#FFFFFF;fontStyle=1;align=center;spacingLeft=0;" vertex="1" parent="1">
+            <mxGeometry x="312" y="728" width="230" height="44" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="create-40" label="Сохранить задание" link="data:page/id,history" tooltip="Сценарий сохранения со статусом «Создано».">
+          <mxCell style="rounded=1;arcSize=16;html=0;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#E4E7EC;fontFamily=Arial;fontSize=14;fontColor=#20242D;fontStyle=0;align=center;spacingLeft=0;" vertex="1" parent="1">
+            <mxGeometry x="558" y="728" width="236" height="44" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="create-41" label="">
+          <mxCell style="rounded=1;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#E4E7EC;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="1016" y="232" width="376" height="268" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="create-42" label="Что будет найдено">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=19;fontColor=#20242D;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="1040" y="260" width="328" height="30" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="create-43" label="Исполнители и треки">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=14;fontColor=#20242D;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="1040" y="311" width="328" height="24" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="create-44" label="Псевдонимы, профили и теги">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="1040" y="335" width="328" height="22" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="create-45" label="Публичные контакты">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=14;fontColor=#20242D;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="1040" y="369" width="328" height="24" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="create-46" label="Telegram для сотрудничества">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="1040" y="393" width="328" height="22" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="create-47" label="Статистика задания">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=14;fontColor=#20242D;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="1040" y="427" width="328" height="24" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="create-48" label="Результаты, ошибки и время">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="1040" y="451" width="328" height="22" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="create-49" label="">
+          <mxCell style="rounded=1;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#FFF0E5;strokeColor=#FFF0E5;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="1016" y="524" width="376" height="180" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="create-50" label="После запуска">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontColor=#20242D;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="1040" y="548" width="328" height="28" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="create-51" label="Статус и прогресс доступны&#xa;в истории заданий.&#xa;&#xa;Результаты сохраняются&#xa;после отмены поиска." Требования_ТЗ="3.1.3, 4.2.3">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontColor=#AF3E00;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="1040" y="590" width="328" height="86" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="create-52" label="* Обязательные поля. Найденные записи сохраняются без дубликатов." Требования_ТЗ="3.2.5, 4.2.2">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="312" y="829" width="1030" height="44" as="geometry" />
+          </mxCell>
+        </UserObject>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="history" name="История заданий">
+    <mxGraphModel dx="1689" dy="1049" grid="0" gridSize="8" guides="1" tooltips="1" connect="0" arrows="0" fold="1" page="1" pageScale="1" pageWidth="1440" pageHeight="1000" background="#F6F7F9" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <UserObject label="" id="history-2">
+          <mxCell parent="1" style="rounded=0;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#F6F7F9;strokeColor=#F6F7F9;strokeWidth=1;" vertex="1">
+            <mxGeometry height="1000" width="1440" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" id="history-3">
+          <mxCell parent="1" style="rounded=0;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#FFFFFF;strokeWidth=1;" vertex="1">
+            <mxGeometry height="1000" width="232" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" id="history-4">
+          <mxCell parent="1" style="rounded=0;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#E4E7EC;strokeColor=#E4E7EC;strokeWidth=1;" vertex="1">
+            <mxGeometry height="1000" width="1" x="231" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" id="history-5">
+          <mxCell parent="1" style="rounded=1;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#E65100;strokeColor=#E65100;strokeWidth=1;" vertex="1">
+            <mxGeometry height="34" width="34" x="24" y="31" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" id="history-6">
+          <mxCell parent="1" style="rounded=0;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#FFFFFF;strokeWidth=1;" vertex="1">
+            <mxGeometry height="9" width="3" x="32" y="43.5" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" id="history-7">
+          <mxCell parent="1" style="rounded=0;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#FFFFFF;strokeWidth=1;" vertex="1">
+            <mxGeometry height="19" width="3" x="37" y="38.5" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" id="history-8">
+          <mxCell parent="1" style="rounded=0;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#FFFFFF;strokeWidth=1;" vertex="1">
+            <mxGeometry height="25" width="3" x="42" y="35.5" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" id="history-9">
+          <mxCell parent="1" style="rounded=0;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#FFFFFF;strokeWidth=1;" vertex="1">
+            <mxGeometry height="15" width="3" x="47" y="40.5" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="SoundScout" id="history-10">
+          <mxCell parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=22;fontColor=#20242D;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1">
+            <mxGeometry height="30" width="150" x="70" y="29" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Поиск музыки и контактов" id="history-11">
+          <mxCell parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1">
+            <mxGeometry height="24" width="190" x="24" y="84" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Создание задания" link="data:page/id,create" id="history-12">
+          <mxCell parent="1" style="rounded=1;arcSize=16;html=0;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#FFFFFF;fontFamily=Arial;fontSize=13;fontColor=#20242D;fontStyle=0;align=left;spacingLeft=16;" vertex="1">
+            <mxGeometry height="44" width="200" x="16" y="150" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="История заданий" link="data:page/id,history" id="history-13">
+          <mxCell parent="1" style="rounded=1;arcSize=16;html=0;whiteSpace=wrap;fillColor=#FFF0E5;strokeColor=#FFF0E5;fontFamily=Arial;fontSize=13;fontColor=#AF3E00;fontStyle=1;align=left;spacingLeft=16;" vertex="1">
+            <mxGeometry height="44" width="200" x="16" y="206" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Исполнители и треки" link="data:page/id,catalog" id="history-14">
+          <mxCell parent="1" style="rounded=1;arcSize=16;html=0;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#FFFFFF;fontFamily=Arial;fontSize=13;fontColor=#20242D;fontStyle=0;align=left;spacingLeft=16;" vertex="1">
+            <mxGeometry height="44" width="200" x="16" y="262" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Контакты Telegram" link="data:page/id,contacts" id="history-15">
+          <mxCell parent="1" style="rounded=1;arcSize=16;html=0;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#FFFFFF;fontFamily=Arial;fontSize=13;fontColor=#20242D;fontStyle=0;align=left;spacingLeft=16;" vertex="1">
+            <mxGeometry height="44" width="200" x="16" y="318" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Статистика и аналитика" link="data:page/id,analytics" id="history-16">
+          <mxCell parent="1" style="rounded=1;arcSize=16;html=0;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#FFFFFF;fontFamily=Arial;fontSize=13;fontColor=#20242D;fontStyle=0;align=left;spacingLeft=16;" vertex="1">
+            <mxGeometry height="44" width="200" x="16" y="374" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Локальное приложение" id="history-17">
+          <mxCell parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1">
+            <mxGeometry height="22" width="180" x="24" y="850" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Демонстрационные данные" id="history-18">
+          <mxCell parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1">
+            <mxGeometry height="22" width="180" x="24" y="879" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" id="history-19">
+          <mxCell parent="1" style="rounded=0;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#FFFFFF;strokeWidth=1;" vertex="1">
+            <mxGeometry height="80" width="1208" x="232" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Рабочее пространство / История заданий" id="history-20">
+          <mxCell parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1">
+            <mxGeometry height="30" width="650" x="280" y="25" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Лабораторная работа №2" id="history-21">
+          <mxCell parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=right;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1">
+            <mxGeometry height="30" width="212" x="1180" y="25" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="История заданий" id="history-22">
+          <mxCell parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=30;fontColor=#20242D;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1">
+            <mxGeometry height="44" width="1050" x="280" y="113" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Проверяйте ход поиска и открывайте сохранённые результаты." id="history-23">
+          <mxCell parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=14;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1">
+            <mxGeometry height="30" width="1112" x="280" y="165" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="SoundScout • Учебный прототип • Все исполнители, треки и ссылки вымышлены" id="history-24">
+          <mxCell parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1">
+            <mxGeometry height="22" width="1112" x="280" y="958" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Новое задание" link="data:page/id,create" id="history-25">
+          <mxCell parent="1" style="rounded=1;arcSize=16;html=0;whiteSpace=wrap;fillColor=#E65100;strokeColor=#E65100;fontFamily=Arial;fontSize=14;fontColor=#FFFFFF;fontStyle=1;align=center;spacingLeft=0;" vertex="1">
+            <mxGeometry height="44" width="180" x="1212" y="116" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" id="history-26">
+          <mxCell parent="1" style="rounded=1;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#E4E7EC;strokeWidth=1;" vertex="1">
+            <mxGeometry height="115" width="1112" x="280" y="228" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Статус" id="history-27">
+          <mxCell parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontColor=#20242D;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1">
+            <mxGeometry height="24" width="330" x="304" y="244" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" id="history-28">
+          <mxCell parent="1" style="rounded=1;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#E4E7EC;strokeWidth=1;" vertex="1">
+            <mxGeometry height="44" width="330" x="304" y="278" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Все статусы  ▾" id="history-29">
+          <mxCell parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=14;fontColor=#20242D;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1">
+            <mxGeometry height="44" width="298" x="320" y="278" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Музыкальный тег" id="history-30">
+          <mxCell parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontColor=#20242D;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1">
+            <mxGeometry height="24" width="330" x="654" y="244" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" id="history-31">
+          <mxCell parent="1" style="rounded=1;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#E4E7EC;strokeWidth=1;" vertex="1">
+            <mxGeometry height="44" width="330" x="654" y="278" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Все теги  ▾" id="history-32">
+          <mxCell parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=14;fontColor=#20242D;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1">
+            <mxGeometry height="44" width="298" x="670" y="278" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Применить" id="history-33">
+          <mxCell parent="1" style="rounded=1;arcSize=16;html=0;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#E4E7EC;fontFamily=Arial;fontSize=14;fontColor=#20242D;fontStyle=0;align=center;spacingLeft=0;" vertex="1">
+            <mxGeometry height="44" width="170" x="1008" y="278" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Сбросить" id="history-34">
+          <mxCell parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontColor=#AF3E00;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1">
+            <mxGeometry height="32" width="160" x="1200" y="284" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" id="history-35">
+          <mxCell parent="1" style="rounded=1;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#E4E7EC;strokeWidth=1;" vertex="1">
+            <mxGeometry height="468" width="1112" x="280" y="367" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Задание" id="history-36">
+          <mxCell parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#697180;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1">
+            <mxGeometry height="28" width="130" x="304" y="382" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Теги" id="history-37">
+          <mxCell parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#697180;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1">
+            <mxGeometry height="28" width="150" x="446" y="382" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Статус" id="history-38">
+          <mxCell parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#697180;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1">
+            <mxGeometry height="28" width="190" x="612" y="382" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Обработано" id="history-39">
+          <mxCell parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#697180;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1">
+            <mxGeometry height="28" width="180" x="818" y="382" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Результаты" id="history-40">
+          <mxCell parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#697180;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1">
+            <mxGeometry height="28" width="138" x="1012" y="382" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Действие" id="history-41">
+          <mxCell parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#697180;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1">
+            <mxGeometry height="28" width="198" x="1170" y="382" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="SS-1043" id="history-42">
+          <mxCell parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=14;fontColor=#20242D;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1">
+            <mxGeometry height="25" width="130" x="304" y="426" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="26.11.26, 14:10" id="history-43">
+          <mxCell parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1">
+            <mxGeometry height="20" width="136" x="304" y="454" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="madk1d" id="history-44">
+          <mxCell parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontColor=#20242D;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1">
+            <mxGeometry height="50" width="150" x="446" y="426" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Выполняется" id="history-45">
+          <mxCell parent="1" style="rounded=1;arcSize=40;html=0;fillColor=#EAF1FF;strokeColor=none;fontFamily=Arial;fontSize=12;fontColor=#305BA0;fontStyle=1;" vertex="1">
+            <mxGeometry height="28" width="190" x="612" y="435" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="320 / 500  ·  64%" id="history-46">
+          <mxCell parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#20242D;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1">
+            <mxGeometry height="24" width="180" x="818" y="426" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" id="history-47">
+          <mxCell parent="1" style="rounded=1;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#E4E7EC;strokeColor=#E4E7EC;strokeWidth=1;" vertex="1">
+            <mxGeometry height="5" width="170" x="818" y="460" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" id="history-48">
+          <mxCell parent="1" style="rounded=1;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#E65100;strokeColor=#E65100;strokeWidth=1;" vertex="1">
+            <mxGeometry height="5" width="108.8" x="818" y="460" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="46 исп. / 18 конт." id="history-49">
+          <mxCell parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#20242D;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1">
+            <mxGeometry height="42" width="145" x="1012" y="432" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Отменить" tooltip="Элемент учебного макета" id="history-50">
+          <mxCell parent="1" style="rounded=1;arcSize=16;html=0;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#E4E7EC;fontFamily=Arial;fontSize=14;fontColor=#20242D;fontStyle=0;align=center;spacingLeft=0;" vertex="1">
+            <mxGeometry height="44" width="198" x="1170" y="429" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" id="history-51">
+          <mxCell parent="1" style="rounded=0;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#E4E7EC;strokeColor=#E4E7EC;strokeWidth=1;" vertex="1">
+            <mxGeometry height="1" width="1064" x="304" y="496" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" id="history-52">
+          <mxCell parent="1" style="rounded=0;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#FFF9F5;strokeColor=#FFF9F5;strokeWidth=1;" vertex="1">
+            <mxGeometry height="78" width="1110" x="281" y="500" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="SS-1042" id="history-53">
+          <mxCell parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=14;fontColor=#20242D;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1">
+            <mxGeometry height="25" width="130" x="304" y="504" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="26.11.26, 13:45" id="history-54">
+          <mxCell parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1">
+            <mxGeometry height="20" width="136" x="304" y="532" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="madk1d&#xa;hyperpop" id="history-55">
+          <mxCell parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontColor=#20242D;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1">
+            <mxGeometry height="50" width="150" x="446" y="504" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Завершено" id="history-56">
+          <mxCell parent="1" style="rounded=1;arcSize=40;html=0;fillColor=#EAF5F0;strokeColor=none;fontFamily=Arial;fontSize=12;fontColor=#28634D;fontStyle=1;" vertex="1">
+            <mxGeometry height="28" width="190" x="612" y="513" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="100 / 100  ·  100%" id="history-57">
+          <mxCell parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#20242D;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1">
+            <mxGeometry height="24" width="180" x="818" y="504" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" id="history-58">
+          <mxCell parent="1" style="rounded=1;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#E4E7EC;strokeColor=#E4E7EC;strokeWidth=1;" vertex="1">
+            <mxGeometry height="5" width="170" x="818" y="538" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" id="history-59">
+          <mxCell parent="1" style="rounded=1;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#E65100;strokeColor=#E65100;strokeWidth=1;" vertex="1">
+            <mxGeometry height="5" width="170" x="818" y="538" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="12 исп. / 7 конт." id="history-60">
+          <mxCell parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#20242D;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1">
+            <mxGeometry height="42" width="145" x="1012" y="510" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Результаты →" link="data:page/id,catalog" tooltip="Элемент учебного макета" id="history-61">
+          <mxCell parent="1" style="rounded=1;arcSize=16;html=0;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#E4E7EC;fontFamily=Arial;fontSize=14;fontColor=#20242D;fontStyle=0;align=center;spacingLeft=0;" vertex="1">
+            <mxGeometry height="44" width="198" x="1170" y="507" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" id="history-62">
+          <mxCell parent="1" style="rounded=0;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#E4E7EC;strokeColor=#E4E7EC;strokeWidth=1;" vertex="1">
+            <mxGeometry height="1" width="1064" x="304" y="574" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="SS-1041" id="history-63">
+          <mxCell parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=14;fontColor=#20242D;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1">
+            <mxGeometry height="25" width="130" x="304" y="582" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="26.11.26, 13:30" id="history-64">
+          <mxCell parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1">
+            <mxGeometry height="20" width="136" x="304" y="610" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="ambient" id="history-65">
+          <mxCell parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontColor=#20242D;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1">
+            <mxGeometry height="50" width="150" x="446" y="582" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Создано" id="history-66">
+          <mxCell parent="1" style="rounded=1;arcSize=40;html=0;fillColor=#EFF1F4;strokeColor=none;fontFamily=Arial;fontSize=12;fontColor=#697180;fontStyle=1;" vertex="1">
+            <mxGeometry height="28" width="190" x="612" y="591" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="0 / 200  ·  0%" id="history-67">
+          <mxCell parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#20242D;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1">
+            <mxGeometry height="24" width="180" x="818" y="582" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" id="history-68">
+          <mxCell parent="1" style="rounded=1;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#E4E7EC;strokeColor=#E4E7EC;strokeWidth=1;" vertex="1">
+            <mxGeometry height="5" width="170" x="818" y="616" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="0 исп. / 0 конт." id="history-69">
+          <mxCell parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#20242D;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1">
+            <mxGeometry height="42" width="145" x="1012" y="588" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Запустить" tooltip="Элемент учебного макета" id="history-70">
+          <mxCell parent="1" style="rounded=1;arcSize=16;html=0;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#E4E7EC;fontFamily=Arial;fontSize=14;fontColor=#20242D;fontStyle=0;align=center;spacingLeft=0;" vertex="1">
+            <mxGeometry height="44" width="198" x="1170" y="585" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" id="history-71">
+          <mxCell parent="1" style="rounded=0;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#E4E7EC;strokeColor=#E4E7EC;strokeWidth=1;" vertex="1">
+            <mxGeometry height="1" width="1064" x="304" y="652" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="SS-1040" id="history-72">
+          <mxCell parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=14;fontColor=#20242D;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1">
+            <mxGeometry height="25" width="130" x="304" y="660" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="25.11.26, 18:20" id="history-73">
+          <mxCell parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1">
+            <mxGeometry height="20" width="136" x="304" y="688" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="hyperpop" id="history-74">
+          <mxCell parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontColor=#20242D;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1">
+            <mxGeometry height="50" width="150" x="446" y="660" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Отменено" id="history-75">
+          <mxCell parent="1" style="rounded=1;arcSize=40;html=0;fillColor=#EFF1F4;strokeColor=none;fontFamily=Arial;fontSize=12;fontColor=#697180;fontStyle=1;" vertex="1">
+            <mxGeometry height="28" width="190" x="612" y="669" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="64 / 250  ·  26%" id="history-76">
+          <mxCell parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#20242D;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1">
+            <mxGeometry height="24" width="180" x="818" y="660" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" id="history-77">
+          <mxCell parent="1" style="rounded=1;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#E4E7EC;strokeColor=#E4E7EC;strokeWidth=1;" vertex="1">
+            <mxGeometry height="5" width="170" x="818" y="694" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" id="history-78">
+          <mxCell parent="1" style="rounded=1;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#E65100;strokeColor=#E65100;strokeWidth=1;" vertex="1">
+            <mxGeometry height="5" width="43.52" x="818" y="694" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="9 исп. / 3 конт." id="history-79">
+          <mxCell parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#20242D;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1">
+            <mxGeometry height="42" width="145" x="1012" y="666" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Результаты →" tooltip="Сохранённые результаты доступны после отмены." id="history-80">
+          <mxCell parent="1" style="rounded=1;arcSize=16;html=0;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#E4E7EC;fontFamily=Arial;fontSize=14;fontColor=#20242D;fontStyle=0;align=center;spacingLeft=0;" vertex="1">
+            <mxGeometry height="44" width="198" x="1170" y="663" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" id="history-81">
+          <mxCell parent="1" style="rounded=0;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#E4E7EC;strokeColor=#E4E7EC;strokeWidth=1;" vertex="1">
+            <mxGeometry height="1" width="1064" x="304" y="730" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="SS-1039" id="history-82">
+          <mxCell parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=14;fontColor=#20242D;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1">
+            <mxGeometry height="25" width="130" x="304" y="738" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="25.11.26, 17:05" id="history-83">
+          <mxCell parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1">
+            <mxGeometry height="20" width="136" x="304" y="766" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="madk1d" id="history-84">
+          <mxCell parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontColor=#20242D;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1">
+            <mxGeometry height="50" width="150" x="446" y="738" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Завершено с ошибкой" id="history-85">
+          <mxCell parent="1" style="rounded=1;arcSize=40;html=0;fillColor=#FDEDEE;strokeColor=none;fontFamily=Arial;fontSize=12;fontColor=#A12C38;fontStyle=1;" vertex="1">
+            <mxGeometry height="28" width="190" x="612" y="747" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="28 / 100  ·  28%" id="history-86">
+          <mxCell parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#20242D;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1">
+            <mxGeometry height="24" width="180" x="818" y="738" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" id="history-87">
+          <mxCell parent="1" style="rounded=1;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#E4E7EC;strokeColor=#E4E7EC;strokeWidth=1;" vertex="1">
+            <mxGeometry height="5" width="170" x="818" y="772" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" id="history-88">
+          <mxCell parent="1" style="rounded=1;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#E65100;strokeColor=#E65100;strokeWidth=1;" vertex="1">
+            <mxGeometry height="5" width="47.6" x="818" y="772" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="4 исп. / 1 конт." id="history-89">
+          <mxCell parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#20242D;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1">
+            <mxGeometry height="42" width="145" x="1012" y="744" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Подробнее →" tooltip="Элемент учебного макета" id="history-90">
+          <mxCell parent="1" style="rounded=1;arcSize=16;html=0;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#E4E7EC;fontFamily=Arial;fontSize=14;fontColor=#20242D;fontStyle=0;align=center;spacingLeft=0;" vertex="1">
+            <mxGeometry height="44" width="198" x="1170" y="741" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="После отмены сохранённые результаты доступны в каталоге.&#xa;SS-1039 — доступ к SoundCloud прерван. Сохранено 28 обработанных треков." Требования_ТЗ="3.1.2–3.1.4, 4.2.3" id="history-91">
+          <mxCell parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1">
+            <mxGeometry height="44" width="1064" x="304" y="850" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Показаны все 5 заданий" id="history-92">
+          <mxCell parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1">
+            <mxGeometry height="22" width="1064" x="304" y="916" as="geometry" />
+          </mxCell>
+        </UserObject>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="catalog" name="Исполнители и треки">
+    <mxGraphModel dx="1440" dy="1000" grid="0" gridSize="8" guides="1" tooltips="1" connect="0" arrows="0" fold="1" page="1" pageScale="1" pageWidth="1440" pageHeight="1000" math="0" shadow="0" background="#F6F7F9">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <UserObject id="catalog-2" label="">
+          <mxCell style="rounded=0;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#F6F7F9;strokeColor=#F6F7F9;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="0" y="0" width="1440" height="1000" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-3" label="">
+          <mxCell style="rounded=0;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#FFFFFF;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="0" y="0" width="232" height="1000" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-4" label="">
+          <mxCell style="rounded=0;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#E4E7EC;strokeColor=#E4E7EC;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="231" y="0" width="1" height="1000" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-5" label="">
+          <mxCell style="rounded=1;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#E65100;strokeColor=#E65100;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="24" y="31" width="34" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-6" label="">
+          <mxCell style="rounded=0;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#FFFFFF;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="32" y="43.5" width="3" height="9" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-7" label="">
+          <mxCell style="rounded=0;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#FFFFFF;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="37" y="38.5" width="3" height="19" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-8" label="">
+          <mxCell style="rounded=0;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#FFFFFF;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="42" y="35.5" width="3" height="25" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-9" label="">
+          <mxCell style="rounded=0;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#FFFFFF;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="47" y="40.5" width="3" height="15" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-10" label="SoundScout">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=22;fontColor=#20242D;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="70" y="29" width="150" height="30" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-11" label="Поиск музыки и контактов">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="24" y="84" width="190" height="24" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-12" label="Создание задания" link="data:page/id,create">
+          <mxCell style="rounded=1;arcSize=16;html=0;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#FFFFFF;fontFamily=Arial;fontSize=13;fontColor=#20242D;fontStyle=0;align=left;spacingLeft=16;" vertex="1" parent="1">
+            <mxGeometry x="16" y="150" width="200" height="44" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-13" label="История заданий" link="data:page/id,history">
+          <mxCell style="rounded=1;arcSize=16;html=0;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#FFFFFF;fontFamily=Arial;fontSize=13;fontColor=#20242D;fontStyle=0;align=left;spacingLeft=16;" vertex="1" parent="1">
+            <mxGeometry x="16" y="206" width="200" height="44" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-14" label="Исполнители и треки" link="data:page/id,catalog">
+          <mxCell style="rounded=1;arcSize=16;html=0;whiteSpace=wrap;fillColor=#FFF0E5;strokeColor=#FFF0E5;fontFamily=Arial;fontSize=13;fontColor=#AF3E00;fontStyle=1;align=left;spacingLeft=16;" vertex="1" parent="1">
+            <mxGeometry x="16" y="262" width="200" height="44" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-15" label="Контакты Telegram" link="data:page/id,contacts">
+          <mxCell style="rounded=1;arcSize=16;html=0;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#FFFFFF;fontFamily=Arial;fontSize=13;fontColor=#20242D;fontStyle=0;align=left;spacingLeft=16;" vertex="1" parent="1">
+            <mxGeometry x="16" y="318" width="200" height="44" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-16" label="Статистика и аналитика" link="data:page/id,analytics">
+          <mxCell style="rounded=1;arcSize=16;html=0;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#FFFFFF;fontFamily=Arial;fontSize=13;fontColor=#20242D;fontStyle=0;align=left;spacingLeft=16;" vertex="1" parent="1">
+            <mxGeometry x="16" y="374" width="200" height="44" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-17" label="Локальное приложение">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="24" y="850" width="180" height="22" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-18" label="Демонстрационные данные">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="24" y="879" width="180" height="22" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-19" label="">
+          <mxCell style="rounded=0;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#FFFFFF;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="232" y="0" width="1208" height="80" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-20" label="Рабочее пространство / Исполнители и треки">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="280" y="25" width="650" height="30" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-21" label="Лабораторная работа №2">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=right;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="1180" y="25" width="212" height="30" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-22" label="Исполнители и треки">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=30;fontColor=#20242D;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="280" y="113" width="1050" height="44" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-23" label="Результаты выбранного задания с музыкальными тегами и ссылками.">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=14;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="280" y="165" width="1112" height="30" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-24" label="SoundScout • Учебный прототип • Все исполнители, треки и ссылки вымышлены">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="280" y="958" width="1112" height="22" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-25" label="">
+          <mxCell style="rounded=1;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#E4E7EC;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="280" y="228" width="1112" height="150" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-26" label="Задание">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontColor=#20242D;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="304" y="244" width="335" height="24" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-27" label="">
+          <mxCell style="rounded=1;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#E4E7EC;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="304" y="278" width="335" height="44" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-28" label="SS-1042 · Завершено  ▾">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=14;fontColor=#20242D;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="320" y="278" width="303" height="44" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-29" label="Музыкальный тег">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontColor=#20242D;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="659" y="244" width="274" height="24" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-30" label="">
+          <mxCell style="rounded=1;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#E4E7EC;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="659" y="278" width="274" height="44" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-31" label="Все теги  ▾">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=14;fontColor=#20242D;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="675" y="278" width="242" height="44" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-32" label="Контакт Telegram">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontColor=#20242D;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="953" y="244" width="410" height="24" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-33" label="Любой">
+          <mxCell style="rounded=1;arcSize=16;html=0;whiteSpace=wrap;fillColor=#E65100;strokeColor=#E65100;fontFamily=Arial;fontSize=14;fontColor=#FFFFFF;fontStyle=1;align=center;spacingLeft=0;" vertex="1" parent="1">
+            <mxGeometry x="953" y="278" width="96" height="44" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-34" label="Есть">
+          <mxCell style="rounded=1;arcSize=16;html=0;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#E4E7EC;fontFamily=Arial;fontSize=14;fontColor=#20242D;fontStyle=0;align=center;spacingLeft=0;" vertex="1" parent="1">
+            <mxGeometry x="1057" y="278" width="96" height="44" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-35" label="Нет">
+          <mxCell style="rounded=1;arcSize=16;html=0;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#E4E7EC;fontFamily=Arial;fontSize=14;fontColor=#20242D;fontStyle=0;align=center;spacingLeft=0;" vertex="1" parent="1">
+            <mxGeometry x="1161" y="278" width="96" height="44" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-36" label="12 исполнителей   ·   38 найденных треков   ·   7 контактов" Требования_ТЗ="3.3.1–3.3.3">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="304" y="342" width="1040" height="22" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-37" label="">
+          <mxCell style="rounded=1;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#E4E7EC;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="280" y="402" width="1112" height="313" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-38" label="Исполнитель">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#697180;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="304" y="417" width="215" height="24" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-39" label="Профиль SoundCloud">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#697180;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="538" y="417" width="265" height="24" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-40" label="Теги">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#697180;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="820" y="417" width="190" height="24" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-41" label="Треки">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#697180;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="1030" y="417" width="130" height="24" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-42" label="Telegram">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#697180;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="1180" y="417" width="188" height="24" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-43" label="">
+          <mxCell style="rounded=0;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#FFF9F5;strokeColor=#FFF9F5;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="281" y="451" width="1110" height="58" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-44" label="Лунный контур">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=14;fontColor=#20242D;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="304" y="455" width="215" height="42" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-45" label="ss-demo-lunny-kontur ↗" link="https://soundcloud.com/ss-demo-lunny-kontur" tooltip="Вымышленный профиль SoundCloud для макета">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#AF3E00;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="538" y="455" width="265" height="42" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-46" label="madk1d · hyperpop">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#20242D;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="820" y="455" width="195" height="42" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-47" label="3 трека →">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontColor=#AF3E00;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="1030" y="455" width="130" height="42" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-48" label="Есть контакт" link="data:page/id,contacts">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#AF3E00;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="1180" y="455" width="188" height="42" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-49" label="">
+          <mxCell style="rounded=0;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#E4E7EC;strokeColor=#E4E7EC;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="304" y="506" width="1064" height="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-50" label="Тихий импульс">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=14;fontColor=#20242D;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="304" y="513" width="215" height="42" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-51" label="ss-demo-tikhiy-impuls ↗" link="https://soundcloud.com/ss-demo-tikhiy-impuls" tooltip="Вымышленный профиль SoundCloud для макета">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#AF3E00;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="538" y="513" width="265" height="42" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-52" label="madk1d">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#20242D;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="820" y="513" width="195" height="42" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-53" label="4 трека →">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontColor=#AF3E00;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="1030" y="513" width="130" height="42" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-54" label="Есть контакт" link="data:page/id,contacts">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#AF3E00;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="1180" y="513" width="188" height="42" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-55" label="">
+          <mxCell style="rounded=0;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#E4E7EC;strokeColor=#E4E7EC;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="304" y="564" width="1064" height="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-56" label="Неоновый берег">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=14;fontColor=#20242D;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="304" y="571" width="215" height="42" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-57" label="ss-demo-neon-bereg ↗" link="https://soundcloud.com/ss-demo-neon-bereg" tooltip="Вымышленный профиль SoundCloud для макета">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#AF3E00;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="538" y="571" width="265" height="42" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-58" label="hyperpop">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#20242D;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="820" y="571" width="195" height="42" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-59" label="2 трека →">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontColor=#AF3E00;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="1030" y="571" width="130" height="42" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-60" label="Не найден">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="1180" y="571" width="188" height="42" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-61" label="">
+          <mxCell style="rounded=0;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#E4E7EC;strokeColor=#E4E7EC;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="304" y="622" width="1064" height="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-62" label="Полюс света">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=14;fontColor=#20242D;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="304" y="629" width="215" height="42" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-63" label="ss-demo-polyus-sveta ↗" link="https://soundcloud.com/ss-demo-polyus-sveta" tooltip="Вымышленный профиль SoundCloud для макета">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#AF3E00;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="538" y="629" width="265" height="42" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-64" label="madk1d · electronic">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#20242D;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="820" y="629" width="195" height="42" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-65" label="5 треков →">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontColor=#AF3E00;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="1030" y="629" width="130" height="42" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-66" label="Есть контакт" link="data:page/id,contacts">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#AF3E00;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="1180" y="629" width="188" height="42" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-67" label="Показаны 1–4 из 12 исполнителей">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="304" y="690" width="600" height="20" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-68" label="‹     1     2     3     ›">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=right;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontColor=#AF3E00;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="1110" y="685" width="258" height="28" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-69" label="">
+          <mxCell style="rounded=1;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#E4E7EC;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="280" y="739" width="1112" height="192" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-70" label="Треки исполнителя «Лунный контур»" Требования_ТЗ="3.3.1, 3.3.3">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#20242D;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="304" y="753" width="950" height="28" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-71" label="За горизонтом">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontColor=#20242D;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="304" y="795" width="390" height="30" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-72" label="madk1d">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="720" y="795" width="295" height="30" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-73" label="Открыть в SoundCloud ↗" link="https://soundcloud.com/ss-demo-lunny-kontur/za-gorizontom" tooltip="Вымышленная ссылка на трек">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#AF3E00;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="1060" y="795" width="308" height="30" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-74" label="Ночной маршрут">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontColor=#20242D;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="304" y="835" width="390" height="30" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-75" label="hyperpop">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="720" y="835" width="295" height="30" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-76" label="Открыть в SoundCloud ↗" link="https://soundcloud.com/ss-demo-lunny-kontur/nochnoy-marshrut" tooltip="Вымышленная ссылка на трек">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#AF3E00;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="1060" y="835" width="308" height="30" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-77" label="Волны света">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontColor=#20242D;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="304" y="875" width="390" height="30" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-78" label="madk1d · hyperpop">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="720" y="875" width="295" height="30" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-79" label="Открыть в SoundCloud ↗" link="https://soundcloud.com/ss-demo-lunny-kontur/volny-sveta" tooltip="Вымышленная ссылка на трек">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#AF3E00;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="1060" y="875" width="308" height="30" as="geometry" />
+          </mxCell>
+        </UserObject>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="contacts" name="Контакты Telegram">
+    <mxGraphModel dx="1440" dy="1000" grid="0" gridSize="8" guides="1" tooltips="1" connect="0" arrows="0" fold="1" page="1" pageScale="1" pageWidth="1440" pageHeight="1000" math="0" shadow="0" background="#F6F7F9">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <UserObject id="contacts-2" label="">
+          <mxCell style="rounded=0;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#F6F7F9;strokeColor=#F6F7F9;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="0" y="0" width="1440" height="1000" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="contacts-3" label="">
+          <mxCell style="rounded=0;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#FFFFFF;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="0" y="0" width="232" height="1000" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="contacts-4" label="">
+          <mxCell style="rounded=0;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#E4E7EC;strokeColor=#E4E7EC;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="231" y="0" width="1" height="1000" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="contacts-5" label="">
+          <mxCell style="rounded=1;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#E65100;strokeColor=#E65100;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="24" y="31" width="34" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="contacts-6" label="">
+          <mxCell style="rounded=0;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#FFFFFF;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="32" y="43.5" width="3" height="9" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="contacts-7" label="">
+          <mxCell style="rounded=0;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#FFFFFF;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="37" y="38.5" width="3" height="19" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="contacts-8" label="">
+          <mxCell style="rounded=0;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#FFFFFF;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="42" y="35.5" width="3" height="25" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="contacts-9" label="">
+          <mxCell style="rounded=0;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#FFFFFF;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="47" y="40.5" width="3" height="15" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="contacts-10" label="SoundScout">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=22;fontColor=#20242D;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="70" y="29" width="150" height="30" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="contacts-11" label="Поиск музыки и контактов">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="24" y="84" width="190" height="24" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="contacts-12" label="Создание задания" link="data:page/id,create">
+          <mxCell style="rounded=1;arcSize=16;html=0;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#FFFFFF;fontFamily=Arial;fontSize=13;fontColor=#20242D;fontStyle=0;align=left;spacingLeft=16;" vertex="1" parent="1">
+            <mxGeometry x="16" y="150" width="200" height="44" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="contacts-13" label="История заданий" link="data:page/id,history">
+          <mxCell style="rounded=1;arcSize=16;html=0;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#FFFFFF;fontFamily=Arial;fontSize=13;fontColor=#20242D;fontStyle=0;align=left;spacingLeft=16;" vertex="1" parent="1">
+            <mxGeometry x="16" y="206" width="200" height="44" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="contacts-14" label="Исполнители и треки" link="data:page/id,catalog">
+          <mxCell style="rounded=1;arcSize=16;html=0;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#FFFFFF;fontFamily=Arial;fontSize=13;fontColor=#20242D;fontStyle=0;align=left;spacingLeft=16;" vertex="1" parent="1">
+            <mxGeometry x="16" y="262" width="200" height="44" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="contacts-15" label="Контакты Telegram" link="data:page/id,contacts">
+          <mxCell style="rounded=1;arcSize=16;html=0;whiteSpace=wrap;fillColor=#FFF0E5;strokeColor=#FFF0E5;fontFamily=Arial;fontSize=13;fontColor=#AF3E00;fontStyle=1;align=left;spacingLeft=16;" vertex="1" parent="1">
+            <mxGeometry x="16" y="318" width="200" height="44" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="contacts-16" label="Статистика и аналитика" link="data:page/id,analytics">
+          <mxCell style="rounded=1;arcSize=16;html=0;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#FFFFFF;fontFamily=Arial;fontSize=13;fontColor=#20242D;fontStyle=0;align=left;spacingLeft=16;" vertex="1" parent="1">
+            <mxGeometry x="16" y="374" width="200" height="44" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="contacts-17" label="Локальное приложение">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="24" y="850" width="180" height="22" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="contacts-18" label="Демонстрационные данные">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="24" y="879" width="180" height="22" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="contacts-19" label="">
+          <mxCell style="rounded=0;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#FFFFFF;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="232" y="0" width="1208" height="80" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="contacts-20" label="Рабочее пространство / Контакты Telegram">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="280" y="25" width="650" height="30" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="contacts-21" label="Лабораторная работа №2">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=right;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="1180" y="25" width="212" height="30" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="contacts-22" label="Контакты Telegram">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=30;fontColor=#20242D;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="280" y="113" width="1050" height="44" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="contacts-23" label="Публичные контакты исполнителей для профессионального сотрудничества.">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=14;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="280" y="165" width="1112" height="30" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="contacts-24" label="SoundScout • Учебный прототип • Все исполнители, треки и ссылки вымышлены">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="280" y="958" width="1112" height="22" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="contacts-25" label="">
+          <mxCell style="rounded=1;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#E4E7EC;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="280" y="228" width="1112" height="146" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="contacts-26" label="Задание">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontColor=#20242D;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="304" y="244" width="350" height="24" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="contacts-27" label="">
+          <mxCell style="rounded=1;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#E4E7EC;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="304" y="278" width="350" height="44" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="contacts-28" label="SS-1042 · Завершено  ▾">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=14;fontColor=#20242D;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="320" y="278" width="318" height="44" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="contacts-29" label="Музыкальный тег">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontColor=#20242D;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="678" y="244" width="350" height="24" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="contacts-30" label="">
+          <mxCell style="rounded=1;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#E4E7EC;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="678" y="278" width="350" height="44" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="contacts-31" label="Все теги  ▾">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=14;fontColor=#20242D;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="694" y="278" width="318" height="44" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="contacts-32" label="Применить">
+          <mxCell style="rounded=1;arcSize=16;html=0;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#E4E7EC;fontFamily=Arial;fontSize=14;fontColor=#20242D;fontStyle=0;align=center;spacingLeft=0;" vertex="1" parent="1">
+            <mxGeometry x="1052" y="278" width="170" height="44" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="contacts-33" label="7 контактов найдено у 12 исполнителей">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="304" y="338" width="1040" height="24" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="contacts-34" label="">
+          <mxCell style="rounded=1;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#E4E7EC;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="280" y="398" width="1112" height="381" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="contacts-35" label="Исполнитель">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#697180;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="304" y="414" width="210" height="24" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="contacts-36" label="Контакт Telegram">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#697180;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="536" y="414" width="275" height="24" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="contacts-37" label="Теги">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#697180;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="832" y="414" width="210" height="24" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="contacts-38" label="Источник контакта">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#697180;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="1062" y="414" width="306" height="24" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="contacts-39" label="Лунный контур">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=14;fontColor=#20242D;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="304" y="456" width="210" height="48" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="contacts-40" label="@ss_demo_lunny_kontur ↗" link="https://t.me/ss_demo_lunny_kontur" tooltip="Вымышленный контакт для учебного прототипа">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#AF3E00;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="536" y="456" width="275" height="48" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="contacts-41" label="madk1d · hyperpop">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#20242D;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="832" y="456" width="210" height="48" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="contacts-42" label="Описание профиля SoundCloud">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#20242D;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="1062" y="456" width="306" height="24" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="contacts-43" label="Открыть источник ↗" link="https://soundcloud.com/ss-demo-lunny-kontur" tooltip="Публичная ссылка для сотрудничества в вымышленном профиле">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#AF3E00;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="1062" y="481" width="306" height="24" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="contacts-44" label="">
+          <mxCell style="rounded=0;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#E4E7EC;strokeColor=#E4E7EC;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="304" y="517" width="1064" height="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="contacts-45" label="Тихий импульс">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=14;fontColor=#20242D;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="304" y="526" width="210" height="48" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="contacts-46" label="@ss_demo_tikhiy_impuls ↗" link="https://t.me/ss_demo_tikhiy_impuls" tooltip="Вымышленный контакт для учебного прототипа">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#AF3E00;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="536" y="526" width="275" height="48" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="contacts-47" label="madk1d">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#20242D;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="832" y="526" width="210" height="48" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="contacts-48" label="Описание профиля SoundCloud">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#20242D;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="1062" y="526" width="306" height="24" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="contacts-49" label="Открыть источник ↗" link="https://soundcloud.com/ss-demo-tikhiy-impuls" tooltip="Публичная ссылка для сотрудничества в вымышленном профиле">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#AF3E00;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="1062" y="551" width="306" height="24" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="contacts-50" label="">
+          <mxCell style="rounded=0;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#E4E7EC;strokeColor=#E4E7EC;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="304" y="587" width="1064" height="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="contacts-51" label="Полюс света">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=14;fontColor=#20242D;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="304" y="596" width="210" height="48" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="contacts-52" label="@ss_demo_polyus_sveta ↗" link="https://t.me/ss_demo_polyus_sveta" tooltip="Вымышленный контакт для учебного прототипа">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#AF3E00;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="536" y="596" width="275" height="48" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="contacts-53" label="madk1d · electronic">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#20242D;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="832" y="596" width="210" height="48" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="contacts-54" label="Описание профиля SoundCloud">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#20242D;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="1062" y="596" width="306" height="24" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="contacts-55" label="Открыть источник ↗" link="https://soundcloud.com/ss-demo-polyus-sveta" tooltip="Публичная ссылка для сотрудничества в вымышленном профиле">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#AF3E00;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="1062" y="621" width="306" height="24" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="contacts-56" label="">
+          <mxCell style="rounded=0;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#E4E7EC;strokeColor=#E4E7EC;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="304" y="657" width="1064" height="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="contacts-57" label="Северный шум">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=14;fontColor=#20242D;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="304" y="666" width="210" height="48" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="contacts-58" label="@ss_demo_severny_shum ↗" link="https://t.me/ss_demo_severny_shum" tooltip="Вымышленный контакт для учебного прототипа">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#AF3E00;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="536" y="666" width="275" height="48" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="contacts-59" label="hyperpop">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#20242D;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="832" y="666" width="210" height="48" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="contacts-60" label="Описание профиля SoundCloud">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#20242D;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="1062" y="666" width="306" height="24" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="contacts-61" label="Открыть источник ↗" link="https://soundcloud.com/ss-demo-severny-shum" tooltip="Публичная ссылка для сотрудничества в вымышленном профиле">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#AF3E00;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="1062" y="691" width="306" height="24" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="contacts-62" label="Показаны 1–4 из 7 контактов">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="304" y="748" width="650" height="22" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="contacts-63" label="‹     1     2     ›">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=right;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontColor=#AF3E00;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="1150" y="744" width="218" height="28" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="contacts-64" label="">
+          <mxCell style="rounded=1;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#FFF0E5;strokeColor=#FFF0E5;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="280" y="803" width="1112" height="115" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="contacts-65" label="Источник каждого контакта доступен рядом со ссылкой">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontColor=#20242D;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="304" y="822" width="1064" height="28" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="contacts-66" label="Контакты связаны с исполнителями. Повторяющиеся записи одного исполнителя объединяются." Требования_ТЗ="3.2.4, 3.2.5, 3.3.2">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontColor=#AF3E00;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="304" y="862" width="1064" height="28" as="geometry" />
+          </mxCell>
+        </UserObject>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="analytics" name="Статистика и аналитика">
+    <mxGraphModel dx="1440" dy="1000" grid="0" gridSize="8" guides="1" tooltips="1" connect="0" arrows="0" fold="1" page="1" pageScale="1" pageWidth="1440" pageHeight="1000" math="0" shadow="0" background="#F6F7F9">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <UserObject id="analytics-2" label="">
+          <mxCell style="rounded=0;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#F6F7F9;strokeColor=#F6F7F9;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="0" y="0" width="1440" height="1000" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-3" label="">
+          <mxCell style="rounded=0;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#FFFFFF;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="0" y="0" width="232" height="1000" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-4" label="">
+          <mxCell style="rounded=0;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#E4E7EC;strokeColor=#E4E7EC;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="231" y="0" width="1" height="1000" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-5" label="">
+          <mxCell style="rounded=1;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#E65100;strokeColor=#E65100;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="24" y="31" width="34" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-6" label="">
+          <mxCell style="rounded=0;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#FFFFFF;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="32" y="43.5" width="3" height="9" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-7" label="">
+          <mxCell style="rounded=0;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#FFFFFF;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="37" y="38.5" width="3" height="19" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-8" label="">
+          <mxCell style="rounded=0;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#FFFFFF;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="42" y="35.5" width="3" height="25" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-9" label="">
+          <mxCell style="rounded=0;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#FFFFFF;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="47" y="40.5" width="3" height="15" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-10" label="SoundScout">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=22;fontColor=#20242D;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="70" y="29" width="150" height="30" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-11" label="Поиск музыки и контактов">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="24" y="84" width="190" height="24" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-12" label="Создание задания" link="data:page/id,create">
+          <mxCell style="rounded=1;arcSize=16;html=0;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#FFFFFF;fontFamily=Arial;fontSize=13;fontColor=#20242D;fontStyle=0;align=left;spacingLeft=16;" vertex="1" parent="1">
+            <mxGeometry x="16" y="150" width="200" height="44" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-13" label="История заданий" link="data:page/id,history">
+          <mxCell style="rounded=1;arcSize=16;html=0;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#FFFFFF;fontFamily=Arial;fontSize=13;fontColor=#20242D;fontStyle=0;align=left;spacingLeft=16;" vertex="1" parent="1">
+            <mxGeometry x="16" y="206" width="200" height="44" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-14" label="Исполнители и треки" link="data:page/id,catalog">
+          <mxCell style="rounded=1;arcSize=16;html=0;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#FFFFFF;fontFamily=Arial;fontSize=13;fontColor=#20242D;fontStyle=0;align=left;spacingLeft=16;" vertex="1" parent="1">
+            <mxGeometry x="16" y="262" width="200" height="44" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-15" label="Контакты Telegram" link="data:page/id,contacts">
+          <mxCell style="rounded=1;arcSize=16;html=0;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#FFFFFF;fontFamily=Arial;fontSize=13;fontColor=#20242D;fontStyle=0;align=left;spacingLeft=16;" vertex="1" parent="1">
+            <mxGeometry x="16" y="318" width="200" height="44" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-16" label="Статистика и аналитика" link="data:page/id,analytics">
+          <mxCell style="rounded=1;arcSize=16;html=0;whiteSpace=wrap;fillColor=#FFF0E5;strokeColor=#FFF0E5;fontFamily=Arial;fontSize=13;fontColor=#AF3E00;fontStyle=1;align=left;spacingLeft=16;" vertex="1" parent="1">
+            <mxGeometry x="16" y="374" width="200" height="44" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-17" label="Локальное приложение">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="24" y="850" width="180" height="22" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-18" label="Демонстрационные данные">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="24" y="879" width="180" height="22" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-19" label="">
+          <mxCell style="rounded=0;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#FFFFFF;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="232" y="0" width="1208" height="80" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-20" label="Рабочее пространство / Статистика и аналитика">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="280" y="25" width="650" height="30" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-21" label="Лабораторная работа №2">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=right;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="1180" y="25" width="212" height="30" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-22" label="Статистика и аналитика">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=30;fontColor=#20242D;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="280" y="113" width="1050" height="44" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-23" label="Результаты обработки, продолжительность выполнения и события задания.">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=14;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="280" y="165" width="1112" height="30" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-24" label="SoundScout • Учебный прототип • Все исполнители, треки и ссылки вымышлены">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="280" y="958" width="1112" height="22" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-25" label="">
+          <mxCell style="rounded=1;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#E4E7EC;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="280" y="228" width="1112" height="107" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-26" label="Задание">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontColor=#20242D;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="304" y="241" width="350" height="24" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-27" label="">
+          <mxCell style="rounded=1;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#E4E7EC;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="304" y="275" width="350" height="44" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-28" label="SS-1042 · 26.11.2026, 13:45  ▾">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=14;fontColor=#20242D;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="320" y="275" width="318" height="44" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-29" label="Завершено">
+          <mxCell style="rounded=1;arcSize=40;html=0;fillColor=#EAF5F0;strokeColor=none;fontFamily=Arial;fontSize=12;fontColor=#28634D;fontStyle=1;" vertex="1" parent="1">
+            <mxGeometry x="682" y="275" width="140" height="28" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-30" label="Теги · madk1d, hyperpop&#xa;Причина завершения · достигнут лимит 100 треков">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="850" y="251" width="516" height="55" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-31" label="">
+          <mxCell style="rounded=1;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#E4E7EC;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="280" y="359" width="204" height="124" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-32" label="Обработано треков">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="300" y="376" width="164" height="24" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-33" label="100 / 100">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=30;fontColor=#20242D;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="300" y="407" width="164" height="38" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-34" label="Лимит достигнут">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="300" y="450" width="164" height="20" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-35" label="">
+          <mxCell style="rounded=1;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#E4E7EC;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="507" y="359" width="204" height="124" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-36" label="Найдено исполнителей">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="527" y="376" width="164" height="24" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-37" label="12">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=30;fontColor=#20242D;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="527" y="407" width="164" height="38" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-38" label="Уникальные записи">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="527" y="450" width="164" height="20" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-39" label="">
+          <mxCell style="rounded=1;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#E4E7EC;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="734" y="359" width="204" height="124" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-40" label="Контактов Telegram">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="754" y="376" width="164" height="24" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-41" label="7">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=30;fontColor=#20242D;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="754" y="407" width="164" height="38" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-42" label="Для сотрудничества">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="754" y="450" width="164" height="20" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-43" label="">
+          <mxCell style="rounded=1;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#E4E7EC;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="961" y="359" width="204" height="124" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-44" label="Ошибок обработки">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="981" y="376" width="164" height="24" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-45" label="3">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=30;fontColor=#20242D;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="981" y="407" width="164" height="38" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-46" label="Поиск продолжен">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="981" y="450" width="164" height="20" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-47" label="">
+          <mxCell style="rounded=1;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#E4E7EC;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="1188" y="359" width="204" height="124" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-48" label="Время выполнения">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="1208" y="376" width="164" height="24" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-49" label="02:14">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=30;fontColor=#20242D;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="1208" y="407" width="164" height="38" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-50" label="13:45:00–13:47:14">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="1208" y="450" width="164" height="20" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-51" label="">
+          <mxCell style="rounded=1;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#E4E7EC;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="280" y="507" width="660" height="221" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-52" label="Обработанные треки по времени">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#20242D;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="304" y="524" width="612" height="28" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-53" label="Количество треков за интервал">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="304" y="559" width="612" height="22" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-54" label="">
+          <mxCell style="rounded=0;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#E65100;strokeColor=#E65100;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="338" y="617" width="45" height="63" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-55" label="21">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#20242D;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="329" y="590" width="63" height="22" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-56" label="0–30 с">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="318" y="689" width="85" height="20" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-57" label="">
+          <mxCell style="rounded=0;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#E65100;strokeColor=#E65100;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="452" y="611" width="45" height="69" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-58" label="23">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#20242D;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="443" y="584" width="63" height="22" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-59" label="31–60 с">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="432" y="689" width="85" height="20" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-60" label="">
+          <mxCell style="rounded=0;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#E65100;strokeColor=#E65100;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="566" y="608" width="45" height="72" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-61" label="24">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#20242D;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="557" y="581" width="63" height="22" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-62" label="61–90 с">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="546" y="689" width="85" height="20" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-63" label="">
+          <mxCell style="rounded=0;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#E65100;strokeColor=#E65100;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="680" y="614" width="45" height="66" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-64" label="22">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#20242D;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="671" y="587" width="63" height="22" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-65" label="91–120 с">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="660" y="689" width="85" height="20" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-66" label="">
+          <mxCell style="rounded=0;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#E65100;strokeColor=#E65100;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="794" y="650" width="45" height="30" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-67" label="10">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#20242D;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="785" y="623" width="63" height="22" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-68" label="121–134 с">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="774" y="689" width="85" height="20" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-69" label="">
+          <mxCell style="rounded=1;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#E4E7EC;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="964" y="507" width="428" height="221" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-70" label="Результаты поиска">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#20242D;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="988" y="524" width="380" height="28" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-71" label="Треки с подходящими тегами">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="988" y="571" width="290" height="26" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-72" label="38">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=right;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontColor=#20242D;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="1285" y="571" width="83" height="26" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-73" label="Контакт найден у исполнителей">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="988" y="605" width="290" height="26" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-74" label="7 из 12">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=right;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontColor=#20242D;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="1285" y="605" width="83" height="26" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-75" label="Среднее время запроса">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="988" y="639" width="290" height="26" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-76" label="420 мс">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=right;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontColor=#20242D;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="1285" y="639" width="83" height="26" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-77" label="Самый долгий запрос">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#697180;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="988" y="673" width="290" height="26" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-78" label="10 с">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=right;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontColor=#20242D;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="1285" y="673" width="83" height="26" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-79" label="">
+          <mxCell style="rounded=1;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#E4E7EC;strokeWidth=1;" vertex="1" parent="1">
+            <mxGeometry x="280" y="752" width="1112" height="180" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-80" label="Ошибки обработки">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#20242D;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="304" y="768" width="1064" height="28" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-81" label="Время">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#697180;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="304" y="806" width="125" height="22" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-82" label="Событие">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#697180;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="451" y="806" width="233" height="22" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-83" label="Причина">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#697180;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="707" y="806" width="400" height="22" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-84" label="Результат">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#697180;fontStyle=1;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="1130" y="806" width="238" height="22" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-85" label="13:45:27">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#20242D;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="304" y="839" width="125" height="24" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-86" label="Получение трека">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#20242D;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="451" y="839" width="233" height="24" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-87" label="HTTP 404 · трек недоступен">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#20242D;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="707" y="839" width="400" height="24" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-88" label="Запись пропущена">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#20242D;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="1130" y="839" width="238" height="24" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-89" label="13:46:03">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#20242D;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="304" y="867" width="125" height="24" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-90" label="Получение профиля">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#20242D;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="451" y="867" width="233" height="24" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-91" label="Тайм-аут запроса · 10 с">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#20242D;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="707" y="867" width="400" height="24" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-92" label="Обработка продолжена">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#20242D;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="1130" y="867" width="238" height="24" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-93" label="13:46:42">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#20242D;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="304" y="895" width="125" height="24" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-94" label="Получение трека">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#20242D;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="451" y="895" width="233" height="24" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-95" label="HTTP 429 · ограничение частоты">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#20242D;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="707" y="895" width="400" height="24" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-96" label="После паузы выполнено">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#20242D;fontStyle=0;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+            <mxGeometry x="1130" y="895" width="238" height="24" as="geometry" />
+          </mxCell>
+        </UserObject>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
