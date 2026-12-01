@@ -41,7 +41,18 @@ pipeline {
         }
         stage('Deploy') {
             steps {
-                sh 'docker compose -p soundscout -f docker-compose.yml up --build -d --remove-orphans'
+                withCredentials([
+                    string(
+                        credentialsId: 'soundscout-jwt-secret',
+                        variable: 'AUTH_JWT_SECRET'
+                    ),
+                    string(
+                        credentialsId: 'soundscout-admin-password',
+                        variable: 'AUTH_ADMIN_PASSWORD'
+                    )
+                ]) {
+                    sh 'docker compose -p soundscout -f docker-compose.yml up --build -d --remove-orphans'
+                }
             }
         }
     }
