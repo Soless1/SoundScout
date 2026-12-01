@@ -1,4 +1,4 @@
-package job
+package graph
 
 import (
 	"context"
@@ -7,9 +7,8 @@ import (
 
 	"github.com/Soless1/SoundScout/scout/internal/entity"
 	"github.com/Soless1/SoundScout/scout/internal/port"
-	"github.com/Soless1/SoundScout/scout/internal/usecase/job/mocks"
+	"github.com/Soless1/SoundScout/scout/internal/usecase/search/graph/mocks"
 	"go.uber.org/mock/gomock"
-	"go.uber.org/zap"
 )
 
 type cursorTrackingSource struct {
@@ -73,7 +72,7 @@ func TestContactTrackTagRequirement(t *testing.T) {
 			if test.noTelegram {
 				person.Description = ""
 			}
-			service := NewJobService(nil, nil, nil, source, nil, zap.NewNop(), 5)
+			service := NewGraphService(source, nil, nil)
 			contacts, err := service.personContacts(context.Background(), entity.Job{Tags: []string{"hyperpop"}, RequireTaggedTrack: test.require}, person)
 			if (err != nil) != test.wantErr || len(contacts) != test.wantContacts {
 				t.Fatalf("contacts = %d, error = %v; want %d, error = %v", len(contacts), err, test.wantContacts, test.wantErr)

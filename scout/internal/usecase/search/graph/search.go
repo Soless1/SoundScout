@@ -1,4 +1,4 @@
-package job
+package graph
 
 import (
 	"context"
@@ -11,10 +11,11 @@ import (
 	"github.com/Soless1/SoundScout/scout/internal/entity"
 	"github.com/Soless1/SoundScout/scout/internal/port"
 	"github.com/Soless1/SoundScout/scout/internal/usecase/contact"
+	"github.com/Soless1/SoundScout/scout/internal/usecase/search"
 	"golang.org/x/sync/errgroup"
 )
 
-func (s *jobService) runGraph(ctx context.Context, job entity.Job) error {
+func (s *graphService) Run(ctx context.Context, job entity.Job) error {
 	source, ok := s.source.(graphSoundCloudClient)
 	if !ok {
 		return errors.New("SoundCloud source does not support graph traversal")
@@ -26,13 +27,13 @@ func (s *jobService) runGraph(ctx context.Context, job entity.Job) error {
 		defer close(queue)
 		producerCtx, cancel := context.WithCancel(child)
 		defer cancel()
-		err := s.produceGraph(s.observedContext(producerCtx, job.ID, 0), job, source, queue)
+		err := s.produceGraph(s.runtime.ObservedContext(producerCtx, job.ID, 0), job, source, queue)
 		if errors.Is(err, entity.ErrLimitReached) {
 			return nil
 		}
 		return err
 	})
-	for range cap(s.slots) {
+	for range s.runtime.Workers() {
 		group.Go(func() error {
 			for candidate := range queue {
 				if err := s.checkPerson(child, job, candidate, &checked); err != nil {
@@ -45,12 +46,12 @@ func (s *jobService) runGraph(ctx context.Context, job entity.Job) error {
 	return group.Wait()
 }
 
-func (s *jobService) produceGraph(ctx context.Context, job entity.Job, source graphSoundCloudClient, queue chan<- entity.PersonCandidate) error {
+func (s *graphService) produceGraph(ctx context.Context, job entity.Job, source graphSoundCloudClient, queue chan<- entity.PersonCandidate) error {
 	people := make(map[string]struct{})
 	identities := make(map[string]struct{})
 	queued := 0
 	enqueue := func(artist entity.Artist, kind, address string) error {
-		if !httpsURL(artist.ProfileURL) {
+		if !search.HTTPSURL(artist.ProfileURL) {
 			return errors.New("invalid SoundCloud profile in graph")
 		}
 		key := strings.TrimSuffix(artist.ProfileURL, "/")
@@ -140,7 +141,7 @@ func selectSeeds(ctx context.Context, job entity.Job, source graphSoundCloudClie
 	return seeds, nil
 }
 
-func (s *jobService) expandSeed(ctx context.Context, job entity.Job, source graphSoundCloudClient, seed entity.Artist, enqueue func(entity.Artist, string, string) error) error {
+func (s *graphService) expandSeed(ctx context.Context, job entity.Job, source graphSoundCloudClient, seed entity.Artist, enqueue func(entity.Artist, string, string) error) error {
 	cursor := ""
 	cursors := make(map[string]struct{})
 	tracks := make(map[string]struct{})
@@ -163,10 +164,10 @@ func (s *jobService) expandSeed(ctx context.Context, job entity.Job, source grap
 				Track:             track,
 				Artist:            track.Artist,
 			}
-			if err = s.saveItem(ctx, job.ID, item); err != nil && !errors.Is(err, entity.ErrItemExists) {
+			if err = s.store.SaveItem(ctx, job.ID, item); err != nil && !errors.Is(err, entity.ErrItemExists) {
 				return err
 			}
-			s.emit(ctx, job.ID, 0, "track_processed", "track", track.SoundCloudID, nil)
+			s.runtime.Emit(ctx, job.ID, 0, "track_processed", "track", track.SoundCloudID, nil)
 			if err = walkPeople(ctx, func(c string) (port.ArtistPage, error) {
 				return source.Commenters(ctx, track, c)
 			}, func(a entity.Artist) error {
@@ -228,17 +229,13 @@ func advanceCursor(next string, seen map[string]struct{}) error {
 	return nil
 }
 
-func (s *jobService) checkPerson(ctx context.Context, job entity.Job, candidate entity.PersonCandidate, checked *sync.Map) error {
-	var worker uint8
-	select {
-	case worker = <-s.slots:
-	case <-ctx.Done():
-		return ctx.Err()
+func (s *graphService) checkPerson(ctx context.Context, job entity.Job, candidate entity.PersonCandidate, checked *sync.Map) error {
+	worker, err := s.runtime.Acquire(ctx)
+	if err != nil {
+		return err
 	}
-	defer func() {
-		s.slots <- worker
-	}()
-	ctx = s.observedContext(ctx, job.ID, worker)
+	defer s.runtime.Release(worker)
+	ctx = s.runtime.ObservedContext(ctx, job.ID, worker)
 	profile, err := s.source.Profile(ctx, candidate.Artist)
 	if ctx.Err() != nil {
 		return ctx.Err()
@@ -254,7 +251,7 @@ func (s *jobService) checkPerson(ctx context.Context, job entity.Job, candidate 
 		check.Profile = candidate.Artist
 		check.ErrorMessage = err.Error()
 	}
-	if !httpsURL(check.Profile.ProfileURL) || strings.TrimSpace(check.Profile.Alias) == "" {
+	if !search.HTTPSURL(check.Profile.ProfileURL) || strings.TrimSpace(check.Profile.Alias) == "" {
 		return fmt.Errorf("incomplete graph profile: %s", candidate.Artist.ProfileURL)
 	}
 	if check.Profile.SoundCloudID == "" {
@@ -275,30 +272,21 @@ func (s *jobService) checkPerson(ctx context.Context, job entity.Job, candidate 
 			check.ErrorMessage = err.Error()
 		}
 	}
-	err = s.transactor.WithTx(ctx, func(tx context.Context) error {
-		current, loadErr := s.jobRepository.GetJobForUpdate(tx, job.ID)
-		if loadErr != nil {
-			return loadErr
-		}
-		if current.Status != entity.JobStatusRunning {
-			return entity.ErrInvalidStatus
-		}
-		return s.catalogRepository.SavePerson(tx, job.ID, check)
-	})
+	err = s.store.SavePerson(ctx, job.ID, check)
 	if err != nil {
 		return err
 	}
-	s.emit(ctx, job.ID, worker, "profile_processed", "artist", check.Profile.SoundCloudID, nil)
+	s.runtime.Emit(ctx, job.ID, worker, "profile_processed", "artist", check.Profile.SoundCloudID, nil)
 	if check.ErrorMessage == "" {
-		s.emit(ctx, job.ID, worker, "artist_found", "artist", check.Profile.SoundCloudID, nil)
+		s.runtime.Emit(ctx, job.ID, worker, "artist_found", "artist", check.Profile.SoundCloudID, nil)
 	}
 	for range check.Contacts {
-		s.emit(ctx, job.ID, worker, "contact_found", "artist", check.Profile.SoundCloudID, nil)
+		s.runtime.Emit(ctx, job.ID, worker, "contact_found", "artist", check.Profile.SoundCloudID, nil)
 	}
 	return nil
 }
 
-func (s *jobService) personContacts(ctx context.Context, job entity.Job, profile entity.Artist) ([]entity.Contact, error) {
+func (s *graphService) personContacts(ctx context.Context, job entity.Job, profile entity.Artist) ([]entity.Contact, error) {
 	contacts := contact.ExtractTelegram(profile)
 	if !job.RequireTaggedTrack || len(contacts) == 0 {
 		return contacts, nil
@@ -328,7 +316,7 @@ func hasTaggedTrack(ctx context.Context, source graphSoundCloudClient, profile e
 			return false, err
 		}
 		for _, track := range page.Tracks {
-			if sameArtist(profile, track.Artist) && matchesAny(normalizeTags(track.Tags), tags) {
+			if sameArtist(profile, track.Artist) && search.MatchesAny(search.NormalizeTags(track.Tags), tags) {
 				closeGraphCursor(source, page.Next)
 				return true, nil
 			}
@@ -348,7 +336,7 @@ func sameArtist(profile, owner entity.Artist) bool {
 	if profile.SoundCloudID != "" && owner.SoundCloudID != "" {
 		return profile.SoundCloudID == owner.SoundCloudID
 	}
-	return httpsURL(owner.ProfileURL) && strings.TrimSuffix(profile.ProfileURL, "/") == strings.TrimSuffix(owner.ProfileURL, "/")
+	return search.HTTPSURL(owner.ProfileURL) && strings.TrimSuffix(profile.ProfileURL, "/") == strings.TrimSuffix(owner.ProfileURL, "/")
 }
 
 func closeGraphCursor(source graphSoundCloudClient, cursor string) {

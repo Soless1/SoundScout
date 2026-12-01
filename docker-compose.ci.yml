@@ -56,7 +56,9 @@ services:
       timeout: 10s
       retries: 15
   clickhouse:
-    image: clickhouse/clickhouse-server:25.3-alpine
+    build:
+      context: ./resources/clickhouse
+      dockerfile: Dockerfile.ci
     depends_on:
       kafka-init:
         condition: service_healthy
@@ -64,9 +66,6 @@ services:
       CLICKHOUSE_USER: ${CLICKHOUSE_USER:-soundscout}
       CLICKHOUSE_PASSWORD: ${CLICKHOUSE_PASSWORD:-soundscout}
       CLICKHOUSE_DEFAULT_ACCESS_MANAGEMENT: 1
-    volumes:
-    - ./resources/clickhouse/init:/docker-entrypoint-initdb.d:ro
-    - ./resources/clickhouse/config/kafka.xml:/etc/clickhouse-server/config.d/kafka.xml:ro
     healthcheck:
       test:
       - CMD-SHELL

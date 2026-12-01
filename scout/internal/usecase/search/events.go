@@ -1,4 +1,4 @@
-package job
+package search
 
 import (
 	"context"
@@ -10,17 +10,17 @@ import (
 	"go.uber.org/zap"
 )
 
-func (s *jobService) observedContext(ctx context.Context, jobID int64, workerID uint8) context.Context {
+func (s *Runtime) ObservedContext(ctx context.Context, jobID int64, workerID uint8) context.Context {
 	return port.WithObserver(ctx, func(observation port.RequestObservation) {
 		kind := "request_completed"
 		if observation.Error != nil {
 			kind = "request_failed"
 		}
-		s.emit(ctx, jobID, workerID, kind, "request", observation.EntityID, &observation)
+		s.Emit(ctx, jobID, workerID, kind, "request", observation.EntityID, &observation)
 	})
 }
 
-func (s *jobService) emit(ctx context.Context, jobID int64, workerID uint8, kind, entityType, sourceID string, observation *port.RequestObservation) {
+func (s *Runtime) Emit(ctx context.Context, jobID int64, workerID uint8, kind, entityType, sourceID string, observation *port.RequestObservation) {
 	now := time.Now().UTC()
 	event := entity.Event{
 		ID:           uuid.NewString(),

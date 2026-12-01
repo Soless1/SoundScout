@@ -1,36 +1,25 @@
-package job
+package top
 
 import (
 	"context"
 	"errors"
-	"net/url"
 	"strings"
 
 	"github.com/Soless1/SoundScout/scout/internal/entity"
 	"github.com/Soless1/SoundScout/scout/internal/usecase/contact"
+	"github.com/Soless1/SoundScout/scout/internal/usecase/search"
 	"go.uber.org/zap"
 	"golang.org/x/sync/errgroup"
 )
 
-func (s *jobService) run(ctx context.Context, id int64) {
-	job, err := s.jobRepository.GetJob(ctx, id)
-	if err != nil {
-		s.finish(id, err)
-		return
-	}
-	if job.CrawlMode == entity.CrawlGraph {
-		s.emit(ctx, id, 0, "job_started", "job", "", nil)
-		s.finish(id, s.runGraph(ctx, job))
-		return
-	}
-	s.emit(ctx, id, 0, "job_started", "job", "", nil)
+func (s *topService) Run(ctx context.Context, job entity.Job) error {
 	group, groupCtx := errgroup.WithContext(ctx)
 	queue := make(chan entity.Track)
 	group.Go(func() error {
 		defer close(queue)
-		return s.produce(s.observedContext(groupCtx, id, 0), job, queue)
+		return s.produce(s.runtime.ObservedContext(groupCtx, job.ID, 0), job, queue)
 	})
-	for i := 0; i < cap(s.slots); i++ {
+	for i := 0; i < s.runtime.Workers(); i++ {
 		group.Go(func() error {
 			for track := range queue {
 				if processErr := s.processWithSlot(groupCtx, job, track); processErr != nil {
@@ -40,14 +29,14 @@ func (s *jobService) run(ctx context.Context, id int64) {
 			return nil
 		})
 	}
-	err = group.Wait()
+	err := group.Wait()
 	if ctx.Err() != nil {
 		err = ctx.Err()
 	}
-	s.finish(id, err)
+	return err
 }
 
-func (s *jobService) produce(ctx context.Context, job entity.Job, queue chan<- entity.Track) error {
+func (s *topService) produce(ctx context.Context, job entity.Job, queue chan<- entity.Track) error {
 	seen := make(map[string]struct{}, job.TrackLimit)
 	for _, tag := range job.Tags {
 		cursor := ""
@@ -88,17 +77,13 @@ func (s *jobService) produce(ctx context.Context, job entity.Job, queue chan<- e
 	return nil
 }
 
-func (s *jobService) processWithSlot(ctx context.Context, job entity.Job, track entity.Track) error {
-	var workerID uint8
-	select {
-	case workerID = <-s.slots:
-	case <-ctx.Done():
-		return ctx.Err()
+func (s *topService) processWithSlot(ctx context.Context, job entity.Job, track entity.Track) error {
+	workerID, err := s.runtime.Acquire(ctx)
+	if err != nil {
+		return err
 	}
-	defer func() {
-		s.slots <- workerID
-	}()
-	ctx = s.observedContext(ctx, job.ID, workerID)
+	defer s.runtime.Release(workerID)
+	ctx = s.runtime.ObservedContext(ctx, job.ID, workerID)
 	item, err := s.prepareItem(ctx, job, track)
 	if ctx.Err() != nil {
 		return ctx.Err()
@@ -106,36 +91,36 @@ func (s *jobService) processWithSlot(ctx context.Context, job entity.Job, track 
 	if err != nil {
 		return err
 	}
-	err = s.saveItem(ctx, job.ID, item)
+	err = s.store.SaveItem(ctx, job.ID, item)
 	if errors.Is(err, entity.ErrItemExists) {
 		return nil
 	}
 	if err != nil {
 		return err
 	}
-	s.emit(ctx, job.ID, workerID, "track_processed", "track", track.SoundCloudID, nil)
+	s.runtime.Emit(ctx, job.ID, workerID, "track_processed", "track", track.SoundCloudID, nil)
 	if item.Outcome == entity.OutcomeMatched {
-		s.emit(ctx, job.ID, workerID, "track_found", "track", track.SoundCloudID, nil)
-		s.emit(ctx, job.ID, workerID, "artist_found", "artist", item.Artist.SoundCloudID, nil)
+		s.runtime.Emit(ctx, job.ID, workerID, "track_found", "track", track.SoundCloudID, nil)
+		s.runtime.Emit(ctx, job.ID, workerID, "artist_found", "artist", item.Artist.SoundCloudID, nil)
 		for range item.Contacts {
-			s.emit(ctx, job.ID, workerID, "contact_found", "artist", item.Artist.SoundCloudID, nil)
+			s.runtime.Emit(ctx, job.ID, workerID, "contact_found", "artist", item.Artist.SoundCloudID, nil)
 		}
 	}
 	return nil
 }
 
-func (s *jobService) prepareItem(ctx context.Context, job entity.Job, track entity.Track) (entity.Item, error) {
-	track.Tags = normalizeTags(track.Tags)
+func (s *topService) prepareItem(ctx context.Context, job entity.Job, track entity.Track) (entity.Item, error) {
+	track.Tags = search.NormalizeTags(track.Tags)
 	item := entity.Item{
 		SoundCloudTrackID: track.SoundCloudID,
 		Outcome:           entity.OutcomeNoMatch,
 		Track:             track,
 		Artist:            track.Artist,
 	}
-	if !matchesAny(track.Tags, job.Tags) {
+	if !search.MatchesAny(track.Tags, job.Tags) {
 		return item, nil
 	}
-	if strings.TrimSpace(track.Title) == "" || !httpsURL(track.URL) || strings.TrimSpace(track.Artist.SoundCloudID) == "" || strings.TrimSpace(track.Artist.Alias) == "" || !httpsURL(track.Artist.ProfileURL) {
+	if strings.TrimSpace(track.Title) == "" || !search.HTTPSURL(track.URL) || strings.TrimSpace(track.Artist.SoundCloudID) == "" || strings.TrimSpace(track.Artist.Alias) == "" || !search.HTTPSURL(track.Artist.ProfileURL) {
 		item.Outcome, item.ErrorMessage = entity.OutcomeFailed, "SoundCloud вернул неполные данные трека или исполнителя"
 		return item, nil
 	}
@@ -146,26 +131,10 @@ func (s *jobService) prepareItem(ctx context.Context, job entity.Job, track enti
 			return item, err
 		}
 	}
-	if profile.SoundCloudID == track.Artist.SoundCloudID && strings.TrimSpace(profile.Alias) != "" && httpsURL(profile.ProfileURL) {
+	if profile.SoundCloudID == track.Artist.SoundCloudID && strings.TrimSpace(profile.Alias) != "" && search.HTTPSURL(profile.ProfileURL) {
 		item.Artist = profile
 	}
 	item.Outcome = entity.OutcomeMatched
 	item.Contacts = contact.ExtractTelegram(item.Artist)
 	return item, nil
-}
-
-func matchesAny(tags, wanted []string) bool {
-	for _, tag := range tags {
-		for _, selected := range wanted {
-			if strings.EqualFold(tag, selected) {
-				return true
-			}
-		}
-	}
-	return false
-}
-
-func httpsURL(raw string) bool {
-	parsed, err := url.Parse(raw)
-	return err == nil && parsed.Scheme == "https" && parsed.Host != "" && parsed.User == nil && !strings.ContainsAny(raw, " \t\r\n")
 }

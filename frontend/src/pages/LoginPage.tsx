@@ -13,8 +13,19 @@ export default function LoginPage() {
   const submit = async (event: FormEvent) => {
     event.preventDefault()
     if (busy) return
-    setBusy(true)
     setError('')
+    if (register) {
+      const passwordLength = new TextEncoder().encode(password).length
+      if (passwordLength < 12) {
+        setError('Пароль слишком короткий. Введите более длинный пароль.')
+        return
+      }
+      if (passwordLength > 72) {
+        setError('Пароль слишком длинный. Введите более короткий пароль.')
+        return
+      }
+    }
+    setBusy(true)
     try {
       await auth.signIn(login, password, register)
     } catch (failure) {
@@ -35,8 +46,7 @@ export default function LoginPage() {
           <input id="login" autoComplete="username" required minLength={3} maxLength={64} pattern="[A-Za-z0-9][A-Za-z0-9_.\-]{2,63}" value={login} onChange={(event) => setLogin(event.target.value)} />
           {register && <p className="field-help">3–64 символа: латинские буквы, цифры, точка, дефис и подчёркивание.</p>}
           <label htmlFor="password" className="label-spaced">Пароль</label>
-          <input id="password" type="password" autoComplete={register ? 'new-password' : 'current-password'} required minLength={register ? 12 : undefined} value={password} onChange={(event) => setPassword(event.target.value)} />
-          {register && <p className="field-help">От 12 до 72 байт. Для кириллицы один символ занимает несколько байт.</p>}
+          <input id="password" type="password" autoComplete={register ? 'new-password' : 'current-password'} required value={password} onChange={(event) => setPassword(event.target.value)} />
         </fieldset>
         <button className="button primary" disabled={busy} type="submit">{busy ? 'Подождите…' : register ? 'Создать аккаунт' : 'Войти'}</button>
       </form>

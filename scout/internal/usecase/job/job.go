@@ -4,13 +4,14 @@ import (
 	"context"
 	"errors"
 	"fmt"
-	"sort"
-	"strings"
 	"sync"
 	"time"
 
 	"github.com/Soless1/SoundScout/scout/internal/entity"
 	"github.com/Soless1/SoundScout/scout/internal/port"
+	"github.com/Soless1/SoundScout/scout/internal/usecase/search"
+	graphsearch "github.com/Soless1/SoundScout/scout/internal/usecase/search/graph"
+	topsearch "github.com/Soless1/SoundScout/scout/internal/usecase/search/top"
 	"go.uber.org/zap"
 )
 
@@ -46,12 +47,8 @@ type (
 		Profile(ctx context.Context, artist entity.Artist) (entity.Artist, error)
 	}
 
-	graphSoundCloudClient interface {
-		soundCloudClient
-		SearchArtists(ctx context.Context, tag string, cursor string) (port.ArtistPage, error)
-		ArtistTracks(ctx context.Context, artist entity.Artist, cursor string) (port.SearchPage, error)
-		Commenters(ctx context.Context, track entity.Track, cursor string) (port.ArtistPage, error)
-		Followers(ctx context.Context, artist entity.Artist, cursor string) (port.ArtistPage, error)
+	searchRunner interface {
+		Run(ctx context.Context, job entity.Job) error
 	}
 
 	eventPublisher interface {
@@ -66,13 +63,14 @@ type jobService struct {
 	catalogRepository catalogRepository
 	transactor        transactor
 	source            soundCloudClient
-	publisher         eventPublisher
 	logger            *zap.Logger
 	mu                sync.Mutex
 	active            map[int64]context.CancelFunc
 	stopping          bool
 	wait              sync.WaitGroup
-	slots             chan uint8
+	runtime           *search.Runtime
+	topSearch         searchRunner
+	graphSearch       searchRunner
 }
 
 func NewJobService(
@@ -84,18 +82,18 @@ func NewJobService(
 	logger *zap.Logger,
 	workers int,
 ) *jobService {
+	runtime := search.NewRuntime(publisher, logger, workers)
+	store := search.NewResultStore(jobRepository, catalogRepository, transactor)
 	s := &jobService{
 		jobRepository:     jobRepository,
 		catalogRepository: catalogRepository,
 		transactor:        transactor,
 		source:            source,
-		publisher:         publisher,
 		logger:            logger,
 		active:            make(map[int64]context.CancelFunc),
-		slots:             make(chan uint8, workers),
-	}
-	for i := 0; i < workers; i++ {
-		s.slots <- uint8(i + 1)
+		runtime:           runtime,
+		topSearch:         topsearch.NewTopService(source, runtime, store, logger),
+		graphSearch:       graphsearch.NewGraphService(source, runtime, store),
 	}
 	return s
 }
@@ -108,14 +106,14 @@ func (s *jobService) CreateGraphJob(ctx context.Context, tags []string, n, m, pr
 	if n < 1 || n > 100 || m < 1 || m > 20 || profileLimit < 0 || profileLimit > entity.MaxProfileLimit {
 		return entity.Job{}, entity.ErrInvalidInput
 	}
-	if _, ok := s.source.(graphSoundCloudClient); !ok {
+	if !graphsearch.Supports(s.source) {
 		return entity.Job{}, entity.ErrSourceAccess
 	}
 	return s.createJob(ctx, tags, entity.MaxTrackLimit, n, m, profileLimit, requireTaggedTrack)
 }
 
 func (s *jobService) createJob(ctx context.Context, tags []string, limit, n, m, profileLimit int, requireTaggedTrack bool) (entity.Job, error) {
-	tags = normalizeTags(tags)
+	tags = search.NormalizeTags(tags)
 	if len(tags) == 0 || len(tags) > entity.MaxTags || limit < 1 || limit > entity.MaxTrackLimit {
 		return entity.Job{}, fmt.Errorf("%w: требуется 1–10 тегов и лимит от 1 до 1000", entity.ErrInvalidInput)
 	}
@@ -247,58 +245,6 @@ func (s *jobService) Stop(ctx context.Context) error {
 	}
 }
 
-func (s *jobService) saveItem(ctx context.Context, jobID int64, item entity.Item) error {
-	return s.transactor.WithTx(ctx, func(ctx context.Context) error {
-		job, err := s.jobRepository.GetJobForUpdate(ctx, jobID)
-		if err != nil {
-			return err
-		}
-		if job.Status != entity.JobStatusRunning {
-			return entity.ErrInvalidStatus
-		}
-		exists, err := s.jobRepository.ItemExists(ctx, jobID, item.SoundCloudTrackID)
-		if err != nil {
-			return err
-		}
-		if exists {
-			return entity.ErrItemExists
-		}
-		count, err := s.jobRepository.CountItems(ctx, jobID)
-		if err != nil {
-			return err
-		}
-		if job.CrawlMode != entity.CrawlGraph && count >= int64(job.TrackLimit) {
-			return entity.ErrLimitReached
-		}
-		var trackID int64
-		if item.Outcome == entity.OutcomeMatched {
-			trackID, err = s.catalogRepository.SaveMatch(ctx, item)
-			if err != nil {
-				return err
-			}
-		}
-		return s.jobRepository.SaveItem(ctx, jobID, trackID, item)
-	})
-}
-
-func normalizeTags(tags []string) []string {
-	result := make([]string, 0, len(tags))
-	seen := make(map[string]struct{}, len(tags))
-	for _, tag := range tags {
-		tag = strings.ToLower(strings.TrimSpace(strings.TrimPrefix(strings.TrimSpace(tag), "#")))
-		if tag == "" {
-			continue
-		}
-		if _, ok := seen[tag]; ok {
-			continue
-		}
-		seen[tag] = struct{}{}
-		result = append(result, tag)
-	}
-	sort.Strings(result)
-	return result
-}
-
 func (s *jobService) finish(id int64, runErr error) {
 	ctx, cancel := context.WithTimeout(context.Background(), 10*time.Second)
 	defer cancel()
@@ -322,5 +268,5 @@ func (s *jobService) finish(id int64, runErr error) {
 		s.logger.Error("finish crawler job", zap.Int64("job_id", id), zap.Error(err))
 		return
 	}
-	s.emit(ctx, id, 0, "job_finished", "job", "", nil)
+	s.runtime.Emit(ctx, id, 0, "job_finished", "job", "", nil)
 }

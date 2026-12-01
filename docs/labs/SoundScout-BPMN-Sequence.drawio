@@ -1,0 +1,1760 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" pages="6" compressed="false" version="26.0.0">
+  <diagram id="bpmn-job" name="BPMN · задание">
+    <mxGraphModel dx="2520" dy="1230" grid="0" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2520" pageHeight="1230" background="#F6F7F9" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <UserObject id="bpmn-job-1" label="">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;fillColor=#F6F7F9;strokeColor=#F6F7F9;">
+            <mxGeometry x="0" y="0" width="2520" height="1230" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-job-2" label="SoundScout / BPMN · жизненный цикл задания">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;text;align=left;verticalAlign=middle;spacing=0;overflow=hidden;fontSize=30;fontColor=#20242D;fontStyle=1;fillColor=none;strokeColor=none;">
+            <mxGeometry x="56" y="30" width="2408" height="48" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-job-3" label="Создание, запуск, успешное завершение, отмена и критическая ошибка">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;text;align=left;verticalAlign=middle;spacing=0;overflow=hidden;fontSize=15;fontColor=#697180;fontStyle=0;fillColor=none;strokeColor=none;">
+            <mxGeometry x="56" y="90" width="2408" height="30" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-job-4" label="SoundScout • Лабораторная №4">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;text;align=left;verticalAlign=middle;spacing=0;overflow=hidden;fontSize=12;fontColor=#697180;fontStyle=0;fillColor=none;strokeColor=none;">
+            <mxGeometry x="56" y="1182" width="2408" height="24" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="user" label="Пользователь" kind="pool">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;fillColor=#FFFFFF;strokeColor=#AAB3C1;fontStyle=1;fontSize=18;">
+            <mxGeometry x="48" y="180" width="2400" height="95" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="soundscout" label="SoundScout" kind="pool">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;swimlane;horizontal=0;startSize=44;collapsible=0;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#AAB3C1;fontStyle=1;fontSize=18;">
+            <mxGeometry x="48" y="350" width="2400" height="755" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="api-lane" label="Веб-интерфейс / API" kind="lane" pool="soundscout">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;swimlane;horizontal=0;startSize=38;collapsible=0;fillColor=#F6F7F9;swimlaneFillColor=#FFFFFF;strokeColor=#DDE2E9;fontStyle=1;fontSize=14;">
+            <mxGeometry x="92" y="350" width="2356" height="430" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="crawler-lane" label="Краулер" kind="lane" pool="soundscout">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;swimlane;horizontal=0;startSize=38;collapsible=0;fillColor=#F6F7F9;swimlaneFillColor=#FFFFFF;strokeColor=#DDE2E9;fontStyle=1;fontSize=14;">
+            <mxGeometry x="92" y="780" width="2356" height="325" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="created-request" label="" kind="event" pool="soundscout">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;shape=mxgraph.bpmn.event;outline=standard;symbol=message;aspect=fixed;fillColor=#FFFFFF;strokeColor=#20242D;strokeWidth=1.5;">
+            <mxGeometry x="150" y="500" width="36" height="36" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="validate" label="Проверить теги&#10;и лимит 1..1000" kind="activity" pool="soundscout">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;shape=mxgraph.bpmn.task;rectStyle=rounded;size=10;taskMarker=service;fillColor=#FFFFFF;strokeColor=#6C788A;strokeWidth=1.5;spacing=13;">
+            <mxGeometry x="240" y="475" width="190" height="90" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="valid" label="×" kind="gateway" pool="soundscout">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;rhombus;fillColor=#FFFFFF;strokeColor=#6C788A;strokeWidth=1.5;fontSize=26;">
+            <mxGeometry x="490" y="495" width="50" height="50" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-job-12" label="Параметры&#10;корректны?">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;text;align=center;verticalAlign=middle;spacing=0;overflow=hidden;fontSize=14;fontColor=#20242D;fontStyle=0;fillColor=none;strokeColor=none;">
+            <mxGeometry x="425" y="438" width="180" height="46" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="created" label="Сохранить задание&#10;Статус «Создано»" kind="activity" pool="soundscout">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;shape=mxgraph.bpmn.task;rectStyle=rounded;size=10;taskMarker=service;fillColor=#FFFFFF;strokeColor=#6C788A;strokeWidth=1.5;spacing=13;">
+            <mxGeometry x="610" y="475" width="190" height="90" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="wait-start" label="Получить команду&#10;запуска" kind="activity" pool="soundscout">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;shape=mxgraph.bpmn.task;rectStyle=rounded;size=10;taskMarker=receive;fillColor=#FFFFFF;strokeColor=#6C788A;strokeWidth=1.5;spacing=13;">
+            <mxGeometry x="930" y="475" width="190" height="90" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="running" label="Установить статус&#10;«Выполняется»" kind="activity" pool="soundscout">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;shape=mxgraph.bpmn.task;rectStyle=rounded;size=10;taskMarker=service;fillColor=#FFFFFF;strokeColor=#6C788A;strokeWidth=1.5;spacing=13;">
+            <mxGeometry x="1230" y="475" width="190" height="90" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="search" label="Выполнить поиск&#10;5 воркеров" kind="activity" pool="soundscout" link="data:page/id,bpmn-track">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;shape=mxgraph.bpmn.task;rectStyle=rounded;size=10;taskMarker=abstract;fillColor=#FFFFFF;strokeColor=#6C788A;strokeWidth=1.5;spacing=13;bpmnShapeType=task;isLoopSub=1;isLoopMultiParallel=1;spacingBottom=18;">
+            <mxGeometry x="1510" y="850" width="220" height="105" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="complete" label="Установить «Завершено»&#10;Сохранить время и причину" kind="activity" pool="soundscout">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;shape=mxgraph.bpmn.task;rectStyle=rounded;size=10;taskMarker=service;fillColor=#FFFFFF;strokeColor=#6C788A;strokeWidth=1.5;spacing=13;">
+            <mxGeometry x="1810" y="460" width="220" height="90" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="cancelled" label="Установить «Отменено»&#10;Сохранить время" kind="activity" pool="soundscout">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;shape=mxgraph.bpmn.task;rectStyle=rounded;size=10;taskMarker=service;fillColor=#FFFFFF;strokeColor=#6C788A;strokeWidth=1.5;spacing=13;">
+            <mxGeometry x="1810" y="660" width="220" height="90" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="failed" label="Установить&#10;«Завершено с ошибкой»&#10;Сохранить время и ошибку" kind="activity" pool="soundscout">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;shape=mxgraph.bpmn.task;rectStyle=rounded;size=10;taskMarker=service;fillColor=#FFFFFF;strokeColor=#6C788A;strokeWidth=1.5;spacing=13;">
+            <mxGeometry x="1810" y="870" width="220" height="105" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="invalid" label="Показать подсказки&#10;об ошибках полей" kind="activity" pool="soundscout">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;shape=mxgraph.bpmn.task;rectStyle=rounded;size=10;taskMarker=send;fillColor=#FFFFFF;strokeColor=#6C788A;strokeWidth=1.5;spacing=13;">
+            <mxGeometry x="610" y="630" width="190" height="90" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="invalid-end" label="" kind="event" pool="soundscout">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;shape=mxgraph.bpmn.event;outline=end;symbol=general;aspect=fixed;fillColor=#FFFFFF;strokeColor=#20242D;strokeWidth=1.5;">
+            <mxGeometry x="930" y="657" width="36" height="36" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-job-22" label="Ввод отклонён">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;text;align=center;verticalAlign=middle;spacing=0;overflow=hidden;fontSize=14;fontColor=#20242D;fontStyle=0;fillColor=none;strokeColor=none;">
+            <mxGeometry x="850" y="701" width="196" height="46" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="complete-end" label="" kind="event" pool="soundscout">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;shape=mxgraph.bpmn.event;outline=end;symbol=general;aspect=fixed;fillColor=#FFFFFF;strokeColor=#20242D;strokeWidth=1.5;">
+            <mxGeometry x="2130" y="487" width="36" height="36" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-job-24" label="Результаты доступны">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;text;align=center;verticalAlign=middle;spacing=0;overflow=hidden;fontSize=14;fontColor=#20242D;fontStyle=0;fillColor=none;strokeColor=none;">
+            <mxGeometry x="2050" y="531" width="196" height="46" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="cancel-end" label="" kind="event" pool="soundscout">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;shape=mxgraph.bpmn.event;outline=end;symbol=general;aspect=fixed;fillColor=#FFFFFF;strokeColor=#20242D;strokeWidth=1.5;">
+            <mxGeometry x="2130" y="687" width="36" height="36" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-job-26" label="Сохранённые&#10;результаты доступны">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;text;align=center;verticalAlign=middle;spacing=0;overflow=hidden;fontSize=14;fontColor=#20242D;fontStyle=0;fillColor=none;strokeColor=none;">
+            <mxGeometry x="2050" y="731" width="196" height="46" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="failed-end" label="" kind="event" pool="soundscout">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;shape=mxgraph.bpmn.event;outline=end;symbol=general;aspect=fixed;fillColor=#FFFFFF;strokeColor=#20242D;strokeWidth=1.5;">
+            <mxGeometry x="2130" y="902" width="36" height="36" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-job-28" label="Сохранённые&#10;результаты доступны">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;text;align=center;verticalAlign=middle;spacing=0;overflow=hidden;fontSize=14;fontColor=#20242D;fontStyle=0;fillColor=none;strokeColor=none;">
+            <mxGeometry x="2050" y="946" width="196" height="46" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="cancel-wait" label="" kind="boundary" pool="soundscout" attachedTo="wait-start">
+          <mxCell vertex="1" parent="wait-start" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;shape=mxgraph.bpmn.event;outline=boundInt;symbol=message;aspect=fixed;fillColor=#FFFFFF;strokeColor=#20242D;strokeWidth=1.5;">
+            <mxGeometry x="77" y="72" width="36" height="36" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="cancel-search" label="" kind="boundary" pool="soundscout" attachedTo="search">
+          <mxCell vertex="1" parent="search" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;shape=mxgraph.bpmn.event;outline=boundInt;symbol=message;aspect=fixed;fillColor=#FFFFFF;strokeColor=#20242D;strokeWidth=1.5;">
+            <mxGeometry x="-18" y="40" width="36" height="36" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="critical-search" label="" kind="boundary" pool="soundscout" attachedTo="search">
+          <mxCell vertex="1" parent="search" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;shape=mxgraph.bpmn.event;outline=boundInt;symbol=error;aspect=fixed;fillColor=#FFFFFF;strokeColor=#20242D;strokeWidth=1.5;">
+            <mxGeometry x="202" y="40" width="36" height="36" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-job-e-32" label="" kind="sequence">
+          <mxCell edge="1" parent="1" source="created-request" target="validate" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=9;html=0;fontFamily=Arial;fontSize=13;fontColor=#20242D;labelBackgroundColor=#FFFFFF;strokeColor=#606B7B;strokeWidth=1.5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;startArrow=none;endArrow=block;endFill=1;">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-job-e-33" label="" kind="sequence">
+          <mxCell edge="1" parent="1" source="validate" target="valid" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=9;html=0;fontFamily=Arial;fontSize=13;fontColor=#20242D;labelBackgroundColor=#FFFFFF;strokeColor=#606B7B;strokeWidth=1.5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;startArrow=none;endArrow=block;endFill=1;">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-job-e-34" label="" kind="sequence">
+          <mxCell edge="1" parent="1" source="created" target="wait-start" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=9;html=0;fontFamily=Arial;fontSize=13;fontColor=#20242D;labelBackgroundColor=#FFFFFF;strokeColor=#606B7B;strokeWidth=1.5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;startArrow=none;endArrow=block;endFill=1;">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-job-e-35" label="" kind="sequence">
+          <mxCell edge="1" parent="1" source="wait-start" target="running" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=9;html=0;fontFamily=Arial;fontSize=13;fontColor=#20242D;labelBackgroundColor=#FFFFFF;strokeColor=#606B7B;strokeWidth=1.5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;startArrow=none;endArrow=block;endFill=1;">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-job-e-36" label="" kind="sequence">
+          <mxCell edge="1" parent="1" source="complete" target="complete-end" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=9;html=0;fontFamily=Arial;fontSize=13;fontColor=#20242D;labelBackgroundColor=#FFFFFF;strokeColor=#606B7B;strokeWidth=1.5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;startArrow=none;endArrow=block;endFill=1;">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-job-e-37" label="" kind="sequence">
+          <mxCell edge="1" parent="1" source="cancelled" target="cancel-end" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=9;html=0;fontFamily=Arial;fontSize=13;fontColor=#20242D;labelBackgroundColor=#FFFFFF;strokeColor=#606B7B;strokeWidth=1.5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;startArrow=none;endArrow=block;endFill=1;">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-job-e-38" label="" kind="sequence">
+          <mxCell edge="1" parent="1" source="failed" target="failed-end" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=9;html=0;fontFamily=Arial;fontSize=13;fontColor=#20242D;labelBackgroundColor=#FFFFFF;strokeColor=#606B7B;strokeWidth=1.5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;startArrow=none;endArrow=block;endFill=1;">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-job-e-39" label="" kind="sequence">
+          <mxCell edge="1" parent="1" source="invalid" target="invalid-end" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=9;html=0;fontFamily=Arial;fontSize=13;fontColor=#20242D;labelBackgroundColor=#FFFFFF;strokeColor=#606B7B;strokeWidth=1.5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;startArrow=none;endArrow=block;endFill=1;">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-job-e-40" label="Да" kind="sequence">
+          <mxCell edge="1" parent="1" source="valid" target="created" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=9;html=0;fontFamily=Arial;fontSize=13;fontColor=#20242D;labelBackgroundColor=#FFFFFF;strokeColor=#606B7B;strokeWidth=1.5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;startArrow=none;endArrow=block;endFill=1;">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-job-e-41" label="Нет" kind="sequence">
+          <mxCell edge="1" parent="1" source="valid" target="invalid" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=9;html=0;fontFamily=Arial;fontSize=13;fontColor=#20242D;labelBackgroundColor=#FFFFFF;strokeColor=#606B7B;strokeWidth=1.5;exitX=0.5;exitY=1;entryX=0;entryY=0.5;startArrow=none;endArrow=block;endFill=1;">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="515" y="675" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-job-e-42" label="" kind="sequence">
+          <mxCell edge="1" parent="1" source="running" target="search" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=9;html=0;fontFamily=Arial;fontSize=13;fontColor=#20242D;labelBackgroundColor=#FFFFFF;strokeColor=#606B7B;strokeWidth=1.5;exitX=1;exitY=0.5;entryX=0.3;entryY=0;startArrow=none;endArrow=block;endFill=1;">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1450" y="520" />
+                <mxPoint x="1450" y="800" />
+                <mxPoint x="1576" y="800" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-job-e-43" label="Лимит достигнут&#10;или результаты исчерпаны" kind="sequence">
+          <mxCell edge="1" parent="1" source="search" target="complete" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=9;html=0;fontFamily=Arial;fontSize=13;fontColor=#20242D;labelBackgroundColor=#FFFFFF;strokeColor=#606B7B;strokeWidth=1.5;exitX=0.5;exitY=0;entryX=0;entryY=0.5;startArrow=none;endArrow=block;endFill=1;">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1620" y="505" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-job-e-44" label="" kind="sequence">
+          <mxCell edge="1" parent="1" source="cancel-wait" target="cancelled" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=9;html=0;fontFamily=Arial;fontSize=13;fontColor=#20242D;labelBackgroundColor=#FFFFFF;strokeColor=#606B7B;strokeWidth=1.5;exitX=0.5;exitY=1;entryX=0;entryY=0.5;startArrow=none;endArrow=block;endFill=1;">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1025" y="615" />
+                <mxPoint x="1750" y="615" />
+                <mxPoint x="1750" y="705" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-job-e-45" label="" kind="sequence">
+          <mxCell edge="1" parent="1" source="cancel-search" target="cancelled" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=9;html=0;fontFamily=Arial;fontSize=13;fontColor=#20242D;labelBackgroundColor=#FFFFFF;strokeColor=#606B7B;strokeWidth=1.5;exitX=0.5;exitY=1;entryX=0;entryY=0.5;startArrow=none;endArrow=block;endFill=1;">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1510" y="1025" />
+                <mxPoint x="1770" y="1025" />
+                <mxPoint x="1770" y="705" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-job-e-46" label="" kind="sequence">
+          <mxCell edge="1" parent="1" source="critical-search" target="failed" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=9;html=0;fontFamily=Arial;fontSize=13;fontColor=#20242D;labelBackgroundColor=#FFFFFF;strokeColor=#606B7B;strokeWidth=1.5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;startArrow=none;endArrow=block;endFill=1;">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-job-47" label="Критическая&#10;ошибка">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;text;align=left;verticalAlign=middle;spacing=0;overflow=hidden;fontSize=13;fontColor=#697180;fontStyle=0;fillColor=none;strokeColor=none;">
+            <mxGeometry x="1735" y="816" width="175" height="42" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-job-e-48" label="Создать задание" kind="message">
+          <mxCell edge="1" parent="1" source="user" target="created-request" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=9;html=0;fontFamily=Arial;fontSize=13;fontColor=#20242D;labelBackgroundColor=#FFFFFF;strokeColor=#606B7B;strokeWidth=1.5;exitX=0.05;exitY=1;entryX=0.5;entryY=0;dashed=1;dashPattern=6 4;startArrow=oval;startFill=0;endArrow=open;endFill=0;">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="168" y="310" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-job-e-49" label="Запустить поиск" kind="message">
+          <mxCell edge="1" parent="1" source="user" target="wait-start" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=9;html=0;fontFamily=Arial;fontSize=13;fontColor=#20242D;labelBackgroundColor=#FFFFFF;strokeColor=#606B7B;strokeWidth=1.5;exitX=0.407;exitY=1;entryX=0.5;entryY=0;dashed=1;dashPattern=6 4;startArrow=oval;startFill=0;endArrow=open;endFill=0;">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1025" y="310" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-job-e-50" label="Подсказки" kind="message">
+          <mxCell edge="1" parent="1" source="invalid" target="user" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=9;html=0;fontFamily=Arial;fontSize=13;fontColor=#20242D;labelBackgroundColor=#FFFFFF;strokeColor=#606B7B;strokeWidth=1.5;exitX=1;exitY=0.5;entryX=0.272;entryY=1;dashed=1;dashPattern=6 4;startArrow=oval;startFill=0;endArrow=open;endFill=0;">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="850" y="675" />
+                <mxPoint x="850" y="320" />
+                <mxPoint x="700" y="320" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-job-e-51" label="Отменить созданное" kind="message">
+          <mxCell edge="1" parent="1" source="user" target="cancel-wait" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=9;html=0;fontFamily=Arial;fontSize=13;fontColor=#20242D;labelBackgroundColor=#FFFFFF;strokeColor=#606B7B;strokeWidth=1.5;exitX=0.46;exitY=1;entryX=1;entryY=0.5;dashed=1;dashPattern=6 4;startArrow=oval;startFill=0;endArrow=open;endFill=0;">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1150" y="305" />
+                <mxPoint x="1150" y="565" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-job-e-52" label="Отменить выполняемое" kind="message">
+          <mxCell edge="1" parent="1" source="user" target="cancel-search" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=9;html=0;fontFamily=Arial;fontSize=13;fontColor=#20242D;labelBackgroundColor=#FFFFFF;strokeColor=#606B7B;strokeWidth=1.5;exitX=0.975;exitY=1;entryX=0;entryY=0.5;dashed=1;dashPattern=6 4;startArrow=oval;startFill=0;endArrow=open;endFill=0;">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="2390" y="310" />
+                <mxPoint x="2390" y="1070" />
+                <mxPoint x="1470" y="1070" />
+                <mxPoint x="1470" y="908" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-job-53" label="+ — подпроцесс на вкладке «BPMN · обработка трека». События на границе прерывают активную операцию.">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;text;align=left;verticalAlign=middle;spacing=0;overflow=hidden;fontSize=13;fontColor=#697180;fontStyle=0;fillColor=none;strokeColor=none;">
+            <mxGeometry x="56" y="1132" width="2400" height="32" as="geometry" />
+          </mxCell>
+        </UserObject>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="bpmn-track" name="BPMN · обработка трека">
+    <mxGraphModel dx="2520" dy="1430" grid="0" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2520" pageHeight="1430" background="#F6F7F9" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <UserObject id="bpmn-track-1" label="">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;fillColor=#F6F7F9;strokeColor=#F6F7F9;">
+            <mxGeometry x="0" y="0" width="2520" height="1430" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-track-2" label="SoundScout / BPMN · обработка трека">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;text;align=left;verticalAlign=middle;spacing=0;overflow=hidden;fontSize=30;fontColor=#20242D;fontStyle=1;fillColor=none;strokeColor=none;">
+            <mxGeometry x="56" y="30" width="2408" height="48" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-track-3" label="Подпроцесс поиска · один из пяти воркеров · ошибка отдельной записи допускает продолжение">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;text;align=left;verticalAlign=middle;spacing=0;overflow=hidden;fontSize=15;fontColor=#697180;fontStyle=0;fillColor=none;strokeColor=none;">
+            <mxGeometry x="56" y="90" width="2408" height="30" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-track-4" label="SoundScout • Лабораторная №4">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;text;align=left;verticalAlign=middle;spacing=0;overflow=hidden;fontSize=12;fontColor=#697180;fontStyle=0;fillColor=none;strokeColor=none;">
+            <mxGeometry x="56" y="1382" width="2408" height="24" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="soundscout" label="Краулер · воркер" kind="pool">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;swimlane;horizontal=0;startSize=44;collapsible=0;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#AAB3C1;fontStyle=1;fontSize=18;">
+            <mxGeometry x="48" y="200" width="2400" height="830" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="soundcloud" label="SoundCloud" kind="pool">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;fillColor=#FFFFFF;strokeColor=#AAB3C1;fontStyle=1;fontSize=18;">
+            <mxGeometry x="48" y="1110" width="1500" height="95" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="kafka" label="Kafka" kind="pool">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;fillColor=#FFFFFF;strokeColor=#AAB3C1;fontStyle=1;fontSize=18;">
+            <mxGeometry x="1800" y="1110" width="648" height="95" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="worker-start" label="" kind="event" pool="soundscout">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;shape=mxgraph.bpmn.event;outline=standard;symbol=general;aspect=fixed;fillColor=#FFFFFF;strokeColor=#20242D;strokeWidth=1.5;">
+            <mxGeometry x="150" y="427" width="36" height="36" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="next" label="Взять следующий&#10;кандидат" kind="activity" pool="soundscout">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;shape=mxgraph.bpmn.task;rectStyle=rounded;size=10;taskMarker=service;fillColor=#FFFFFF;strokeColor=#6C788A;strokeWidth=1.5;spacing=13;">
+            <mxGeometry x="230" y="400" width="190" height="90" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="has-candidate" label="×" kind="gateway" pool="soundscout">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;rhombus;fillColor=#FFFFFF;strokeColor=#6C788A;strokeWidth=1.5;fontSize=26;">
+            <mxGeometry x="500" y="420" width="50" height="50" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-track-11" label="Есть кандидат&#10;и доступен лимит?">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;text;align=center;verticalAlign=middle;spacing=0;overflow=hidden;fontSize=14;fontColor=#20242D;fontStyle=0;fillColor=none;strokeColor=none;">
+            <mxGeometry x="435" y="363" width="180" height="46" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="worker-end" label="" kind="event" pool="soundscout">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;shape=mxgraph.bpmn.event;outline=end;symbol=general;aspect=fixed;fillColor=#FFFFFF;strokeColor=#20242D;strokeWidth=1.5;">
+            <mxGeometry x="507" y="647" width="36" height="36" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-track-13" label="Воркер завершён">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;text;align=center;verticalAlign=middle;spacing=0;overflow=hidden;fontSize=14;fontColor=#20242D;fontStyle=0;fillColor=none;strokeColor=none;">
+            <mxGeometry x="427" y="691" width="196" height="46" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="metadata" label="Получить метаданные&#10;трека · до 10 секунд" kind="activity" pool="soundscout">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;shape=mxgraph.bpmn.task;rectStyle=rounded;size=10;taskMarker=service;fillColor=#FFFFFF;strokeColor=#6C788A;strokeWidth=1.5;spacing=13;">
+            <mxGeometry x="620" y="400" width="220" height="90" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="tag-match" label="×" kind="gateway" pool="soundscout">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;rhombus;fillColor=#FFFFFF;strokeColor=#6C788A;strokeWidth=1.5;fontSize=26;">
+            <mxGeometry x="930" y="420" width="50" height="50" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-track-16" label="Совпал хотя бы&#10;один тег?">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;text;align=center;verticalAlign=middle;spacing=0;overflow=hidden;fontSize=14;fontColor=#20242D;fontStyle=0;fillColor=none;strokeColor=none;">
+            <mxGeometry x="865" y="363" width="180" height="46" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="profile" label="Получить профиль&#10;и публичные ссылки&#10;Telegram · до 10 секунд" kind="activity" pool="soundscout">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;shape=mxgraph.bpmn.task;rectStyle=rounded;size=10;taskMarker=service;fillColor=#FFFFFF;strokeColor=#6C788A;strokeWidth=1.5;spacing=13;">
+            <mxGeometry x="1140" y="400" width="220" height="90" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="matched" label="Подготовить matched&#10;Исполнитель, трек, теги&#10;Контакт, если найден" kind="activity" pool="soundscout">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;shape=mxgraph.bpmn.task;rectStyle=rounded;size=10;taskMarker=service;fillColor=#FFFFFF;strokeColor=#6C788A;strokeWidth=1.5;spacing=13;">
+            <mxGeometry x="1440" y="400" width="220" height="90" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="track-failed" label="Подготовить failed&#10;Сохранить текст ошибки" kind="activity" pool="soundscout">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;shape=mxgraph.bpmn.task;rectStyle=rounded;size=10;taskMarker=service;fillColor=#FFFFFF;strokeColor=#6C788A;strokeWidth=1.5;spacing=13;">
+            <mxGeometry x="810" y="700" width="220" height="90" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="no-match" label="Подготовить no_match" kind="activity" pool="soundscout">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;shape=mxgraph.bpmn.task;rectStyle=rounded;size=10;taskMarker=service;fillColor=#FFFFFF;strokeColor=#6C788A;strokeWidth=1.5;spacing=13;">
+            <mxGeometry x="1120" y="700" width="220" height="90" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="merge" label="×" kind="gateway" pool="soundscout">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;rhombus;fillColor=#FFFFFF;strokeColor=#6C788A;strokeWidth=1.5;fontSize=26;">
+            <mxGeometry x="1730" y="420" width="50" height="50" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="persist" label="Проверить running и лимит&#10;Сохранить итог&#10;в одной транзакции" kind="activity" pool="soundscout">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;shape=mxgraph.bpmn.task;rectStyle=rounded;size=10;taskMarker=service;fillColor=#FFFFFF;strokeColor=#6C788A;strokeWidth=1.5;spacing=13;">
+            <mxGeometry x="1810" y="400" width="220" height="90" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="accepted" label="×" kind="gateway" pool="soundscout">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;rhombus;fillColor=#FFFFFF;strokeColor=#6C788A;strokeWidth=1.5;fontSize=26;">
+            <mxGeometry x="2090" y="420" width="50" height="50" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-track-24" label="Итог сохранён?">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;text;align=center;verticalAlign=middle;spacing=0;overflow=hidden;fontSize=14;fontColor=#20242D;fontStyle=0;fillColor=none;strokeColor=none;">
+            <mxGeometry x="2025" y="363" width="180" height="46" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="stop-writing" label="" kind="event" pool="soundscout">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;shape=mxgraph.bpmn.event;outline=end;symbol=general;aspect=fixed;fillColor=#FFFFFF;strokeColor=#20242D;strokeWidth=1.5;">
+            <mxGeometry x="2097" y="697" width="36" height="36" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-track-26" label="Отмена или&#10;лимит достигнут">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;text;align=center;verticalAlign=middle;spacing=0;overflow=hidden;fontSize=14;fontColor=#20242D;fontStyle=0;fillColor=none;strokeColor=none;">
+            <mxGeometry x="2017" y="741" width="196" height="46" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="events" label="Опубликовать&#10;события в Kafka" kind="activity" pool="soundscout">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;shape=mxgraph.bpmn.task;rectStyle=rounded;size=10;taskMarker=send;fillColor=#FFFFFF;strokeColor=#6C788A;strokeWidth=1.5;spacing=13;">
+            <mxGeometry x="2230" y="400" width="190" height="90" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="metadata-error" label="" kind="boundary" pool="soundscout" attachedTo="metadata">
+          <mxCell vertex="1" parent="metadata" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;shape=mxgraph.bpmn.event;outline=boundInt;symbol=error;aspect=fixed;fillColor=#FFFFFF;strokeColor=#20242D;strokeWidth=1.5;">
+            <mxGeometry x="92" y="72" width="36" height="36" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="profile-error" label="" kind="boundary" pool="soundscout" attachedTo="profile">
+          <mxCell vertex="1" parent="profile" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;shape=mxgraph.bpmn.event;outline=boundInt;symbol=error;aspect=fixed;fillColor=#FFFFFF;strokeColor=#20242D;strokeWidth=1.5;">
+            <mxGeometry x="92" y="72" width="36" height="36" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-track-e-30" label="" kind="sequence">
+          <mxCell edge="1" parent="1" source="worker-start" target="next" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=9;html=0;fontFamily=Arial;fontSize=13;fontColor=#20242D;labelBackgroundColor=#FFFFFF;strokeColor=#606B7B;strokeWidth=1.5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;startArrow=none;endArrow=block;endFill=1;">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-track-e-31" label="" kind="sequence">
+          <mxCell edge="1" parent="1" source="next" target="has-candidate" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=9;html=0;fontFamily=Arial;fontSize=13;fontColor=#20242D;labelBackgroundColor=#FFFFFF;strokeColor=#606B7B;strokeWidth=1.5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;startArrow=none;endArrow=block;endFill=1;">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-track-e-32" label="" kind="sequence">
+          <mxCell edge="1" parent="1" source="metadata" target="tag-match" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=9;html=0;fontFamily=Arial;fontSize=13;fontColor=#20242D;labelBackgroundColor=#FFFFFF;strokeColor=#606B7B;strokeWidth=1.5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;startArrow=none;endArrow=block;endFill=1;">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-track-e-33" label="" kind="sequence">
+          <mxCell edge="1" parent="1" source="profile" target="matched" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=9;html=0;fontFamily=Arial;fontSize=13;fontColor=#20242D;labelBackgroundColor=#FFFFFF;strokeColor=#606B7B;strokeWidth=1.5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;startArrow=none;endArrow=block;endFill=1;">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-track-e-34" label="" kind="sequence">
+          <mxCell edge="1" parent="1" source="matched" target="merge" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=9;html=0;fontFamily=Arial;fontSize=13;fontColor=#20242D;labelBackgroundColor=#FFFFFF;strokeColor=#606B7B;strokeWidth=1.5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;startArrow=none;endArrow=block;endFill=1;">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-track-e-35" label="" kind="sequence">
+          <mxCell edge="1" parent="1" source="merge" target="persist" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=9;html=0;fontFamily=Arial;fontSize=13;fontColor=#20242D;labelBackgroundColor=#FFFFFF;strokeColor=#606B7B;strokeWidth=1.5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;startArrow=none;endArrow=block;endFill=1;">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-track-e-36" label="" kind="sequence">
+          <mxCell edge="1" parent="1" source="persist" target="accepted" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=9;html=0;fontFamily=Arial;fontSize=13;fontColor=#20242D;labelBackgroundColor=#FFFFFF;strokeColor=#606B7B;strokeWidth=1.5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;startArrow=none;endArrow=block;endFill=1;">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-track-e-37" label="Да" kind="sequence">
+          <mxCell edge="1" parent="1" source="has-candidate" target="metadata" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=9;html=0;fontFamily=Arial;fontSize=13;fontColor=#20242D;labelBackgroundColor=#FFFFFF;strokeColor=#606B7B;strokeWidth=1.5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;startArrow=none;endArrow=block;endFill=1;">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-track-e-38" label="Нет" kind="sequence">
+          <mxCell edge="1" parent="1" source="has-candidate" target="worker-end" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=9;html=0;fontFamily=Arial;fontSize=13;fontColor=#20242D;labelBackgroundColor=#FFFFFF;strokeColor=#606B7B;strokeWidth=1.5;exitX=0.5;exitY=1;entryX=0.5;entryY=0;startArrow=none;endArrow=block;endFill=1;">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-track-e-39" label="Да" kind="sequence">
+          <mxCell edge="1" parent="1" source="tag-match" target="profile" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=9;html=0;fontFamily=Arial;fontSize=13;fontColor=#20242D;labelBackgroundColor=#FFFFFF;strokeColor=#606B7B;strokeWidth=1.5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;startArrow=none;endArrow=block;endFill=1;">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-track-e-40" label="Нет" kind="sequence">
+          <mxCell edge="1" parent="1" source="tag-match" target="no-match" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=9;html=0;fontFamily=Arial;fontSize=13;fontColor=#20242D;labelBackgroundColor=#FFFFFF;strokeColor=#606B7B;strokeWidth=1.5;exitX=0.5;exitY=1;entryX=0.5;entryY=0;startArrow=none;endArrow=block;endFill=1;">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="955" y="660" />
+                <mxPoint x="1230" y="660" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-track-e-41" label="Ошибка запроса" kind="sequence">
+          <mxCell edge="1" parent="1" source="metadata-error" target="track-failed" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=9;html=0;fontFamily=Arial;fontSize=13;fontColor=#20242D;labelBackgroundColor=#FFFFFF;strokeColor=#606B7B;strokeWidth=1.5;exitX=0.5;exitY=1;entryX=0;entryY=0.5;startArrow=none;endArrow=block;endFill=1;">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="730" y="745" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-track-e-42" label="Ошибка профиля · контакт пустой" kind="sequence">
+          <mxCell edge="1" parent="1" source="profile-error" target="matched" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=9;html=0;fontFamily=Arial;fontSize=13;fontColor=#20242D;labelBackgroundColor=#FFFFFF;strokeColor=#606B7B;strokeWidth=1.5;exitX=0.5;exitY=1;entryX=0.5;entryY=1;startArrow=none;endArrow=block;endFill=1;">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1250" y="620" />
+                <mxPoint x="1550" y="620" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-track-e-43" label="" kind="sequence">
+          <mxCell edge="1" parent="1" source="track-failed" target="merge" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=9;html=0;fontFamily=Arial;fontSize=13;fontColor=#20242D;labelBackgroundColor=#FFFFFF;strokeColor=#606B7B;strokeWidth=1.5;exitX=0.5;exitY=1;entryX=0;entryY=0.5;startArrow=none;endArrow=block;endFill=1;">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="920" y="870" />
+                <mxPoint x="1700" y="870" />
+                <mxPoint x="1700" y="445" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-track-e-44" label="" kind="sequence">
+          <mxCell edge="1" parent="1" source="no-match" target="merge" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=9;html=0;fontFamily=Arial;fontSize=13;fontColor=#20242D;labelBackgroundColor=#FFFFFF;strokeColor=#606B7B;strokeWidth=1.5;exitX=0.5;exitY=1;entryX=0.5;entryY=1;startArrow=none;endArrow=block;endFill=1;">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1230" y="830" />
+                <mxPoint x="1755" y="830" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-track-e-45" label="Да" kind="sequence">
+          <mxCell edge="1" parent="1" source="accepted" target="events" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=9;html=0;fontFamily=Arial;fontSize=13;fontColor=#20242D;labelBackgroundColor=#FFFFFF;strokeColor=#606B7B;strokeWidth=1.5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;startArrow=none;endArrow=block;endFill=1;">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-track-e-46" label="Нет" kind="sequence">
+          <mxCell edge="1" parent="1" source="accepted" target="stop-writing" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=9;html=0;fontFamily=Arial;fontSize=13;fontColor=#20242D;labelBackgroundColor=#FFFFFF;strokeColor=#606B7B;strokeWidth=1.5;exitX=0.5;exitY=1;entryX=0.5;entryY=0;startArrow=none;endArrow=block;endFill=1;">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-track-e-47" label="" kind="sequence">
+          <mxCell edge="1" parent="1" source="events" target="next" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=9;html=0;fontFamily=Arial;fontSize=13;fontColor=#20242D;labelBackgroundColor=#FFFFFF;strokeColor=#606B7B;strokeWidth=1.5;exitX=0.5;exitY=0;entryX=0.5;entryY=0;startArrow=none;endArrow=block;endFill=1;">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="2325" y="300" />
+                <mxPoint x="325" y="300" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-track-e-48" label="" kind="message">
+          <mxCell edge="1" parent="1" source="metadata" target="soundcloud" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=9;html=0;fontFamily=Arial;fontSize=13;fontColor=#20242D;labelBackgroundColor=#FFFFFF;strokeColor=#606B7B;strokeWidth=1.5;exitX=0.32;exitY=1;entryX=0.428;entryY=0;dashed=1;dashPattern=6 4;startArrow=oval;startFill=0;endArrow=open;endFill=0;">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="690" y="1065" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-track-e-49" label="" kind="message">
+          <mxCell edge="1" parent="1" source="soundcloud" target="metadata" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=9;html=0;fontFamily=Arial;fontSize=13;fontColor=#20242D;labelBackgroundColor=#FFFFFF;strokeColor=#606B7B;strokeWidth=1.5;exitX=0.488;exitY=0;entryX=0.73;entryY=1;dashed=1;dashPattern=6 4;startArrow=oval;startFill=0;endArrow=open;endFill=0;">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="780" y="1080" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-track-50" label="Запрос&#10;метаданных">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;text;align=right;verticalAlign=middle;spacing=0;overflow=hidden;fontSize=13;fontColor=#697180;fontStyle=0;fillColor=none;strokeColor=none;">
+            <mxGeometry x="532" y="943" width="150" height="42" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-track-51" label="Метаданные&#10;или ошибка">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;text;align=left;verticalAlign=middle;spacing=0;overflow=hidden;fontSize=13;fontColor=#697180;fontStyle=0;fillColor=none;strokeColor=none;">
+            <mxGeometry x="794" y="943" width="150" height="42" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-track-e-52" label="" kind="message">
+          <mxCell edge="1" parent="1" source="profile" target="soundcloud" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=9;html=0;fontFamily=Arial;fontSize=13;fontColor=#20242D;labelBackgroundColor=#FFFFFF;strokeColor=#606B7B;strokeWidth=1.5;exitX=1;exitY=0.85;entryX=0.888;entryY=0;dashed=1;dashPattern=6 4;startArrow=oval;startFill=0;endArrow=open;endFill=0;">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1380" y="477" />
+                <mxPoint x="1380" y="1050" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-track-e-53" label="" kind="message">
+          <mxCell edge="1" parent="1" source="soundcloud" target="profile" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=9;html=0;fontFamily=Arial;fontSize=13;fontColor=#20242D;labelBackgroundColor=#FFFFFF;strokeColor=#606B7B;strokeWidth=1.5;exitX=0.908;exitY=0;entryX=0.82;entryY=1;dashed=1;dashPattern=6 4;startArrow=oval;startFill=0;endArrow=open;endFill=0;">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1410" y="1085" />
+                <mxPoint x="1410" y="540" />
+                <mxPoint x="1320" y="540" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-track-54" label="Запрос&#10;профиля">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;text;align=right;verticalAlign=middle;spacing=0;overflow=hidden;fontSize=13;fontColor=#697180;fontStyle=0;fillColor=none;strokeColor=none;">
+            <mxGeometry x="1190" y="943" width="175" height="42" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-track-55" label="Профиль&#10;или ошибка">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;text;align=left;verticalAlign=middle;spacing=0;overflow=hidden;fontSize=13;fontColor=#697180;fontStyle=0;fillColor=none;strokeColor=none;">
+            <mxGeometry x="1424" y="943" width="175" height="42" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-track-e-56" label="JSONEachRow" kind="message">
+          <mxCell edge="1" parent="1" source="events" target="kafka" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=9;html=0;fontFamily=Arial;fontSize=13;fontColor=#20242D;labelBackgroundColor=#FFFFFF;strokeColor=#606B7B;strokeWidth=1.5;exitX=0.5;exitY=1;entryX=0.81;entryY=0;dashed=1;dashPattern=6 4;startArrow=oval;startFill=0;endArrow=open;endFill=0;">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="bpmn-track-57" label="Теги сравниваются без учёта регистра. Публичные Telegram-ссылки извлекаются из профиля SoundCloud.">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;text;align=left;verticalAlign=middle;spacing=0;overflow=hidden;fontSize=14;fontColor=#697180;fontStyle=0;fillColor=none;strokeColor=none;">
+            <mxGeometry x="56" y="1255" width="2380" height="48" as="geometry" />
+          </mxCell>
+        </UserObject>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="seq-start" name="Sequence · запуск">
+    <mxGraphModel dx="1940" dy="1850" grid="0" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1940" pageHeight="1850" background="#F6F7F9" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <UserObject id="seq-start-1" label="">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;fillColor=#F6F7F9;strokeColor=#F6F7F9;">
+            <mxGeometry x="0" y="0" width="1940" height="1850" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="seq-start-2" label="SoundScout / Sequence · создание и запуск">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;text;align=left;verticalAlign=middle;spacing=0;overflow=hidden;fontSize=30;fontColor=#20242D;fontStyle=1;fillColor=none;strokeColor=none;">
+            <mxGeometry x="56" y="30" width="1828" height="48" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="seq-start-3" label="Проверка параметров, статус «Создано», запуск и успешное завершение">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;text;align=left;verticalAlign=middle;spacing=0;overflow=hidden;fontSize=15;fontColor=#697180;fontStyle=0;fillColor=none;strokeColor=none;">
+            <mxGeometry x="56" y="90" width="1828" height="30" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="seq-start-4" label="SoundScout • Лабораторная №4">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;text;align=left;verticalAlign=middle;spacing=0;overflow=hidden;fontSize=12;fontColor=#697180;fontStyle=0;fillColor=none;strokeColor=none;">
+            <mxGeometry x="56" y="1802" width="1828" height="24" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="user" label="Пользователь" kind="participant">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;rounded=1;absoluteArcSize=1;arcSize=12;fillColor=#FFF0E5;strokeColor=#DDE2E9;fontStyle=1;fontSize=17;">
+            <mxGeometry x="70" y="185" width="220" height="64" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="user-line" edge="1" parent="1" style="strokeColor=#AAB3C1;dashed=1;dashPattern=6 5;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="180" y="249" as="sourcePoint" />
+            <mxPoint x="180" y="1770" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <UserObject id="ui" label="Веб-интерфейс" kind="participant">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;rounded=1;absoluteArcSize=1;arcSize=12;fillColor=#FFF0E5;strokeColor=#DDE2E9;fontStyle=1;fontSize=17;">
+            <mxGeometry x="370" y="185" width="220" height="64" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="ui-line" edge="1" parent="1" style="strokeColor=#AAB3C1;dashed=1;dashPattern=6 5;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="480" y="249" as="sourcePoint" />
+            <mxPoint x="480" y="1770" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <UserObject id="api" label="Go REST API" kind="participant">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;rounded=1;absoluteArcSize=1;arcSize=12;fillColor=#FFF0E5;strokeColor=#DDE2E9;fontStyle=1;fontSize=17;">
+            <mxGeometry x="670" y="185" width="220" height="64" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="api-line" edge="1" parent="1" style="strokeColor=#AAB3C1;dashed=1;dashPattern=6 5;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="780" y="249" as="sourcePoint" />
+            <mxPoint x="780" y="1770" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <UserObject id="pg" label="PostgreSQL" kind="participant">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;rounded=1;absoluteArcSize=1;arcSize=12;fillColor=#FFF0E5;strokeColor=#DDE2E9;fontStyle=1;fontSize=17;">
+            <mxGeometry x="970" y="185" width="220" height="64" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="pg-line" edge="1" parent="1" style="strokeColor=#AAB3C1;dashed=1;dashPattern=6 5;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1080" y="249" as="sourcePoint" />
+            <mxPoint x="1080" y="1770" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <UserObject id="crawler" label="Краулер · 5 воркеров" kind="participant">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;rounded=1;absoluteArcSize=1;arcSize=12;fillColor=#FFF0E5;strokeColor=#DDE2E9;fontStyle=1;fontSize=17;">
+            <mxGeometry x="1270" y="185" width="220" height="64" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="crawler-line" edge="1" parent="1" style="strokeColor=#AAB3C1;dashed=1;dashPattern=6 5;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1380" y="249" as="sourcePoint" />
+            <mxPoint x="1380" y="1770" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <UserObject id="sc" label="SoundCloud API" kind="participant">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;rounded=1;absoluteArcSize=1;arcSize=12;fillColor=#FFF0E5;strokeColor=#DDE2E9;fontStyle=1;fontSize=17;">
+            <mxGeometry x="1570" y="185" width="220" height="64" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="sc-line" edge="1" parent="1" style="strokeColor=#AAB3C1;dashed=1;dashPattern=6 5;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1680" y="249" as="sourcePoint" />
+            <mxPoint x="1680" y="1770" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <UserObject id="seq-start-11" label="" kind="fragment">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;fillColor=none;strokeColor=#9CA7B7;strokeWidth=1.5;">
+            <mxGeometry x="60" y="410" width="1790" height="180" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="seq-start-12" label="break">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;fillColor=#FFF0E5;strokeColor=#9CA7B7;fontStyle=1;fontSize=14;">
+            <mxGeometry x="60" y="410" width="72" height="30" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="seq-start-13" label="[параметры некорректны]">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;text;align=left;verticalAlign=middle;spacing=0;overflow=hidden;fontSize=14;fontColor=#697180;fontStyle=0;fillColor=none;strokeColor=none;">
+            <mxGeometry x="148" y="413" width="1686" height="28" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="seq-start-14" label="" kind="fragment">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;fillColor=none;strokeColor=#9CA7B7;strokeWidth=1.5;">
+            <mxGeometry x="60" y="910" width="1790" height="830" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="seq-start-15" label="opt">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;fillColor=#FFF0E5;strokeColor=#9CA7B7;fontStyle=1;fontSize=14;">
+            <mxGeometry x="60" y="910" width="72" height="30" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="seq-start-16" label="[пользователь запускает созданное задание]">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;text;align=left;verticalAlign=middle;spacing=0;overflow=hidden;fontSize=14;fontColor=#697180;fontStyle=0;fillColor=none;strokeColor=none;">
+            <mxGeometry x="148" y="913" width="1686" height="28" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="seq-start-17" label="" kind="fragment">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;fillColor=none;strokeColor=#9CA7B7;strokeWidth=1.5;">
+            <mxGeometry x="1010" y="1350" width="810" height="95" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="seq-start-18" label="ref" link="data:page/id,seq-track">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;fillColor=#FFF0E5;strokeColor=#9CA7B7;fontStyle=1;fontSize=14;">
+            <mxGeometry x="1010" y="1350" width="72" height="30" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="seq-start-19" label="Обработка треков">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;text;align=left;verticalAlign=middle;spacing=0;overflow=hidden;fontSize=14;fontColor=#697180;fontStyle=0;fillColor=none;strokeColor=none;">
+            <mxGeometry x="1098" y="1353" width="706" height="28" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="seq-start-20" label="" kind="fragment">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;fillColor=none;strokeColor=#9CA7B7;strokeWidth=1.5;">
+            <mxGeometry x="1260" y="1620" width="560" height="70" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="seq-start-21" label="ref" link="data:page/id,seq-results">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;fillColor=#FFF0E5;strokeColor=#9CA7B7;fontStyle=1;fontSize=14;">
+            <mxGeometry x="1260" y="1620" width="72" height="30" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="seq-start-22" label="Доставка событий в ClickHouse">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;text;align=left;verticalAlign=middle;spacing=0;overflow=hidden;fontSize=14;fontColor=#697180;fontStyle=0;fillColor=none;strokeColor=none;">
+            <mxGeometry x="1348" y="1623" width="456" height="28" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="seq-start-23" label="">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;fillColor=#FFF0E5;strokeColor=#E65100;">
+            <mxGeometry x="774" y="380" width="12" height="475" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="seq-start-24" label="">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;fillColor=#FFF0E5;strokeColor=#E65100;">
+            <mxGeometry x="774" y="1010" width="12" height="270" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="seq-start-25" label="">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;fillColor=#FFF0E5;strokeColor=#E65100;">
+            <mxGeometry x="1074" y="650" width="12" height="75" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="seq-start-26" label="">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;fillColor=#FFF0E5;strokeColor=#E65100;">
+            <mxGeometry x="1074" y="1070" width="12" height="75" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="seq-start-27" label="">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;fillColor=#FFF0E5;strokeColor=#E65100;">
+            <mxGeometry x="1074" y="1500" width="12" height="75" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="m-seq-start-28" value="Задать теги и лимит" edge="1" parent="1" style="html=0;fontFamily=Arial;fontSize=14;fontColor=#20242D;labelBackgroundColor=#F6F7F9;strokeColor=#606B7B;strokeWidth=1.5;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="180" y="320" as="sourcePoint" />
+            <mxPoint x="480" y="320" as="targetPoint" />
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m-seq-start-29" value="Создать задание" edge="1" parent="1" style="html=0;fontFamily=Arial;fontSize=14;fontColor=#20242D;labelBackgroundColor=#F6F7F9;strokeColor=#606B7B;strokeWidth=1.5;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="480" y="380" as="sourcePoint" />
+            <mxPoint x="780" y="380" as="targetPoint" />
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m-seq-start-30" value="Ошибки полей" edge="1" parent="1" style="html=0;fontFamily=Arial;fontSize=14;fontColor=#20242D;labelBackgroundColor=#F6F7F9;strokeColor=#606B7B;strokeWidth=1.5;dashed=1;endArrow=open;endFill=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="780" y="470" as="sourcePoint" />
+            <mxPoint x="480" y="470" as="targetPoint" />
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m-seq-start-31" value="Показать подсказки" edge="1" parent="1" style="html=0;fontFamily=Arial;fontSize=14;fontColor=#20242D;labelBackgroundColor=#F6F7F9;strokeColor=#606B7B;strokeWidth=1.5;dashed=1;endArrow=open;endFill=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="480" y="530" as="sourcePoint" />
+            <mxPoint x="180" y="530" as="targetPoint" />
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m-seq-start-32" value="Создать jobs, tags, job_tags одной транзакцией" edge="1" parent="1" style="html=0;fontFamily=Arial;fontSize=14;fontColor=#20242D;labelBackgroundColor=#F6F7F9;strokeColor=#606B7B;strokeWidth=1.5;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="780" y="650" as="sourcePoint" />
+            <mxPoint x="1080" y="650" as="targetPoint" />
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m-seq-start-33" value="job_id" edge="1" parent="1" style="html=0;fontFamily=Arial;fontSize=14;fontColor=#20242D;labelBackgroundColor=#F6F7F9;strokeColor=#606B7B;strokeWidth=1.5;dashed=1;endArrow=open;endFill=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1080" y="720" as="sourcePoint" />
+            <mxPoint x="780" y="720" as="targetPoint" />
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m-seq-start-34" value="Задание создано" edge="1" parent="1" style="html=0;fontFamily=Arial;fontSize=14;fontColor=#20242D;labelBackgroundColor=#F6F7F9;strokeColor=#606B7B;strokeWidth=1.5;dashed=1;endArrow=open;endFill=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="780" y="780" as="sourcePoint" />
+            <mxPoint x="480" y="780" as="targetPoint" />
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m-seq-start-35" value="Показать в истории" edge="1" parent="1" style="html=0;fontFamily=Arial;fontSize=14;fontColor=#20242D;labelBackgroundColor=#F6F7F9;strokeColor=#606B7B;strokeWidth=1.5;dashed=1;endArrow=open;endFill=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="480" y="840" as="sourcePoint" />
+            <mxPoint x="180" y="840" as="targetPoint" />
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m-seq-start-36" value="Запустить поиск" edge="1" parent="1" style="html=0;fontFamily=Arial;fontSize=14;fontColor=#20242D;labelBackgroundColor=#F6F7F9;strokeColor=#606B7B;strokeWidth=1.5;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="180" y="970" as="sourcePoint" />
+            <mxPoint x="480" y="970" as="targetPoint" />
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m-seq-start-37" value="Запуск(job_id)" edge="1" parent="1" style="html=0;fontFamily=Arial;fontSize=14;fontColor=#20242D;labelBackgroundColor=#F6F7F9;strokeColor=#606B7B;strokeWidth=1.5;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="480" y="1020" as="sourcePoint" />
+            <mxPoint x="780" y="1020" as="targetPoint" />
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m-seq-start-38" value="created → running; started_at" edge="1" parent="1" style="html=0;fontFamily=Arial;fontSize=14;fontColor=#20242D;labelBackgroundColor=#F6F7F9;strokeColor=#606B7B;strokeWidth=1.5;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="780" y="1080" as="sourcePoint" />
+            <mxPoint x="1080" y="1080" as="targetPoint" />
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m-seq-start-39" value="Статус обновлён" edge="1" parent="1" style="html=0;fontFamily=Arial;fontSize=14;fontColor=#20242D;labelBackgroundColor=#F6F7F9;strokeColor=#606B7B;strokeWidth=1.5;dashed=1;endArrow=open;endFill=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1080" y="1140" as="sourcePoint" />
+            <mxPoint x="780" y="1140" as="targetPoint" />
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m-seq-start-40" value="Запустить пул воркеров" edge="1" parent="1" style="html=0;fontFamily=Arial;fontSize=14;fontColor=#20242D;labelBackgroundColor=#F6F7F9;strokeColor=#606B7B;strokeWidth=1.5;endArrow=open;endFill=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="780" y="1200" as="sourcePoint" />
+            <mxPoint x="1380" y="1200" as="targetPoint" />
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m-seq-start-41" value="Принято · статус «Выполняется»" edge="1" parent="1" style="html=0;fontFamily=Arial;fontSize=14;fontColor=#20242D;labelBackgroundColor=#F6F7F9;strokeColor=#606B7B;strokeWidth=1.5;dashed=1;endArrow=open;endFill=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="780" y="1260" as="sourcePoint" />
+            <mxPoint x="480" y="1260" as="targetPoint" />
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m-seq-start-42" value="running → completed; finished_at; причина" edge="1" parent="1" style="html=0;fontFamily=Arial;fontSize=14;fontColor=#20242D;labelBackgroundColor=#F6F7F9;strokeColor=#606B7B;strokeWidth=1.5;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1380" y="1510" as="sourcePoint" />
+            <mxPoint x="1080" y="1510" as="targetPoint" />
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m-seq-start-43" value="Завершение сохранено" edge="1" parent="1" style="html=0;fontFamily=Arial;fontSize=14;fontColor=#20242D;labelBackgroundColor=#F6F7F9;strokeColor=#606B7B;strokeWidth=1.5;dashed=1;endArrow=open;endFill=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1080" y="1570" as="sourcePoint" />
+            <mxPoint x="1380" y="1570" as="targetPoint" />
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="seq-track" name="Sequence · обработка трека">
+    <mxGraphModel dx="2100" dy="2000" grid="0" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2100" pageHeight="2000" background="#F6F7F9" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <UserObject id="seq-track-1" label="">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;fillColor=#F6F7F9;strokeColor=#F6F7F9;">
+            <mxGeometry x="0" y="0" width="2100" height="2000" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="seq-track-2" label="SoundScout / Sequence · обработка трека">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;text;align=left;verticalAlign=middle;spacing=0;overflow=hidden;fontSize=30;fontColor=#20242D;fontStyle=1;fillColor=none;strokeColor=none;">
+            <mxGeometry x="56" y="30" width="1988" height="48" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="seq-track-3" label="Один из пяти воркеров · запросы учитывают ограничения частоты SoundCloud">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;text;align=left;verticalAlign=middle;spacing=0;overflow=hidden;fontSize=15;fontColor=#697180;fontStyle=0;fillColor=none;strokeColor=none;">
+            <mxGeometry x="56" y="90" width="1988" height="30" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="seq-track-4" label="SoundScout • Лабораторная №4">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;text;align=left;verticalAlign=middle;spacing=0;overflow=hidden;fontSize=12;fontColor=#697180;fontStyle=0;fillColor=none;strokeColor=none;">
+            <mxGeometry x="56" y="1952" width="1988" height="24" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="crawler" label="Краулер · воркер" kind="participant">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;rounded=1;absoluteArcSize=1;arcSize=12;fillColor=#FFF0E5;strokeColor=#DDE2E9;fontStyle=1;fontSize=17;">
+            <mxGeometry x="190" y="185" width="220" height="64" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="crawler-line" edge="1" parent="1" style="strokeColor=#AAB3C1;dashed=1;dashPattern=6 5;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="300" y="249" as="sourcePoint" />
+            <mxPoint x="300" y="1920" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <UserObject id="sc" label="SoundCloud API" kind="participant">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;rounded=1;absoluteArcSize=1;arcSize=12;fillColor=#FFF0E5;strokeColor=#DDE2E9;fontStyle=1;fontSize=17;">
+            <mxGeometry x="670" y="185" width="220" height="64" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="sc-line" edge="1" parent="1" style="strokeColor=#AAB3C1;dashed=1;dashPattern=6 5;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="780" y="249" as="sourcePoint" />
+            <mxPoint x="780" y="1920" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <UserObject id="pg" label="PostgreSQL" kind="participant">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;rounded=1;absoluteArcSize=1;arcSize=12;fillColor=#FFF0E5;strokeColor=#DDE2E9;fontStyle=1;fontSize=17;">
+            <mxGeometry x="1150" y="185" width="220" height="64" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="pg-line" edge="1" parent="1" style="strokeColor=#AAB3C1;dashed=1;dashPattern=6 5;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1260" y="249" as="sourcePoint" />
+            <mxPoint x="1260" y="1920" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <UserObject id="kafka" label="Kafka" kind="participant">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;rounded=1;absoluteArcSize=1;arcSize=12;fillColor=#FFF0E5;strokeColor=#DDE2E9;fontStyle=1;fontSize=17;">
+            <mxGeometry x="1630" y="185" width="220" height="64" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="kafka-line" edge="1" parent="1" style="strokeColor=#AAB3C1;dashed=1;dashPattern=6 5;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1740" y="249" as="sourcePoint" />
+            <mxPoint x="1740" y="1920" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <UserObject id="seq-track-9" label="" kind="fragment">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;fillColor=none;strokeColor=#9CA7B7;strokeWidth=1.5;">
+            <mxGeometry x="120" y="290" width="1840" height="1550" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="seq-track-10" label="loop">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;fillColor=#FFF0E5;strokeColor=#9CA7B7;fontStyle=1;fontSize=14;">
+            <mxGeometry x="120" y="290" width="72" height="30" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="seq-track-11" label="[есть кандидаты, статус running, лимит не достигнут]">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;text;align=left;verticalAlign=middle;spacing=0;overflow=hidden;fontSize=14;fontColor=#697180;fontStyle=0;fillColor=none;strokeColor=none;">
+            <mxGeometry x="208" y="293" width="1736" height="28" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="seq-track-12" label="" kind="fragment">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;fillColor=none;strokeColor=#9CA7B7;strokeWidth=1.5;">
+            <mxGeometry x="160" y="585" width="1760" height="800" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="seq-track-13" label="alt">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;fillColor=#FFF0E5;strokeColor=#9CA7B7;fontStyle=1;fontSize=14;">
+            <mxGeometry x="160" y="585" width="72" height="30" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="seq-track-14" label="[ошибка запроса трека]">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;text;align=left;verticalAlign=middle;spacing=0;overflow=hidden;fontSize=14;fontColor=#697180;fontStyle=0;fillColor=none;strokeColor=none;">
+            <mxGeometry x="248" y="588" width="1656" height="28" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="split-seq-track-15" edge="1" parent="1" style="strokeColor=#9CA7B7;dashed=1;dashPattern=6 4;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="160" y="775" as="sourcePoint" />
+            <mxPoint x="1920" y="775" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <UserObject id="seq-track-16" label="[метаданные получены]">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;text;align=left;verticalAlign=middle;spacing=0;overflow=hidden;fontSize=14;fontColor=#697180;fontStyle=0;fillColor=none;strokeColor=none;">
+            <mxGeometry x="176" y="783" width="1728" height="28" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="seq-track-17" label="" kind="fragment">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;fillColor=none;strokeColor=#9CA7B7;strokeWidth=1.5;">
+            <mxGeometry x="190" y="815" width="1690" height="480" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="seq-track-18" label="alt">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;fillColor=#FFF0E5;strokeColor=#9CA7B7;fontStyle=1;fontSize=14;">
+            <mxGeometry x="190" y="815" width="72" height="30" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="seq-track-19" label="[ни один тег не совпал]">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;text;align=left;verticalAlign=middle;spacing=0;overflow=hidden;fontSize=14;fontColor=#697180;fontStyle=0;fillColor=none;strokeColor=none;">
+            <mxGeometry x="278" y="818" width="1586" height="28" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="split-seq-track-20" edge="1" parent="1" style="strokeColor=#9CA7B7;dashed=1;dashPattern=6 4;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="975" as="sourcePoint" />
+            <mxPoint x="1880" y="975" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <UserObject id="seq-track-21" label="[совпал хотя бы один тег без учёта регистра]">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;text;align=left;verticalAlign=middle;spacing=0;overflow=hidden;fontSize=14;fontColor=#697180;fontStyle=0;fillColor=none;strokeColor=none;">
+            <mxGeometry x="206" y="983" width="1658" height="28" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="seq-track-22" label="" kind="fragment">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;fillColor=none;strokeColor=#9CA7B7;strokeWidth=1.5;">
+            <mxGeometry x="190" y="1570" width="1690" height="210" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="seq-track-23" label="opt">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;fillColor=#FFF0E5;strokeColor=#9CA7B7;fontStyle=1;fontSize=14;">
+            <mxGeometry x="190" y="1570" width="72" height="30" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="seq-track-24" label="[итог принят]">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;text;align=left;verticalAlign=middle;spacing=0;overflow=hidden;fontSize=14;fontColor=#697180;fontStyle=0;fillColor=none;strokeColor=none;">
+            <mxGeometry x="278" y="1573" width="1586" height="28" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="seq-track-25" label="">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;fillColor=#FFF0E5;strokeColor=#E65100;">
+            <mxGeometry x="774" y="480" width="12" height="65" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="seq-track-26" label="">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;fillColor=#FFF0E5;strokeColor=#E65100;">
+            <mxGeometry x="774" y="1030" width="12" height="65" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="seq-track-27" label="">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;fillColor=#FFF0E5;strokeColor=#E65100;">
+            <mxGeometry x="1254" y="1450" width="12" height="80" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="m-seq-track-28" value="Проверить статус и доступный лимит" edge="1" parent="1" style="html=0;fontFamily=Arial;fontSize=14;fontColor=#20242D;labelBackgroundColor=#F6F7F9;strokeColor=#606B7B;strokeWidth=1.5;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="300" y="360" as="sourcePoint" />
+            <mxPoint x="1260" y="360" as="targetPoint" />
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m-seq-track-29" value="running · лимит доступен" edge="1" parent="1" style="html=0;fontFamily=Arial;fontSize=14;fontColor=#20242D;labelBackgroundColor=#F6F7F9;strokeColor=#606B7B;strokeWidth=1.5;dashed=1;endArrow=open;endFill=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1260" y="420" as="sourcePoint" />
+            <mxPoint x="300" y="420" as="targetPoint" />
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m-seq-track-30" value="Получить метаданные · тайм-аут 10 с" edge="1" parent="1" style="html=0;fontFamily=Arial;fontSize=14;fontColor=#20242D;labelBackgroundColor=#F6F7F9;strokeColor=#606B7B;strokeWidth=1.5;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="300" y="480" as="sourcePoint" />
+            <mxPoint x="780" y="480" as="targetPoint" />
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m-seq-track-31" value="Метаданные либо ошибка" edge="1" parent="1" style="html=0;fontFamily=Arial;fontSize=14;fontColor=#20242D;labelBackgroundColor=#F6F7F9;strokeColor=#606B7B;strokeWidth=1.5;dashed=1;endArrow=open;endFill=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="780" y="540" as="sourcePoint" />
+            <mxPoint x="300" y="540" as="targetPoint" />
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m-seq-track-32" value="Подготовить outcome = failed" edge="1" parent="1" style="html=0;fontFamily=Arial;fontSize=14;fontColor=#20242D;labelBackgroundColor=#F6F7F9;strokeColor=#606B7B;strokeWidth=1.5;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="300" y="660" as="sourcePoint" />
+            <mxPoint x="300" y="692" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="360" y="660" />
+              <mxPoint x="360" y="692" />
+            </Array>
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m-seq-track-33" value="Подготовить outcome = no_match" edge="1" parent="1" style="html=0;fontFamily=Arial;fontSize=14;fontColor=#20242D;labelBackgroundColor=#F6F7F9;strokeColor=#606B7B;strokeWidth=1.5;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="300" y="910" as="sourcePoint" />
+            <mxPoint x="300" y="942" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="360" y="910" />
+              <mxPoint x="360" y="942" />
+            </Array>
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m-seq-track-34" value="Получить профиль и публичные ссылки · до 10 с" edge="1" parent="1" style="html=0;fontFamily=Arial;fontSize=14;fontColor=#20242D;labelBackgroundColor=#F6F7F9;strokeColor=#606B7B;strokeWidth=1.5;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="300" y="1030" as="sourcePoint" />
+            <mxPoint x="780" y="1030" as="targetPoint" />
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m-seq-track-35" value="Профиль либо ошибка" edge="1" parent="1" style="html=0;fontFamily=Arial;fontSize=14;fontColor=#20242D;labelBackgroundColor=#F6F7F9;strokeColor=#606B7B;strokeWidth=1.5;dashed=1;endArrow=open;endFill=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="780" y="1090" as="sourcePoint" />
+            <mxPoint x="300" y="1090" as="targetPoint" />
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m-seq-track-36" value="matched · контакт при наличии" edge="1" parent="1" style="html=0;fontFamily=Arial;fontSize=14;fontColor=#20242D;labelBackgroundColor=#F6F7F9;strokeColor=#606B7B;strokeWidth=1.5;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="300" y="1160" as="sourcePoint" />
+            <mxPoint x="300" y="1192" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="360" y="1160" />
+              <mxPoint x="360" y="1192" />
+            </Array>
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m-seq-track-37" value="Проверить running / лимит, сохранить итог и каталог одной транзакцией" edge="1" parent="1" style="html=0;fontFamily=Arial;fontSize=14;fontColor=#20242D;labelBackgroundColor=#F6F7F9;strokeColor=#606B7B;strokeWidth=1.5;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="300" y="1460" as="sourcePoint" />
+            <mxPoint x="1260" y="1460" as="targetPoint" />
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m-seq-track-38" value="Итог принят либо остановка" edge="1" parent="1" style="html=0;fontFamily=Arial;fontSize=14;fontColor=#20242D;labelBackgroundColor=#F6F7F9;strokeColor=#606B7B;strokeWidth=1.5;dashed=1;endArrow=open;endFill=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1260" y="1520" as="sourcePoint" />
+            <mxPoint x="300" y="1520" as="targetPoint" />
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m-seq-track-39" value="События обработки и запросов · JSONEachRow" edge="1" parent="1" style="html=0;fontFamily=Arial;fontSize=14;fontColor=#20242D;labelBackgroundColor=#F6F7F9;strokeColor=#606B7B;strokeWidth=1.5;endArrow=open;endFill=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="300" y="1640" as="sourcePoint" />
+            <mxPoint x="1740" y="1640" as="targetPoint" />
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m-seq-track-40" value="Подтверждение брокера" edge="1" parent="1" style="html=0;fontFamily=Arial;fontSize=14;fontColor=#20242D;labelBackgroundColor=#F6F7F9;strokeColor=#606B7B;strokeWidth=1.5;dashed=1;endArrow=open;endFill=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1740" y="1710" as="sourcePoint" />
+            <mxPoint x="300" y="1710" as="targetPoint" />
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="seq-cancel" name="Sequence · отмена">
+    <mxGraphModel dx="1740" dy="1540" grid="0" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1740" pageHeight="1540" background="#F6F7F9" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <UserObject id="seq-cancel-1" label="">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;fillColor=#F6F7F9;strokeColor=#F6F7F9;">
+            <mxGeometry x="0" y="0" width="1740" height="1540" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="seq-cancel-2" label="SoundScout / Sequence · отмена задания">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;text;align=left;verticalAlign=middle;spacing=0;overflow=hidden;fontSize=30;fontColor=#20242D;fontStyle=1;fillColor=none;strokeColor=none;">
+            <mxGeometry x="56" y="30" width="1628" height="48" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="seq-cancel-3" label="Отмена созданного или выполняемого задания и разрешение гонки с завершением">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;text;align=left;verticalAlign=middle;spacing=0;overflow=hidden;fontSize=15;fontColor=#697180;fontStyle=0;fillColor=none;strokeColor=none;">
+            <mxGeometry x="56" y="90" width="1628" height="30" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="seq-cancel-4" label="SoundScout • Лабораторная №4">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;text;align=left;verticalAlign=middle;spacing=0;overflow=hidden;fontSize=12;fontColor=#697180;fontStyle=0;fillColor=none;strokeColor=none;">
+            <mxGeometry x="56" y="1492" width="1628" height="24" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="user" label="Пользователь" kind="participant">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;rounded=1;absoluteArcSize=1;arcSize=12;fillColor=#FFF0E5;strokeColor=#DDE2E9;fontStyle=1;fontSize=17;">
+            <mxGeometry x="70" y="185" width="220" height="64" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="user-line" edge="1" parent="1" style="strokeColor=#AAB3C1;dashed=1;dashPattern=6 5;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="180" y="249" as="sourcePoint" />
+            <mxPoint x="180" y="1460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <UserObject id="ui" label="Веб-интерфейс" kind="participant">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;rounded=1;absoluteArcSize=1;arcSize=12;fillColor=#FFF0E5;strokeColor=#DDE2E9;fontStyle=1;fontSize=17;">
+            <mxGeometry x="360" y="185" width="220" height="64" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="ui-line" edge="1" parent="1" style="strokeColor=#AAB3C1;dashed=1;dashPattern=6 5;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="470" y="249" as="sourcePoint" />
+            <mxPoint x="470" y="1460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <UserObject id="api" label="Go REST API" kind="participant">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;rounded=1;absoluteArcSize=1;arcSize=12;fillColor=#FFF0E5;strokeColor=#DDE2E9;fontStyle=1;fontSize=17;">
+            <mxGeometry x="650" y="185" width="220" height="64" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="api-line" edge="1" parent="1" style="strokeColor=#AAB3C1;dashed=1;dashPattern=6 5;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="760" y="249" as="sourcePoint" />
+            <mxPoint x="760" y="1460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <UserObject id="pg" label="PostgreSQL" kind="participant">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;rounded=1;absoluteArcSize=1;arcSize=12;fillColor=#FFF0E5;strokeColor=#DDE2E9;fontStyle=1;fontSize=17;">
+            <mxGeometry x="940" y="185" width="220" height="64" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="pg-line" edge="1" parent="1" style="strokeColor=#AAB3C1;dashed=1;dashPattern=6 5;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1050" y="249" as="sourcePoint" />
+            <mxPoint x="1050" y="1460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <UserObject id="crawler" label="Краулер" kind="participant">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;rounded=1;absoluteArcSize=1;arcSize=12;fillColor=#FFF0E5;strokeColor=#DDE2E9;fontStyle=1;fontSize=17;">
+            <mxGeometry x="1280" y="185" width="220" height="64" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="crawler-line" edge="1" parent="1" style="strokeColor=#AAB3C1;dashed=1;dashPattern=6 5;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1390" y="249" as="sourcePoint" />
+            <mxPoint x="1390" y="1460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <UserObject id="seq-cancel-10" label="" kind="fragment">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;fillColor=none;strokeColor=#9CA7B7;strokeWidth=1.5;">
+            <mxGeometry x="60" y="540" width="1600" height="870" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="seq-cancel-11" label="alt">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;fillColor=#FFF0E5;strokeColor=#9CA7B7;fontStyle=1;fontSize=14;">
+            <mxGeometry x="60" y="540" width="72" height="30" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="seq-cancel-12" label="[status = created или running]">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;text;align=left;verticalAlign=middle;spacing=0;overflow=hidden;fontSize=14;fontColor=#697180;fontStyle=0;fillColor=none;strokeColor=none;">
+            <mxGeometry x="148" y="543" width="1496" height="28" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="split-seq-cancel-13" edge="1" parent="1" style="strokeColor=#9CA7B7;dashed=1;dashPattern=6 4;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="60" y="1120" as="sourcePoint" />
+            <mxPoint x="1660" y="1120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <UserObject id="seq-cancel-14" label="[задание уже в терминальном состоянии]">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;text;align=left;verticalAlign=middle;spacing=0;overflow=hidden;fontSize=14;fontColor=#697180;fontStyle=0;fillColor=none;strokeColor=none;">
+            <mxGeometry x="76" y="1128" width="1568" height="28" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="seq-cancel-15" label="">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;fillColor=#FFF0E5;strokeColor=#E65100;">
+            <mxGeometry x="754" y="380" width="12" height="1010" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="seq-cancel-16" label="">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;fillColor=#FFF0E5;strokeColor=#E65100;">
+            <mxGeometry x="1044" y="440" width="12" height="290" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="seq-cancel-17" label="">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;fillColor=#FFF0E5;strokeColor=#E65100;">
+            <mxGeometry x="1044" y="1190" width="12" height="65" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="m-seq-cancel-18" value="Отменить задание" edge="1" parent="1" style="html=0;fontFamily=Arial;fontSize=14;fontColor=#20242D;labelBackgroundColor=#F6F7F9;strokeColor=#606B7B;strokeWidth=1.5;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="180" y="320" as="sourcePoint" />
+            <mxPoint x="470" y="320" as="targetPoint" />
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m-seq-cancel-19" value="Отмена(job_id)" edge="1" parent="1" style="html=0;fontFamily=Arial;fontSize=14;fontColor=#20242D;labelBackgroundColor=#F6F7F9;strokeColor=#606B7B;strokeWidth=1.5;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="470" y="380" as="sourcePoint" />
+            <mxPoint x="760" y="380" as="targetPoint" />
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m-seq-cancel-20" value="BEGIN · SELECT jobs FOR UPDATE" edge="1" parent="1" style="html=0;fontFamily=Arial;fontSize=14;fontColor=#20242D;labelBackgroundColor=#F6F7F9;strokeColor=#606B7B;strokeWidth=1.5;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="760" y="440" as="sourcePoint" />
+            <mxPoint x="1050" y="440" as="targetPoint" />
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m-seq-cancel-21" value="Текущий статус" edge="1" parent="1" style="html=0;fontFamily=Arial;fontSize=14;fontColor=#20242D;labelBackgroundColor=#F6F7F9;strokeColor=#606B7B;strokeWidth=1.5;dashed=1;endArrow=open;endFill=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1050" y="500" as="sourcePoint" />
+            <mxPoint x="760" y="500" as="targetPoint" />
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m-seq-cancel-22" value="status = cancelled; finished_at; COMMIT" edge="1" parent="1" style="html=0;fontFamily=Arial;fontSize=14;fontColor=#20242D;labelBackgroundColor=#F6F7F9;strokeColor=#606B7B;strokeWidth=1.5;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="760" y="640" as="sourcePoint" />
+            <mxPoint x="1050" y="640" as="targetPoint" />
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m-seq-cancel-23" value="Отмена сохранена" edge="1" parent="1" style="html=0;fontFamily=Arial;fontSize=14;fontColor=#20242D;labelBackgroundColor=#F6F7F9;strokeColor=#606B7B;strokeWidth=1.5;dashed=1;endArrow=open;endFill=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1050" y="700" as="sourcePoint" />
+            <mxPoint x="760" y="700" as="targetPoint" />
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m-seq-cancel-24" value="Сигнал отмены(job_id)" edge="1" parent="1" style="html=0;fontFamily=Arial;fontSize=14;fontColor=#20242D;labelBackgroundColor=#F6F7F9;strokeColor=#606B7B;strokeWidth=1.5;endArrow=open;endFill=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="760" y="760" as="sourcePoint" />
+            <mxPoint x="1390" y="760" as="targetPoint" />
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m-seq-cancel-25" value="Статус «Отменено»" edge="1" parent="1" style="html=0;fontFamily=Arial;fontSize=14;fontColor=#20242D;labelBackgroundColor=#F6F7F9;strokeColor=#606B7B;strokeWidth=1.5;dashed=1;endArrow=open;endFill=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="760" y="820" as="sourcePoint" />
+            <mxPoint x="470" y="820" as="targetPoint" />
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m-seq-cancel-26" value="Обновить историю" edge="1" parent="1" style="html=0;fontFamily=Arial;fontSize=14;fontColor=#20242D;labelBackgroundColor=#F6F7F9;strokeColor=#606B7B;strokeWidth=1.5;dashed=1;endArrow=open;endFill=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="470" y="880" as="sourcePoint" />
+            <mxPoint x="180" y="880" as="targetPoint" />
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m-seq-cancel-27" value="Прекратить запросы и новые операции" edge="1" parent="1" style="html=0;fontFamily=Arial;fontSize=14;fontColor=#20242D;labelBackgroundColor=#F6F7F9;strokeColor=#606B7B;strokeWidth=1.5;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1390" y="940" as="sourcePoint" />
+            <mxPoint x="1390" y="972" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1450" y="940" />
+              <mxPoint x="1450" y="972" />
+            </Array>
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m-seq-cancel-28" value="Проверить статус перед записью итога" edge="1" parent="1" style="html=0;fontFamily=Arial;fontSize=14;fontColor=#20242D;labelBackgroundColor=#F6F7F9;strokeColor=#606B7B;strokeWidth=1.5;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1390" y="1010" as="sourcePoint" />
+            <mxPoint x="1050" y="1010" as="targetPoint" />
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m-seq-cancel-29" value="cancelled · запись отклонена" edge="1" parent="1" style="html=0;fontFamily=Arial;fontSize=14;fontColor=#20242D;labelBackgroundColor=#F6F7F9;strokeColor=#606B7B;strokeWidth=1.5;dashed=1;endArrow=open;endFill=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1050" y="1070" as="sourcePoint" />
+            <mxPoint x="1390" y="1070" as="targetPoint" />
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m-seq-cancel-30" value="COMMIT без изменения статуса" edge="1" parent="1" style="html=0;fontFamily=Arial;fontSize=14;fontColor=#20242D;labelBackgroundColor=#F6F7F9;strokeColor=#606B7B;strokeWidth=1.5;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="760" y="1200" as="sourcePoint" />
+            <mxPoint x="1050" y="1200" as="targetPoint" />
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m-seq-cancel-31" value="Текущее состояние" edge="1" parent="1" style="html=0;fontFamily=Arial;fontSize=14;fontColor=#20242D;labelBackgroundColor=#F6F7F9;strokeColor=#606B7B;strokeWidth=1.5;dashed=1;endArrow=open;endFill=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1050" y="1260" as="sourcePoint" />
+            <mxPoint x="760" y="1260" as="targetPoint" />
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m-seq-cancel-32" value="Текущее терминальное состояние" edge="1" parent="1" style="html=0;fontFamily=Arial;fontSize=14;fontColor=#20242D;labelBackgroundColor=#F6F7F9;strokeColor=#606B7B;strokeWidth=1.5;dashed=1;endArrow=open;endFill=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="760" y="1320" as="sourcePoint" />
+            <mxPoint x="470" y="1320" as="targetPoint" />
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m-seq-cancel-33" value="Показать актуальный статус" edge="1" parent="1" style="html=0;fontFamily=Arial;fontSize=14;fontColor=#20242D;labelBackgroundColor=#F6F7F9;strokeColor=#606B7B;strokeWidth=1.5;dashed=1;endArrow=open;endFill=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="470" y="1380" as="sourcePoint" />
+            <mxPoint x="180" y="1380" as="targetPoint" />
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="seq-results" name="Sequence · результаты и Kafka">
+    <mxGraphModel dx="2020" dy="1790" grid="0" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2020" pageHeight="1790" background="#F6F7F9" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <UserObject id="seq-results-1" label="">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;fillColor=#F6F7F9;strokeColor=#F6F7F9;">
+            <mxGeometry x="0" y="0" width="2020" height="1790" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="seq-results-2" label="SoundScout / Sequence · результаты и аналитика">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;text;align=left;verticalAlign=middle;spacing=0;overflow=hidden;fontSize=30;fontColor=#20242D;fontStyle=1;fillColor=none;strokeColor=none;">
+            <mxGeometry x="56" y="30" width="1908" height="48" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="seq-results-3" label="Параллельная доставка событий и чтение сохранённых результатов через интерфейс">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;text;align=left;verticalAlign=middle;spacing=0;overflow=hidden;fontSize=15;fontColor=#697180;fontStyle=0;fillColor=none;strokeColor=none;">
+            <mxGeometry x="56" y="90" width="1908" height="30" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="seq-results-4" label="SoundScout • Лабораторная №4">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;text;align=left;verticalAlign=middle;spacing=0;overflow=hidden;fontSize=12;fontColor=#697180;fontStyle=0;fillColor=none;strokeColor=none;">
+            <mxGeometry x="56" y="1742" width="1908" height="24" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="user" label="Пользователь" kind="participant">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;rounded=1;absoluteArcSize=1;arcSize=12;fillColor=#FFF0E5;strokeColor=#DDE2E9;fontStyle=1;fontSize=17;">
+            <mxGeometry x="50" y="185" width="220" height="64" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="user-line" edge="1" parent="1" style="strokeColor=#AAB3C1;dashed=1;dashPattern=6 5;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="160" y="249" as="sourcePoint" />
+            <mxPoint x="160" y="1710" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <UserObject id="ui" label="Веб-интерфейс" kind="participant">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;rounded=1;absoluteArcSize=1;arcSize=12;fillColor=#FFF0E5;strokeColor=#DDE2E9;fontStyle=1;fontSize=17;">
+            <mxGeometry x="320" y="185" width="220" height="64" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="ui-line" edge="1" parent="1" style="strokeColor=#AAB3C1;dashed=1;dashPattern=6 5;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="430" y="249" as="sourcePoint" />
+            <mxPoint x="430" y="1710" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <UserObject id="api" label="Go REST API" kind="participant">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;rounded=1;absoluteArcSize=1;arcSize=12;fillColor=#FFF0E5;strokeColor=#DDE2E9;fontStyle=1;fontSize=17;">
+            <mxGeometry x="590" y="185" width="220" height="64" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="api-line" edge="1" parent="1" style="strokeColor=#AAB3C1;dashed=1;dashPattern=6 5;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="700" y="249" as="sourcePoint" />
+            <mxPoint x="700" y="1710" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <UserObject id="pg" label="PostgreSQL" kind="participant">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;rounded=1;absoluteArcSize=1;arcSize=12;fillColor=#FFF0E5;strokeColor=#DDE2E9;fontStyle=1;fontSize=17;">
+            <mxGeometry x="860" y="185" width="220" height="64" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="pg-line" edge="1" parent="1" style="strokeColor=#AAB3C1;dashed=1;dashPattern=6 5;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="970" y="249" as="sourcePoint" />
+            <mxPoint x="970" y="1710" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <UserObject id="crawler" label="Go · краулер" kind="participant">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;rounded=1;absoluteArcSize=1;arcSize=12;fillColor=#FFF0E5;strokeColor=#DDE2E9;fontStyle=1;fontSize=17;">
+            <mxGeometry x="1130" y="185" width="220" height="64" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="crawler-line" edge="1" parent="1" style="strokeColor=#AAB3C1;dashed=1;dashPattern=6 5;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1240" y="249" as="sourcePoint" />
+            <mxPoint x="1240" y="1710" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <UserObject id="kafka" label="Kafka" kind="participant">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;rounded=1;absoluteArcSize=1;arcSize=12;fillColor=#FFF0E5;strokeColor=#DDE2E9;fontStyle=1;fontSize=17;">
+            <mxGeometry x="1400" y="185" width="220" height="64" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="kafka-line" edge="1" parent="1" style="strokeColor=#AAB3C1;dashed=1;dashPattern=6 5;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1510" y="249" as="sourcePoint" />
+            <mxPoint x="1510" y="1710" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <UserObject id="ch" label="ClickHouse" kind="participant">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;rounded=1;absoluteArcSize=1;arcSize=12;fillColor=#FFF0E5;strokeColor=#DDE2E9;fontStyle=1;fontSize=17;">
+            <mxGeometry x="1670" y="185" width="220" height="64" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="ch-line" edge="1" parent="1" style="strokeColor=#AAB3C1;dashed=1;dashPattern=6 5;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1780" y="249" as="sourcePoint" />
+            <mxPoint x="1780" y="1710" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <UserObject id="seq-results-12" label="" kind="fragment">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;fillColor=none;strokeColor=#9CA7B7;strokeWidth=1.5;">
+            <mxGeometry x="48" y="285" width="1910" height="1370" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="seq-results-13" label="par">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;fillColor=#FFF0E5;strokeColor=#9CA7B7;fontStyle=1;fontSize=14;">
+            <mxGeometry x="48" y="285" width="72" height="30" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="seq-results-14" label="[доставка событий]">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;text;align=left;verticalAlign=middle;spacing=0;overflow=hidden;fontSize=14;fontColor=#697180;fontStyle=0;fillColor=none;strokeColor=none;">
+            <mxGeometry x="136" y="288" width="1806" height="28" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="split-seq-results-15" edge="1" parent="1" style="strokeColor=#9CA7B7;dashed=1;dashPattern=6 4;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="48" y="860" as="sourcePoint" />
+            <mxPoint x="1958" y="860" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <UserObject id="seq-results-16" label="[просмотр результатов]">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;text;align=left;verticalAlign=middle;spacing=0;overflow=hidden;fontSize=14;fontColor=#697180;fontStyle=0;fillColor=none;strokeColor=none;">
+            <mxGeometry x="64" y="868" width="1878" height="28" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="seq-results-17" label="" kind="fragment">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;fillColor=none;strokeColor=#9CA7B7;strokeWidth=1.5;">
+            <mxGeometry x="1150" y="315" width="750" height="160" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="seq-results-18" label="loop">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;fillColor=#FFF0E5;strokeColor=#9CA7B7;fontStyle=1;fontSize=14;">
+            <mxGeometry x="1150" y="315" width="72" height="30" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="seq-results-19" label="[до подтверждения · повтор с тем же event_id]">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;text;align=left;verticalAlign=middle;spacing=0;overflow=hidden;fontSize=14;fontColor=#697180;fontStyle=0;fillColor=none;strokeColor=none;">
+            <mxGeometry x="1238" y="318" width="646" height="28" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="seq-results-20" label="" kind="fragment">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;fillColor=none;strokeColor=#9CA7B7;strokeWidth=1.5;">
+            <mxGeometry x="640" y="1160" width="1250" height="265" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="seq-results-21" label="opt">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;fillColor=#FFF0E5;strokeColor=#9CA7B7;fontStyle=1;fontSize=14;">
+            <mxGeometry x="640" y="1160" width="72" height="30" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="seq-results-22" label="[открыта аналитика]">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;text;align=left;verticalAlign=middle;spacing=0;overflow=hidden;fontSize=14;fontColor=#697180;fontStyle=0;fillColor=none;strokeColor=none;">
+            <mxGeometry x="728" y="1163" width="1146" height="28" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="seq-results-23" label="">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;fillColor=#FFF0E5;strokeColor=#E65100;">
+            <mxGeometry x="1774" y="535" width="12" height="180" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="seq-results-24" label="">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;fillColor=#FFF0E5;strokeColor=#E65100;">
+            <mxGeometry x="694" y="1010" width="12" height="525" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="seq-results-25" label="">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;fillColor=#FFF0E5;strokeColor=#E65100;">
+            <mxGeometry x="964" y="1060" width="12" height="85" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="seq-results-26" label="">
+          <mxCell vertex="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontColor=#20242D;fontSize=15;fillColor=#FFF0E5;strokeColor=#E65100;">
+            <mxGeometry x="1774" y="1230" width="12" height="145" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="m-seq-results-27" value="Событие JSONEachRow · ключ job_id" edge="1" parent="1" style="html=0;fontFamily=Arial;fontSize=14;fontColor=#20242D;labelBackgroundColor=#F6F7F9;strokeColor=#606B7B;strokeWidth=1.5;endArrow=open;endFill=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1240" y="365" as="sourcePoint" />
+            <mxPoint x="1510" y="365" as="targetPoint" />
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m-seq-results-28" value="Подтверждение либо ошибка" edge="1" parent="1" style="html=0;fontFamily=Arial;fontSize=14;fontColor=#20242D;labelBackgroundColor=#F6F7F9;strokeColor=#606B7B;strokeWidth=1.5;dashed=1;endArrow=open;endFill=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1510" y="425" as="sourcePoint" />
+            <mxPoint x="1240" y="425" as="targetPoint" />
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m-seq-results-29" value="Читать soundscout.events · ENGINE = Kafka" edge="1" parent="1" style="html=0;fontFamily=Arial;fontSize=14;fontColor=#20242D;labelBackgroundColor=#F6F7F9;strokeColor=#606B7B;strokeWidth=1.5;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1780" y="540" as="sourcePoint" />
+            <mxPoint x="1510" y="540" as="targetPoint" />
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m-seq-results-30" value="Блок событий" edge="1" parent="1" style="html=0;fontFamily=Arial;fontSize=14;fontColor=#20242D;labelBackgroundColor=#F6F7F9;strokeColor=#606B7B;strokeWidth=1.5;dashed=1;endArrow=open;endFill=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1510" y="600" as="sourcePoint" />
+            <mxPoint x="1780" y="600" as="targetPoint" />
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m-seq-results-31" value="Materialized view → crawl_events" edge="1" parent="1" style="html=0;fontFamily=Arial;fontSize=14;fontColor=#20242D;labelBackgroundColor=#F6F7F9;strokeColor=#606B7B;strokeWidth=1.5;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1780" y="670" as="sourcePoint" />
+            <mxPoint x="1780" y="702" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1840" y="670" />
+              <mxPoint x="1840" y="702" />
+            </Array>
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m-seq-results-32" value="Открыть выбранный экран" edge="1" parent="1" style="html=0;fontFamily=Arial;fontSize=14;fontColor=#20242D;labelBackgroundColor=#F6F7F9;strokeColor=#606B7B;strokeWidth=1.5;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="160" y="950" as="sourcePoint" />
+            <mxPoint x="430" y="950" as="targetPoint" />
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m-seq-results-33" value="Данные(job_id, тег, наличие контакта)" edge="1" parent="1" style="html=0;fontFamily=Arial;fontSize=14;fontColor=#20242D;labelBackgroundColor=#F6F7F9;strokeColor=#606B7B;strokeWidth=1.5;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="430" y="1010" as="sourcePoint" />
+            <mxPoint x="700" y="1010" as="targetPoint" />
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m-seq-results-34" value="Выбрать сохранённые результаты с фильтрами" edge="1" parent="1" style="html=0;fontFamily=Arial;fontSize=14;fontColor=#20242D;labelBackgroundColor=#F6F7F9;strokeColor=#606B7B;strokeWidth=1.5;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="700" y="1070" as="sourcePoint" />
+            <mxPoint x="970" y="1070" as="targetPoint" />
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m-seq-results-35" value="Результаты, статусы и счётчики" edge="1" parent="1" style="html=0;fontFamily=Arial;fontSize=14;fontColor=#20242D;labelBackgroundColor=#F6F7F9;strokeColor=#606B7B;strokeWidth=1.5;dashed=1;endArrow=open;endFill=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="970" y="1130" as="sourcePoint" />
+            <mxPoint x="700" y="1130" as="targetPoint" />
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m-seq-results-36" value="Запросить события и ошибки задания" edge="1" parent="1" style="html=0;fontFamily=Arial;fontSize=14;fontColor=#20242D;labelBackgroundColor=#F6F7F9;strokeColor=#606B7B;strokeWidth=1.5;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="700" y="1230" as="sourcePoint" />
+            <mxPoint x="1780" y="1230" as="targetPoint" />
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m-seq-results-37" value="Уникальные event_id · агрегация" edge="1" parent="1" style="html=0;fontFamily=Arial;fontSize=14;fontColor=#20242D;labelBackgroundColor=#F6F7F9;strokeColor=#606B7B;strokeWidth=1.5;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1780" y="1290" as="sourcePoint" />
+            <mxPoint x="1780" y="1322" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1840" y="1290" />
+              <mxPoint x="1840" y="1322" />
+            </Array>
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m-seq-results-38" value="Время запросов и ошибки" edge="1" parent="1" style="html=0;fontFamily=Arial;fontSize=14;fontColor=#20242D;labelBackgroundColor=#F6F7F9;strokeColor=#606B7B;strokeWidth=1.5;dashed=1;endArrow=open;endFill=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1780" y="1370" as="sourcePoint" />
+            <mxPoint x="700" y="1370" as="targetPoint" />
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m-seq-results-39" value="Данные выбранного экрана" edge="1" parent="1" style="html=0;fontFamily=Arial;fontSize=14;fontColor=#20242D;labelBackgroundColor=#F6F7F9;strokeColor=#606B7B;strokeWidth=1.5;dashed=1;endArrow=open;endFill=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="700" y="1490" as="sourcePoint" />
+            <mxPoint x="430" y="1490" as="targetPoint" />
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m-seq-results-40" value="Показать результаты" edge="1" parent="1" style="html=0;fontFamily=Arial;fontSize=14;fontColor=#20242D;labelBackgroundColor=#F6F7F9;strokeColor=#606B7B;strokeWidth=1.5;dashed=1;endArrow=open;endFill=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="430" y="1550" as="sourcePoint" />
+            <mxPoint x="160" y="1550" as="targetPoint" />
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -391,118 +391,42 @@ func (mr *MocksoundCloudClientMockRecorder) Search(ctx, tag, cursor any) *gomock
 	return mr.mock.ctrl.RecordCallWithMethodType(mr.mock, "Search", reflect.TypeOf((*MocksoundCloudClient)(nil).Search), ctx, tag, cursor)
 }
 
-// MockgraphSoundCloudClient is a mock of graphSoundCloudClient interface.
-type MockgraphSoundCloudClient struct {
+// MocksearchRunner is a mock of searchRunner interface.
+type MocksearchRunner struct {
 	ctrl     *gomock.Controller
-	recorder *MockgraphSoundCloudClientMockRecorder
+	recorder *MocksearchRunnerMockRecorder
 	isgomock struct{}
 }
 
-// MockgraphSoundCloudClientMockRecorder is the mock recorder for MockgraphSoundCloudClient.
-type MockgraphSoundCloudClientMockRecorder struct {
-	mock *MockgraphSoundCloudClient
+// MocksearchRunnerMockRecorder is the mock recorder for MocksearchRunner.
+type MocksearchRunnerMockRecorder struct {
+	mock *MocksearchRunner
 }
 
-// NewMockgraphSoundCloudClient creates a new mock instance.
-func NewMockgraphSoundCloudClient(ctrl *gomock.Controller) *MockgraphSoundCloudClient {
-	mock := &MockgraphSoundCloudClient{ctrl: ctrl}
-	mock.recorder = &MockgraphSoundCloudClientMockRecorder{mock}
+// NewMocksearchRunner creates a new mock instance.
+func NewMocksearchRunner(ctrl *gomock.Controller) *MocksearchRunner {
+	mock := &MocksearchRunner{ctrl: ctrl}
+	mock.recorder = &MocksearchRunnerMockRecorder{mock}
 	return mock
 }
 
 // EXPECT returns an object that allows the caller to indicate expected use.
-func (m *MockgraphSoundCloudClient) EXPECT() *MockgraphSoundCloudClientMockRecorder {
+func (m *MocksearchRunner) EXPECT() *MocksearchRunnerMockRecorder {
 	return m.recorder
 }
 
-// ArtistTracks mocks base method.
-func (m *MockgraphSoundCloudClient) ArtistTracks(ctx context.Context, artist entity.Artist, cursor string) (port.SearchPage, error) {
+// Run mocks base method.
+func (m *MocksearchRunner) Run(ctx context.Context, job entity.Job) error {
 	m.ctrl.T.Helper()
-	ret := m.ctrl.Call(m, "ArtistTracks", ctx, artist, cursor)
-	ret0, _ := ret[0].(port.SearchPage)
-	ret1, _ := ret[1].(error)
-	return ret0, ret1
+	ret := m.ctrl.Call(m, "Run", ctx, job)
+	ret0, _ := ret[0].(error)
+	return ret0
 }
 
-// ArtistTracks indicates an expected call of ArtistTracks.
-func (mr *MockgraphSoundCloudClientMockRecorder) ArtistTracks(ctx, artist, cursor any) *gomock.Call {
+// Run indicates an expected call of Run.
+func (mr *MocksearchRunnerMockRecorder) Run(ctx, job any) *gomock.Call {
 	mr.mock.ctrl.T.Helper()
-	return mr.mock.ctrl.RecordCallWithMethodType(mr.mock, "ArtistTracks", reflect.TypeOf((*MockgraphSoundCloudClient)(nil).ArtistTracks), ctx, artist, cursor)
-}
-
-// Commenters mocks base method.
-func (m *MockgraphSoundCloudClient) Commenters(ctx context.Context, track entity.Track, cursor string) (port.ArtistPage, error) {
-	m.ctrl.T.Helper()
-	ret := m.ctrl.Call(m, "Commenters", ctx, track, cursor)
-	ret0, _ := ret[0].(port.ArtistPage)
-	ret1, _ := ret[1].(error)
-	return ret0, ret1
-}
-
-// Commenters indicates an expected call of Commenters.
-func (mr *MockgraphSoundCloudClientMockRecorder) Commenters(ctx, track, cursor any) *gomock.Call {
-	mr.mock.ctrl.T.Helper()
-	return mr.mock.ctrl.RecordCallWithMethodType(mr.mock, "Commenters", reflect.TypeOf((*MockgraphSoundCloudClient)(nil).Commenters), ctx, track, cursor)
-}
-
-// Followers mocks base method.
-func (m *MockgraphSoundCloudClient) Followers(ctx context.Context, artist entity.Artist, cursor string) (port.ArtistPage, error) {
-	m.ctrl.T.Helper()
-	ret := m.ctrl.Call(m, "Followers", ctx, artist, cursor)
-	ret0, _ := ret[0].(port.ArtistPage)
-	ret1, _ := ret[1].(error)
-	return ret0, ret1
-}
-
-// Followers indicates an expected call of Followers.
-func (mr *MockgraphSoundCloudClientMockRecorder) Followers(ctx, artist, cursor any) *gomock.Call {
-	mr.mock.ctrl.T.Helper()
-	return mr.mock.ctrl.RecordCallWithMethodType(mr.mock, "Followers", reflect.TypeOf((*MockgraphSoundCloudClient)(nil).Followers), ctx, artist, cursor)
-}
-
-// Profile mocks base method.
-func (m *MockgraphSoundCloudClient) Profile(ctx context.Context, artist entity.Artist) (entity.Artist, error) {
-	m.ctrl.T.Helper()
-	ret := m.ctrl.Call(m, "Profile", ctx, artist)
-	ret0, _ := ret[0].(entity.Artist)
-	ret1, _ := ret[1].(error)
-	return ret0, ret1
-}
-
-// Profile indicates an expected call of Profile.
-func (mr *MockgraphSoundCloudClientMockRecorder) Profile(ctx, artist any) *gomock.Call {
-	mr.mock.ctrl.T.Helper()
-	return mr.mock.ctrl.RecordCallWithMethodType(mr.mock, "Profile", reflect.TypeOf((*MockgraphSoundCloudClient)(nil).Profile), ctx, artist)
-}
-
-// Search mocks base method.
-func (m *MockgraphSoundCloudClient) Search(ctx context.Context, tag, cursor string) (port.SearchPage, error) {
-	m.ctrl.T.Helper()
-	ret := m.ctrl.Call(m, "Search", ctx, tag, cursor)
-	ret0, _ := ret[0].(port.SearchPage)
-	ret1, _ := ret[1].(error)
-	return ret0, ret1
-}
-
-// Search indicates an expected call of Search.
-func (mr *MockgraphSoundCloudClientMockRecorder) Search(ctx, tag, cursor any) *gomock.Call {
-	mr.mock.ctrl.T.Helper()
-	return mr.mock.ctrl.RecordCallWithMethodType(mr.mock, "Search", reflect.TypeOf((*MockgraphSoundCloudClient)(nil).Search), ctx, tag, cursor)
-}
-
-// SearchArtists mocks base method.
-func (m *MockgraphSoundCloudClient) SearchArtists(ctx context.Context, tag, cursor string) (port.ArtistPage, error) {
-	m.ctrl.T.Helper()
-	ret := m.ctrl.Call(m, "SearchArtists", ctx, tag, cursor)
-	ret0, _ := ret[0].(port.ArtistPage)
-	ret1, _ := ret[1].(error)
-	return ret0, ret1
-}
-
-// SearchArtists indicates an expected call of SearchArtists.
-func (mr *MockgraphSoundCloudClientMockRecorder) SearchArtists(ctx, tag, cursor any) *gomock.Call {
-	mr.mock.ctrl.T.Helper()
-	return mr.mock.ctrl.RecordCallWithMethodType(mr.mock, "SearchArtists", reflect.TypeOf((*MockgraphSoundCloudClient)(nil).SearchArtists), ctx, tag, cursor)
+	return mr.mock.ctrl.RecordCallWithMethodType(mr.mock, "Run", reflect.TypeOf((*MocksearchRunner)(nil).Run), ctx, job)
 }
 
 // MockeventPublisher is a mock of eventPublisher interface.

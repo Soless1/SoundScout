@@ -1,4 +1,4 @@
-package job
+package top
 
 import (
 	"context"
@@ -7,7 +7,7 @@ import (
 
 	"github.com/Soless1/SoundScout/scout/internal/entity"
 	"github.com/Soless1/SoundScout/scout/internal/port"
-	"github.com/Soless1/SoundScout/scout/internal/usecase/job/mocks"
+	"github.com/Soless1/SoundScout/scout/internal/usecase/search/top/mocks"
 	"go.uber.org/mock/gomock"
 	"go.uber.org/zap"
 )
@@ -15,7 +15,7 @@ import (
 func TestProduceDeduplicatesAndStopsAtLimit(t *testing.T) {
 	ctrl := gomock.NewController(t)
 	source := mocks.NewMocksoundCloudClient(ctrl)
-	service := NewJobService(nil, nil, nil, source, nil, zap.NewNop(), 5)
+	service := NewTopService(source, nil, nil, zap.NewNop())
 	ctx := context.Background()
 
 	first := port.SearchPage{
@@ -50,7 +50,7 @@ func TestProduceDeduplicatesAndStopsAtLimit(t *testing.T) {
 func TestProduceCancelled(t *testing.T) {
 	ctrl := gomock.NewController(t)
 	source := mocks.NewMocksoundCloudClient(ctrl)
-	service := NewJobService(nil, nil, nil, source, nil, zap.NewNop(), 5)
+	service := NewTopService(source, nil, nil, zap.NewNop())
 	ctx, cancel := context.WithCancel(context.Background())
 	cancel()
 
@@ -69,7 +69,7 @@ func TestProduceCancelled(t *testing.T) {
 func TestPrepareItemMatchesExactTags(t *testing.T) {
 	ctrl := gomock.NewController(t)
 	source := mocks.NewMocksoundCloudClient(ctrl)
-	service := NewJobService(nil, nil, nil, source, nil, zap.NewNop(), 5)
+	service := NewTopService(source, nil, nil, zap.NewNop())
 	ctx := context.Background()
 
 	track := entity.Track{
