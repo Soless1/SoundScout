@@ -51,7 +51,7 @@ pipeline {
                         variable: 'AUTH_ADMIN_PASSWORD'
                     )
                 ]) {
-                    sh 'docker compose -p soundscout -f docker-compose.yml up --build -d --remove-orphans'
+                    sh 'docker compose -p soundscout -f docker-compose.yml up --build -d'
                 }
             }
         }
