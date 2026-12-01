@@ -1,0 +1,1759 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" compressed="false" pages="3">
+  <diagram id="catalog-db" name="PostgreSQL · каталог">
+    <mxGraphModel grid="0" page="1" pageScale="1" pageWidth="1600" pageHeight="1050" background="#14171c" adaptiveColors="none" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <UserObject id="catalog-db-2" label="PostgreSQL · каталог">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=28;fontColor=#edf0f5;fontStyle=1;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="60" y="32" width="1480" height="50" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-3" label="PK — ключ · FK — ссылка · UQ — уникальность · ? — NULL. Остальные поля NOT NULL.">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="60" y="90" width="1480" height="32" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-4" label="">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=10;absoluteArcSize=1;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#edf0f5;fontStyle=0;align=center;verticalAlign=middle;spacing=0;fillColor=#1d222a;strokeColor=#4a5463;">
+            <mxGeometry as="geometry" x="60" y="170" width="430" height="252" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-5" label="artists">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=10;absoluteArcSize=1;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#ffae77;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fillColor=#39291f;strokeColor=#4a5463;">
+            <mxGeometry as="geometry" x="60" y="170" width="430" height="42" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-6" label="artist_id">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="74" y="220" width="227.9" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-7" label="bigint">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="300.8" y="220" width="120.4" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-8" label="PK">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="425.5" y="220" width="55.9" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-9" label="soundcloud_id">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="74" y="245" width="227.9" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-10" label="text">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="300.8" y="245" width="120.4" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-11" label="UQ">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="425.5" y="245" width="55.9" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-12" label="alias">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="74" y="270" width="227.9" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-13" label="text">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="300.8" y="270" width="180.6" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-14" label="">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="425.5" y="270" width="55.9" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-15" label="profile_url">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="74" y="295" width="227.9" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-16" label="text">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="300.8" y="295" width="180.6" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-17" label="">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="425.5" y="295" width="55.9" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-18" label="updated_at">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="74" y="320" width="227.9" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-19" label="timestamptz">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="300.8" y="320" width="180.6" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-20" label="">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="425.5" y="320" width="55.9" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-21" label="followers_count">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="74" y="345" width="227.9" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-22" label="bigint ?">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="300.8" y="345" width="180.6" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-23" label="">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="425.5" y="345" width="55.9" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-24" label="followers_count &gt;= 0; soundcloud_id уникален.">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="74" y="372" width="402" height="43" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-25" label="">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=10;absoluteArcSize=1;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#edf0f5;fontStyle=0;align=center;verticalAlign=middle;spacing=0;fillColor=#1d222a;strokeColor=#4a5463;">
+            <mxGeometry as="geometry" x="620" y="170" width="430" height="252" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-26" label="tracks">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=10;absoluteArcSize=1;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#ffae77;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fillColor=#39291f;strokeColor=#4a5463;">
+            <mxGeometry as="geometry" x="620" y="170" width="430" height="42" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-27" label="track_id">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="634" y="220" width="227.9" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-28" label="bigint">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="860.8" y="220" width="120.4" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-29" label="PK">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="985.5" y="220" width="55.9" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-30" label="soundcloud_id">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="634" y="245" width="227.9" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-31" label="text">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="860.8" y="245" width="120.4" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-32" label="UQ">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="985.5" y="245" width="55.9" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-33" label="artist_id">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="634" y="270" width="227.9" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-34" label="bigint">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="860.8" y="270" width="120.4" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-35" label="FK">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="985.5" y="270" width="55.9" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-36" label="title">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="634" y="295" width="227.9" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-37" label="text">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="860.8" y="295" width="180.6" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-38" label="">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="985.5" y="295" width="55.9" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-39" label="track_url">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="634" y="320" width="227.9" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-40" label="text">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="860.8" y="320" width="180.6" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-41" label="">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="985.5" y="320" width="55.9" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-42" label="updated_at">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="634" y="345" width="227.9" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-43" label="timestamptz">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="860.8" y="345" width="180.6" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-44" label="">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="985.5" y="345" width="55.9" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-45" label="artist_id → artists; soundcloud_id уникален.">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="634" y="372" width="402" height="43" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-46" label="">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=10;absoluteArcSize=1;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#edf0f5;fontStyle=0;align=center;verticalAlign=middle;spacing=0;fillColor=#1d222a;strokeColor=#4a5463;">
+            <mxGeometry as="geometry" x="60" y="620" width="430" height="227" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-47" label="telegram_contacts">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=10;absoluteArcSize=1;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#ffae77;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fillColor=#39291f;strokeColor=#4a5463;">
+            <mxGeometry as="geometry" x="60" y="620" width="430" height="42" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-48" label="contact_id">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="74" y="670" width="227.9" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-49" label="bigint">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="300.8" y="670" width="120.4" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-50" label="PK">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="425.5" y="670" width="55.9" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-51" label="artist_id">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="74" y="695" width="227.9" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-52" label="bigint">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="300.8" y="695" width="120.4" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-53" label="FK">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="425.5" y="695" width="55.9" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-54" label="canonical_url">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="74" y="720" width="227.9" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-55" label="text">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="300.8" y="720" width="180.6" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-56" label="">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="425.5" y="720" width="55.9" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-57" label="source_url">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="74" y="745" width="227.9" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-58" label="text">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="300.8" y="745" width="180.6" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-59" label="">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="425.5" y="745" width="55.9" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-60" label="discovered_at">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="74" y="770" width="227.9" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-61" label="timestamptz">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="300.8" y="770" width="180.6" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-62" label="">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="425.5" y="770" width="55.9" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-63" label="artist_id → artists; UNIQUE (artist_id, canonical_url).">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="74" y="797" width="402" height="43" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-64" label="">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=10;absoluteArcSize=1;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#edf0f5;fontStyle=0;align=center;verticalAlign=middle;spacing=0;fillColor=#1d222a;strokeColor=#4a5463;">
+            <mxGeometry as="geometry" x="620" y="620" width="430" height="152" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-65" label="track_tags">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=10;absoluteArcSize=1;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#ffae77;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fillColor=#39291f;strokeColor=#4a5463;">
+            <mxGeometry as="geometry" x="620" y="620" width="430" height="42" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-66" label="track_id">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="634" y="670" width="227.9" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-67" label="bigint">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="860.8" y="670" width="120.4" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-68" label="PK/FK">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="985.5" y="670" width="55.9" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-69" label="tag_id">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="634" y="695" width="227.9" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-70" label="bigint">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="860.8" y="695" width="120.4" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-71" label="PK/FK">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="985.5" y="695" width="55.9" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-72" label="track_id → tracks; tag_id → tags.">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="634" y="722" width="402" height="43" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-73" label="">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=10;absoluteArcSize=1;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#edf0f5;fontStyle=0;align=center;verticalAlign=middle;spacing=0;fillColor=#1d222a;strokeColor=#4a5463;">
+            <mxGeometry as="geometry" x="1120" y="620" width="420" height="152" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-74" label="tags">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=10;absoluteArcSize=1;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#ffae77;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fillColor=#39291f;strokeColor=#4a5463;">
+            <mxGeometry as="geometry" x="1120" y="620" width="420" height="42" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-75" label="tag_id">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1134" y="670" width="222.60000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-76" label="bigint">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1355.2" y="670" width="117.60000000000001" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-77" label="PK">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1477.0" y="670" width="54.6" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-78" label="name">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1134" y="695" width="222.60000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-79" label="text">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1355.2" y="695" width="176.4" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-80" label="">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1477.0" y="695" width="54.6" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-81" label="UNIQUE INDEX lower(name).">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1134" y="722" width="392" height="43" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="catalog-db-e0" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=0;strokeColor=#adb6c4;strokeWidth=1.4;endArrow=ERmany;startArrow=ERone;endFill=1;dashed=0;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="490" y="270" />
+            <mxPoint as="targetPoint" x="620" y="270" />
+          </mxGeometry>
+        </mxCell>
+        <UserObject id="catalog-db-82" label="1 : N">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=center;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="490" y="240" width="130" height="26" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="catalog-db-e1" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=0;strokeColor=#adb6c4;strokeWidth=1.4;endArrow=ERmany;startArrow=ERone;endFill=1;dashed=0;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="275" y="422" />
+            <mxPoint as="targetPoint" x="275" y="620" />
+          </mxGeometry>
+        </mxCell>
+        <UserObject id="catalog-db-83" label="1 : N">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=center;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="290" y="520" width="80" height="28" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="catalog-db-e2" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=0;strokeColor=#adb6c4;strokeWidth=1.4;endArrow=ERmany;startArrow=ERone;endFill=1;dashed=0;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="835" y="422" />
+            <mxPoint as="targetPoint" x="835" y="620" />
+          </mxGeometry>
+        </mxCell>
+        <UserObject id="catalog-db-84" label="1 : N">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=center;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="850" y="520" width="80" height="28" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="catalog-db-e3" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=0;strokeColor=#adb6c4;strokeWidth=1.4;endArrow=ERmany;startArrow=ERone;endFill=1;dashed=0;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1120" y="700" />
+            <mxPoint as="targetPoint" x="1050" y="700" />
+          </mxGeometry>
+        </mxCell>
+        <UserObject id="catalog-db-85" label="1 : N">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=center;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1045" y="660" width="80" height="28" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="catalog-db-86" label="Индексы: tracks (artist_id, track_id); track_tags (tag_id, track_id). Полные CHECK и DEFAULT — в миграциях проекта.">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="60" y="960" width="1480" height="40" />
+          </mxCell>
+        </UserObject>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="jobs-db" name="PostgreSQL · задания и доступ">
+    <mxGraphModel grid="0" page="1" pageScale="1" pageWidth="1600" pageHeight="1250" background="#14171c" adaptiveColors="none" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <UserObject id="jobs-db-2" label="PostgreSQL · задания и доступ">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=28;fontColor=#edf0f5;fontStyle=1;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="60" y="32" width="1480" height="50" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-3" label="Каталог на соседней вкладке. PK — ключ · FK — ссылка · ? — NULL; остальные поля NOT NULL.">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="60" y="90" width="1480" height="32" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-4" label="">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=10;absoluteArcSize=1;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#edf0f5;fontStyle=0;align=center;verticalAlign=middle;spacing=0;fillColor=#1d222a;strokeColor=#4a5463;">
+            <mxGeometry as="geometry" x="60" y="150" width="440" height="252" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-5" label="users">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=10;absoluteArcSize=1;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#ffae77;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fillColor=#39291f;strokeColor=#4a5463;">
+            <mxGeometry as="geometry" x="60" y="150" width="440" height="42" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-6" label="user_id">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="74" y="200" width="233.20000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-7" label="bigint">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="306.40000000000003" y="200" width="123.20000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-8" label="PK">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="434.0" y="200" width="57.2" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-9" label="login">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="74" y="225" width="233.20000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-10" label="text">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="306.40000000000003" y="225" width="123.20000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-11" label="UQ">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="434.0" y="225" width="57.2" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-12" label="password_hash">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="74" y="250" width="233.20000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-13" label="text">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="306.40000000000003" y="250" width="184.79999999999998" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-14" label="">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="434.0" y="250" width="57.2" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-15" label="role">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="74" y="275" width="233.20000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-16" label="text">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="306.40000000000003" y="275" width="184.79999999999998" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-17" label="">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="434.0" y="275" width="57.2" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-18" label="blocked">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="74" y="300" width="233.20000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-19" label="boolean">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="306.40000000000003" y="300" width="184.79999999999998" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-20" label="">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="434.0" y="300" width="57.2" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-21" label="created_at">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="74" y="325" width="233.20000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-22" label="timestamptz">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="306.40000000000003" y="325" width="184.79999999999998" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-23" label="">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="434.0" y="325" width="57.2" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-24" label="role: user / admin; login UNIQUE.">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="74" y="352" width="412" height="43" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-25" label="">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=10;absoluteArcSize=1;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#edf0f5;fontStyle=0;align=center;verticalAlign=middle;spacing=0;fillColor=#1d222a;strokeColor=#4a5463;">
+            <mxGeometry as="geometry" x="60" y="480" width="440" height="227" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-26" label="sessions">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=10;absoluteArcSize=1;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#ffae77;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fillColor=#39291f;strokeColor=#4a5463;">
+            <mxGeometry as="geometry" x="60" y="480" width="440" height="42" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-27" label="session_id">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="74" y="530" width="233.20000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-28" label="text">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="306.40000000000003" y="530" width="123.20000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-29" label="PK">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="434.0" y="530" width="57.2" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-30" label="user_id">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="74" y="555" width="233.20000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-31" label="bigint">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="306.40000000000003" y="555" width="123.20000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-32" label="FK">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="434.0" y="555" width="57.2" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-33" label="token_hash">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="74" y="580" width="233.20000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-34" label="text">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="306.40000000000003" y="580" width="123.20000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-35" label="UQ">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="434.0" y="580" width="57.2" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-36" label="expires_at">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="74" y="605" width="233.20000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-37" label="timestamptz">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="306.40000000000003" y="605" width="184.79999999999998" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-38" label="">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="434.0" y="605" width="57.2" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-39" label="created_at">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="74" y="630" width="233.20000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-40" label="timestamptz">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="306.40000000000003" y="630" width="184.79999999999998" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-41" label="">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="434.0" y="630" width="57.2" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-42" label="user_id → users; token_hash UNIQUE.">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="74" y="657" width="412" height="43" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-43" label="">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=10;absoluteArcSize=1;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#edf0f5;fontStyle=0;align=center;verticalAlign=middle;spacing=0;fillColor=#1d222a;strokeColor=#4a5463;">
+            <mxGeometry as="geometry" x="60" y="790" width="440" height="227" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-44" label="search_limits">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=10;absoluteArcSize=1;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#ffae77;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fillColor=#39291f;strokeColor=#4a5463;">
+            <mxGeometry as="geometry" x="60" y="790" width="440" height="42" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-45" label="singleton">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="74" y="840" width="233.20000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-46" label="boolean">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="306.40000000000003" y="840" width="123.20000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-47" label="PK">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="434.0" y="840" width="57.2" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-48" label="seed_limit">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="74" y="865" width="233.20000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-49" label="integer">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="306.40000000000003" y="865" width="184.79999999999998" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-50" label="">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="434.0" y="865" width="57.2" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-51" label="tracks_per_artist">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="74" y="890" width="233.20000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-52" label="integer">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="306.40000000000003" y="890" width="184.79999999999998" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-53" label="">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="434.0" y="890" width="57.2" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-54" label="profile_limit">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="74" y="915" width="233.20000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-55" label="integer">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="306.40000000000003" y="915" width="184.79999999999998" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-56" label="">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="434.0" y="915" width="57.2" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-57" label="concurrent_jobs">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="74" y="940" width="233.20000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-58" label="integer">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="306.40000000000003" y="940" width="184.79999999999998" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-59" label="">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="434.0" y="940" width="57.2" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-60" label="Одна строка. N: 1..100; M: 1..20; люди: 1..100000; задания: 1..100.">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="74" y="967" width="412" height="43" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-61" label="">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=10;absoluteArcSize=1;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#edf0f5;fontStyle=0;align=center;verticalAlign=middle;spacing=0;fillColor=#1d222a;strokeColor=#4a5463;">
+            <mxGeometry as="geometry" x="580" y="150" width="440" height="452" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-62" label="jobs">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=10;absoluteArcSize=1;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#ffae77;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fillColor=#39291f;strokeColor=#4a5463;">
+            <mxGeometry as="geometry" x="580" y="150" width="440" height="42" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-63" label="job_id">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="594" y="200" width="233.20000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-64" label="bigint">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="826.4000000000001" y="200" width="123.20000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-65" label="PK">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="954.0" y="200" width="57.2" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-66" label="status_code">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="594" y="225" width="233.20000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-67" label="varchar(24)">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="826.4000000000001" y="225" width="184.79999999999998" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-68" label="">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="954.0" y="225" width="57.2" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-69" label="track_limit">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="594" y="250" width="233.20000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-70" label="integer">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="826.4000000000001" y="250" width="184.79999999999998" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-71" label="">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="954.0" y="250" width="57.2" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-72" label="created_at">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="594" y="275" width="233.20000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-73" label="timestamptz">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="826.4000000000001" y="275" width="184.79999999999998" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-74" label="">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="954.0" y="275" width="57.2" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-75" label="started_at">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="594" y="300" width="233.20000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-76" label="timestamptz ?">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="826.4000000000001" y="300" width="184.79999999999998" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-77" label="">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="954.0" y="300" width="57.2" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-78" label="finished_at">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="594" y="325" width="233.20000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-79" label="timestamptz ?">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="826.4000000000001" y="325" width="184.79999999999998" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-80" label="">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="954.0" y="325" width="57.2" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-81" label="completion_reason">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="594" y="350" width="233.20000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-82" label="varchar(24) ?">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="826.4000000000001" y="350" width="184.79999999999998" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-83" label="">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="954.0" y="350" width="57.2" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-84" label="error_message">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="594" y="375" width="233.20000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-85" label="text ?">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="826.4000000000001" y="375" width="184.79999999999998" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-86" label="">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="954.0" y="375" width="57.2" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-87" label="crawl_mode">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="594" y="400" width="233.20000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-88" label="text">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="826.4000000000001" y="400" width="184.79999999999998" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-89" label="">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="954.0" y="400" width="57.2" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-90" label="seed_artist_limit">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="594" y="425" width="233.20000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-91" label="integer">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="826.4000000000001" y="425" width="184.79999999999998" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-92" label="">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="954.0" y="425" width="57.2" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-93" label="tracks_per_artist">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="594" y="450" width="233.20000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-94" label="integer">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="826.4000000000001" y="450" width="184.79999999999998" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-95" label="">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="954.0" y="450" width="57.2" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-96" label="profile_limit">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="594" y="475" width="233.20000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-97" label="integer">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="826.4000000000001" y="475" width="184.79999999999998" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-98" label="">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="954.0" y="475" width="57.2" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-99" label="user_id">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="594" y="500" width="233.20000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-100" label="bigint">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="826.4000000000001" y="500" width="123.20000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-101" label="FK">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="954.0" y="500" width="57.2" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-102" label="require_tagged_track">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="594" y="525" width="233.20000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-103" label="boolean">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="826.4000000000001" y="525" width="184.79999999999998" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-104" label="">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="954.0" y="525" width="57.2" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-105" label="user_id → users; режим: tracks / graph. Статусы и лимиты проверяются CHECK.">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="594" y="552" width="412" height="43" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-106" label="">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=10;absoluteArcSize=1;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#edf0f5;fontStyle=0;align=center;verticalAlign=middle;spacing=0;fillColor=#1d222a;strokeColor=#4a5463;">
+            <mxGeometry as="geometry" x="580" y="750" width="440" height="152" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-107" label="job_tags">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=10;absoluteArcSize=1;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#ffae77;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fillColor=#39291f;strokeColor=#4a5463;">
+            <mxGeometry as="geometry" x="580" y="750" width="440" height="42" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-108" label="job_id">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="594" y="800" width="233.20000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-109" label="bigint">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="826.4000000000001" y="800" width="123.20000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-110" label="PK/FK">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="954.0" y="800" width="57.2" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-111" label="tag_id">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="594" y="825" width="233.20000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-112" label="bigint">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="826.4000000000001" y="825" width="123.20000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-113" label="PK/FK">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="954.0" y="825" width="57.2" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-114" label="job_id → jobs; tag_id → tags.">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="594" y="852" width="412" height="43" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-115" label="">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=10;absoluteArcSize=1;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#edf0f5;fontStyle=0;align=center;verticalAlign=middle;spacing=0;fillColor=#1d222a;strokeColor=#4a5463;">
+            <mxGeometry as="geometry" x="580" y="960" width="440" height="252" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-116" label="job_items">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=10;absoluteArcSize=1;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#ffae77;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fillColor=#39291f;strokeColor=#4a5463;">
+            <mxGeometry as="geometry" x="580" y="960" width="440" height="42" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-117" label="job_id">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="594" y="1010" width="233.20000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-118" label="bigint">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="826.4000000000001" y="1010" width="123.20000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-119" label="PK/FK">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="954.0" y="1010" width="57.2" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-120" label="soundcloud_track_id">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="594" y="1035" width="233.20000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-121" label="text">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="826.4000000000001" y="1035" width="123.20000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-122" label="PK">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="954.0" y="1035" width="57.2" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-123" label="outcome">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="594" y="1060" width="233.20000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-124" label="varchar(16)">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="826.4000000000001" y="1060" width="184.79999999999998" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-125" label="">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="954.0" y="1060" width="57.2" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-126" label="track_id">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="594" y="1085" width="233.20000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-127" label="bigint ?">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="826.4000000000001" y="1085" width="123.20000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-128" label="FK">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="954.0" y="1085" width="57.2" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-129" label="processed_at">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="594" y="1110" width="233.20000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-130" label="timestamptz">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="826.4000000000001" y="1110" width="184.79999999999998" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-131" label="">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="954.0" y="1110" width="57.2" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-132" label="error_message">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="594" y="1135" width="233.20000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-133" label="text ?">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="826.4000000000001" y="1135" width="184.79999999999998" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-134" label="">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="954.0" y="1135" width="57.2" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-135" label="job_id → jobs; track_id → tracks; UNIQUE (job_id, track_id).">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="594" y="1162" width="412" height="43" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-136" label="">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=10;absoluteArcSize=1;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#edf0f5;fontStyle=0;align=center;verticalAlign=middle;spacing=0;fillColor=#1d222a;strokeColor=#4a5463;">
+            <mxGeometry as="geometry" x="1100" y="150" width="440" height="252" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-137" label="job_artists">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=10;absoluteArcSize=1;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#ffae77;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fillColor=#39291f;strokeColor=#4a5463;">
+            <mxGeometry as="geometry" x="1100" y="150" width="440" height="42" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-138" label="job_id">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1114" y="200" width="233.20000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-139" label="bigint">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1346.4" y="200" width="123.20000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-140" label="PK/FK">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1474.0" y="200" width="57.2" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-141" label="artist_id">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1114" y="225" width="233.20000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-142" label="bigint">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1346.4" y="225" width="123.20000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-143" label="PK/FK">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1474.0" y="225" width="57.2" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-144" label="origin_kind">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1114" y="250" width="233.20000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-145" label="text">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1346.4" y="250" width="184.79999999999998" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-146" label="">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1474.0" y="250" width="57.2" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-147" label="origin_url">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1114" y="275" width="233.20000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-148" label="text">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1346.4" y="275" width="184.79999999999998" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-149" label="">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1474.0" y="275" width="57.2" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-150" label="checked_at">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1114" y="300" width="233.20000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-151" label="timestamptz">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1346.4" y="300" width="184.79999999999998" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-152" label="">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1474.0" y="300" width="57.2" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-153" label="error_message">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1114" y="325" width="233.20000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-154" label="text ?">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1346.4" y="325" width="184.79999999999998" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-155" label="">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1474.0" y="325" width="57.2" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-156" label="job_id → jobs; artist_id → artists; origin_kind: search / comment / follower.">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1114" y="352" width="412" height="43" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-157" label="">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=10;absoluteArcSize=1;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#edf0f5;fontStyle=0;align=center;verticalAlign=middle;spacing=0;fillColor=#1d222a;strokeColor=#4a5463;">
+            <mxGeometry as="geometry" x="1100" y="520" width="440" height="177" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-158" label="job_artist_contacts">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=10;absoluteArcSize=1;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#ffae77;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fillColor=#39291f;strokeColor=#4a5463;">
+            <mxGeometry as="geometry" x="1100" y="520" width="440" height="42" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-159" label="job_id">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1114" y="570" width="233.20000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-160" label="bigint">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1346.4" y="570" width="123.20000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-161" label="PK/FK">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1474.0" y="570" width="57.2" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-162" label="artist_id">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1114" y="595" width="233.20000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-163" label="bigint">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1346.4" y="595" width="123.20000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-164" label="FK">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1474.0" y="595" width="57.2" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-165" label="contact_id">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1114" y="620" width="233.20000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-166" label="bigint">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1346.4" y="620" width="123.20000000000002" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-167" label="PK/FK">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1474.0" y="620" width="57.2" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-168" label="(job_id, artist_id) → job_artists; contact_id → telegram_contacts.">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1114" y="647" width="412" height="43" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="jobs-db-e0" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=0;strokeColor=#adb6c4;strokeWidth=1.4;endArrow=ERmany;startArrow=ERone;endFill=1;dashed=0;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="500" y="260" />
+            <mxPoint as="targetPoint" x="580" y="260" />
+          </mxGeometry>
+        </mxCell>
+        <UserObject id="jobs-db-169" label="1 : N">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=center;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="505" y="225" width="70" height="24" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="jobs-db-e1" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=0;strokeColor=#adb6c4;strokeWidth=1.4;endArrow=ERmany;startArrow=ERone;endFill=1;dashed=0;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="500" y="320" />
+            <mxPoint as="targetPoint" x="500" y="560" />
+            <Array as="points">
+              <mxPoint x="540" y="320" />
+              <mxPoint x="540" y="560" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="jobs-db-e2" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=0;strokeColor=#adb6c4;strokeWidth=1.4;endArrow=ERmany;startArrow=ERone;endFill=1;dashed=0;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1020" y="300" />
+            <mxPoint as="targetPoint" x="1100" y="300" />
+          </mxGeometry>
+        </mxCell>
+        <UserObject id="jobs-db-170" label="1 : N">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=center;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1025" y="265" width="70" height="24" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="jobs-db-e3" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=0;strokeColor=#adb6c4;strokeWidth=1.4;endArrow=ERmany;startArrow=ERone;endFill=1;dashed=0;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1320" y="402" />
+            <mxPoint as="targetPoint" x="1320" y="520" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="jobs-db-e4" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=0;strokeColor=#adb6c4;strokeWidth=1.4;endArrow=ERmany;startArrow=ERone;endFill=1;dashed=0;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="800" y="602" />
+            <mxPoint as="targetPoint" x="800" y="750" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="jobs-db-e5" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=0;strokeColor=#adb6c4;strokeWidth=1.4;endArrow=ERmany;startArrow=ERone;endFill=1;dashed=0;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1020" y="550" />
+            <mxPoint as="targetPoint" x="1020" y="1010" />
+            <Array as="points">
+              <mxPoint x="1060" y="550" />
+              <mxPoint x="1060" y="1010" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <UserObject id="jobs-db-171" label="Индексы: jobs (user_id, created_at DESC, job_id DESC); sessions (user_id), (expires_at).">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1100" y="805" width="440" height="85" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="jobs-db-172" label="Представления: job_result_artists, job_result_tags, job_result_contacts, job_statistics. Данные вычисляются из таблиц.">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1100" y="930" width="440" height="100" />
+          </mxCell>
+        </UserObject>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="analytics-db" name="ClickHouse · события">
+    <mxGraphModel grid="0" page="1" pageScale="1" pageWidth="1800" pageHeight="1000" background="#14171c" adaptiveColors="none" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <UserObject id="analytics-db-2" label="ClickHouse · события">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=28;fontColor=#edf0f5;fontStyle=1;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="60" y="32" width="1680" height="50" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-3" label="События обработки поступают через Kafka. Основные результаты хранятся в PostgreSQL.">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=14;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="60" y="90" width="1680" height="35" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-4" label="Go · сбор данных">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=10;absoluteArcSize=1;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#edf0f5;fontStyle=0;align=center;verticalAlign=middle;spacing=0;fillColor=#1d222a;strokeColor=#4a5463;">
+            <mxGeometry as="geometry" x="60" y="170" width="360" height="74" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-5" label="Kafka&#10;soundscout.events">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=10;absoluteArcSize=1;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#edf0f5;fontStyle=0;align=center;verticalAlign=middle;spacing=0;fillColor=#1d222a;strokeColor=#4a5463;">
+            <mxGeometry as="geometry" x="60" y="370" width="360" height="90" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-6" label="">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=10;absoluteArcSize=1;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#edf0f5;fontStyle=0;align=center;verticalAlign=middle;spacing=0;fillColor=#1d222a;strokeColor=#4a5463;">
+            <mxGeometry as="geometry" x="650" y="170" width="480" height="352" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-7" label="crawl_events_kafka">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=10;absoluteArcSize=1;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#ffae77;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fillColor=#39291f;strokeColor=#4a5463;">
+            <mxGeometry as="geometry" x="650" y="170" width="480" height="42" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-8" label="event_id">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="664" y="220" width="254.4" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-9" label="UUID">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="918.8" y="220" width="201.6" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-10" label="">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1058.0" y="220" width="62.400000000000006" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-11" label="job_id">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="664" y="245" width="254.4" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-12" label="UInt64">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="918.8" y="245" width="201.6" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-13" label="">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1058.0" y="245" width="62.400000000000006" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-14" label="occurred_at">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="664" y="270" width="254.4" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-15" label="DateTime64(3, 'UTC')">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="918.8" y="270" width="201.6" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-16" label="">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1058.0" y="270" width="62.400000000000006" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-17" label="worker_id">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="664" y="295" width="254.4" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-18" label="UInt8">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="918.8" y="295" width="201.6" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-19" label="">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1058.0" y="295" width="62.400000000000006" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-20" label="event_type">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="664" y="320" width="254.4" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-21" label="String">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="918.8" y="320" width="201.6" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-22" label="">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1058.0" y="320" width="62.400000000000006" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-23" label="entity_type">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="664" y="345" width="254.4" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-24" label="String">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="918.8" y="345" width="201.6" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-25" label="">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1058.0" y="345" width="62.400000000000006" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-26" label="soundcloud_entity_id">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="664" y="370" width="254.4" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-27" label="String">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="918.8" y="370" width="201.6" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-28" label="">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1058.0" y="370" width="62.400000000000006" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-29" label="duration_ms">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="664" y="395" width="254.4" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-30" label="UInt32 ?">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="918.8" y="395" width="201.6" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-31" label="">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1058.0" y="395" width="62.400000000000006" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-32" label="http_status">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="664" y="420" width="254.4" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-33" label="UInt16 ?">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="918.8" y="420" width="201.6" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-34" label="">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1058.0" y="420" width="62.400000000000006" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-35" label="error_message">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="664" y="445" width="254.4" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-36" label="String ?">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="918.8" y="445" width="201.6" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-37" label="">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1058.0" y="445" width="62.400000000000006" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-38" label="ENGINE = Kafka; JSONEachRow.">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="664" y="472" width="452" height="43" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-39" label="crawl_events_mv&#10;MATERIALIZED VIEW">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=10;absoluteArcSize=1;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#ffae77;fontStyle=0;align=center;verticalAlign=middle;spacing=0;fillColor=#39291f;strokeColor=#4a5463;">
+            <mxGeometry as="geometry" x="1260" y="170" width="480" height="90" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-40" label="">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=10;absoluteArcSize=1;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#edf0f5;fontStyle=0;align=center;verticalAlign=middle;spacing=0;fillColor=#1d222a;strokeColor=#4a5463;">
+            <mxGeometry as="geometry" x="1260" y="420" width="480" height="352" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-41" label="crawl_events">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=10;absoluteArcSize=1;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#ffae77;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fillColor=#39291f;strokeColor=#4a5463;">
+            <mxGeometry as="geometry" x="1260" y="420" width="480" height="42" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-42" label="event_id">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1274" y="470" width="254.4" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-43" label="UUID">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1528.8" y="470" width="201.6" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-44" label="">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1668.0" y="470" width="62.400000000000006" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-45" label="job_id">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1274" y="495" width="254.4" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-46" label="UInt64">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1528.8" y="495" width="201.6" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-47" label="">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1668.0" y="495" width="62.400000000000006" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-48" label="occurred_at">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1274" y="520" width="254.4" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-49" label="DateTime64(3, 'UTC')">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1528.8" y="520" width="201.6" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-50" label="">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1668.0" y="520" width="62.400000000000006" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-51" label="worker_id">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1274" y="545" width="254.4" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-52" label="UInt8">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1528.8" y="545" width="201.6" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-53" label="">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1668.0" y="545" width="62.400000000000006" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-54" label="event_type">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1274" y="570" width="254.4" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-55" label="LowCardinality(String)">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1528.8" y="570" width="201.6" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-56" label="">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1668.0" y="570" width="62.400000000000006" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-57" label="entity_type">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1274" y="595" width="254.4" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-58" label="LowCardinality(String)">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1528.8" y="595" width="201.6" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-59" label="">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1668.0" y="595" width="62.400000000000006" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-60" label="soundcloud_entity_id">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1274" y="620" width="254.4" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-61" label="String">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1528.8" y="620" width="201.6" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-62" label="">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1668.0" y="620" width="62.400000000000006" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-63" label="duration_ms">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1274" y="645" width="254.4" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-64" label="UInt32 ?">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1528.8" y="645" width="201.6" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-65" label="">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1668.0" y="645" width="62.400000000000006" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-66" label="http_status">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1274" y="670" width="254.4" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-67" label="UInt16 ?">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1528.8" y="670" width="201.6" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-68" label="">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1668.0" y="670" width="62.400000000000006" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-69" label="error_message">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=13;fontColor=#edf0f5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1274" y="695" width="254.4" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-70" label="String ?">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=12;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1528.8" y="695" width="201.6" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-71" label="">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#ffae77;fontStyle=1;align=right;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1668.0" y="695" width="62.400000000000006" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="analytics-db-72" label="MergeTree; PARTITION BY toYYYYMM(occurred_at).&#10;ORDER BY (job_id, occurred_at, event_type, event_id).">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=11;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="1274" y="722" width="452" height="43" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="analytics-db-e0" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=0;strokeColor=#adb6c4;strokeWidth=1.4;endArrow=block;startArrow=none;endFill=1;dashed=0;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="240" y="244" />
+            <mxPoint as="targetPoint" x="240" y="370" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="analytics-db-e1" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=0;strokeColor=#adb6c4;strokeWidth=1.4;endArrow=block;startArrow=none;endFill=1;dashed=0;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="420" y="415" />
+            <mxPoint as="targetPoint" x="650" y="415" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="analytics-db-e2" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=0;strokeColor=#adb6c4;strokeWidth=1.4;endArrow=block;startArrow=none;endFill=1;dashed=0;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1130" y="235" />
+            <mxPoint as="targetPoint" x="1260" y="235" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="analytics-db-e3" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=0;strokeColor=#adb6c4;strokeWidth=1.4;endArrow=block;startArrow=none;endFill=1;dashed=0;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1500" y="260" />
+            <mxPoint as="targetPoint" x="1500" y="420" />
+          </mxGeometry>
+        </mxCell>
+        <UserObject id="analytics-db-73" label="job_id — логическая связь с PostgreSQL jobs; внешнего ключа между СУБД нет. Повторы исключаются по event_id при чтении.">
+          <mxCell vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=14;fontColor=#adb6c4;fontStyle=0;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;">
+            <mxGeometry as="geometry" x="60" y="880" width="1680" height="50" />
+          </mxCell>
+        </UserObject>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
